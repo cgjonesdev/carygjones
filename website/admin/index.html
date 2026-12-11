@@ -9,7 +9,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#0b1120">
-    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="admin.css?v=2">
   </head>
   <body>
     <header class="admin-header">
@@ -153,17 +153,18 @@
           <span class="panel-collapsible-title">Job inbox (Yin-Chen)</span>
           <span id="job-inbox-count" class="panel-collapsible-meta">…</span>
         </summary>
-        <div style="margin-top:0.75rem">
+        <div class="job-inbox-body">
           <p class="hint">
             Private link for Yin-Chen to post job search results. Share only with her.
           </p>
-          <div class="btn-row" style="margin-bottom:0.75rem;align-items:center">
-            <input id="job-inbox-link" type="text" readonly style="flex:1;min-width:240px" placeholder="Sign in to load private link…">
+          <label for="job-inbox-link">Private link</label>
+          <input id="job-inbox-link" type="text" readonly placeholder="Sign in to load private link…">
+          <div class="btn-row">
             <button id="btn-copy-job-inbox-link" class="btn btn-primary" type="button">Copy link</button>
             <button id="btn-regen-job-inbox-link" class="btn" type="button">New link</button>
           </div>
           <div id="job-inbox-status" class="status-bar"></div>
-          <div id="job-inbox-list" style="margin-top:0.75rem"><p class="empty">Loading…</p></div>
+          <div id="job-inbox-list" class="job-inbox-list"><p class="empty">Loading…</p></div>
         </div>
       </details>
 
@@ -192,6 +193,6 @@
     </main>
 
     <script src="auth.js"></script>
-    <script src="admin.js"></script>
+    <script src="admin.js?v=4"></script>
   </body>
 </html>

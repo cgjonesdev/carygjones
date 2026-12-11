@@ -46,6 +46,7 @@ COPY website/contact.json /app/assets/contact.json
 COPY applications/weave/resume.html /app/assets/examples/weave/resume.html
 COPY interview/prep/ /app/interview/prep/
 COPY website/admin/ /app/website/admin/
+COPY website/jobs/ /app/website/jobs/
 
 WORKDIR /app/cloud_run
 CMD ["uvicorn", "service.app:app", "--host", "0.0.0.0", "--port", "8080"]

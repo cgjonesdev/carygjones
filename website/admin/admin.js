@@ -1708,15 +1708,15 @@
     container.innerHTML = "";
     leads.forEach((lead) => {
       const card = document.createElement("div");
-      card.style.cssText = "border:1px solid var(--border,#334155);border-radius:8px;padding:0.75rem;margin-bottom:0.65rem;";
+      card.className = "job-inbox-card";
       const head = document.createElement("div");
-      head.style.cssText = "display:flex;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;align-items:center;";
+      head.className = "job-inbox-card-head";
       const link = document.createElement("a");
       link.href = lead.url || "#";
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = lead.display_title || lead.url;
-      link.style.fontWeight = "600";
+      link.className = "job-inbox-card-title";
       const meta = document.createElement("span");
       meta.className = "hint";
       meta.textContent = lead.meta_label || "";
@@ -1725,14 +1725,15 @@
 
       if (lead.note) {
         const note = document.createElement("p");
-        note.style.margin = "0.4rem 0 0";
+        note.className = "job-inbox-card-note";
         note.textContent = lead.note;
         card.appendChild(note);
       }
 
       const controls = document.createElement("div");
-      controls.style.cssText = "display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;margin-top:0.6rem;";
+      controls.className = "job-inbox-controls";
       const select = document.createElement("select");
+      select.className = "job-inbox-status-select";
       statusOptions.forEach(([val, label]) => {
         const opt = document.createElement("option");
         opt.value = val;
@@ -1744,8 +1745,6 @@
       replyInput.type = "text";
       replyInput.placeholder = "Reply to Yin-Chen…";
       replyInput.value = lead.reply || "";
-      replyInput.style.flex = "1";
-      replyInput.style.minWidth = "180px";
 
       const saveBtn = document.createElement("button");
       saveBtn.type = "button";
@@ -1779,16 +1778,35 @@
   }
 
   async function loadJobInbox() {
-    if (!state.apiBase) return;
     const countEl = document.getElementById("job-inbox-count");
+    const listEl = document.getElementById("job-inbox-list");
+    if (!state.apiBase) {
+      if (countEl) countEl.textContent = "offline";
+      if (listEl) listEl.innerHTML = '<p class="empty">No API base URL configured (check Admin → Connection).</p>';
+      return;
+    }
     try {
       const resp = await AdminAuth.fetchWithAuth(`${state.apiBase}/api/admin/job-inbox`);
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      if (!resp.ok) {
+        const msg =
+          resp.status === 401
+            ? "Unauthorized — sign in with your admin key in Admin → Connection."
+            : resp.status === 404
+              ? "Job inbox endpoint not found on API (redeploy Cloud Run or restart local server)."
+              : `API error (HTTP ${resp.status}).`;
+        throw new Error(msg);
+      }
       const data = await resp.json();
       setJobInboxLink(data.token || "");
       renderJobInboxList(data.leads || [], data.statuses);
-    } catch (_) {
+    } catch (err) {
       if (countEl) countEl.textContent = "offline";
+      if (listEl) {
+        const p = document.createElement("p");
+        p.className = "empty";
+        p.textContent = err.message || "Could not load job inbox.";
+        listEl.replaceChildren(p);
+      }
     }
   }
 
@@ -1809,12 +1827,12 @@
     if (state.apiBase) {
       setStatus(document.getElementById("run-status"), `API: ${state.apiBase}`, "ok");
     }
+    void loadJobInbox();
     try {
       await loadDashboardData();
     } catch (_) {
       /* hydrateFromStatic already surfaced error in board */
     }
-    void loadJobInbox();
   }
 
   async function init() {

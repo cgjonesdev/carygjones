@@ -1068,3 +1068,65 @@ body.login-mode main {
     align-items: flex-start;
   }
 }
+
+.job-inbox-body {
+  padding: 0 1.25rem 1.25rem;
+}
+
+.job-inbox-body p.hint {
+  margin-bottom: 0.75rem;
+}
+
+.job-inbox-list {
+  margin-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.job-inbox-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.75rem 0.9rem;
+}
+
+.job-inbox-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.job-inbox-card-title {
+  font-weight: 600;
+}
+
+.job-inbox-card-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.job-inbox-controls {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.65rem;
+}
+
+.job-inbox-status-select {
+  width: auto;
+  min-width: 8.5rem;
+}
+
+@media (max-width: 640px) {
+  .job-inbox-controls {
+    grid-template-columns: 1fr;
+  }
+  .job-inbox-status-select {
+    width: 100%;
+  }
+}
