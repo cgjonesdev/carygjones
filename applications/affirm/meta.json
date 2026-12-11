@@ -1,0 +1,18 @@
+{
+  "company": "Affirm",
+  "client": null,
+  "role": "Senior Software Engineer, Backend (Loan Origination and Reporting)",
+  "location": "Remote (US; posting lists Madison, WI)",
+  "match_score": 89,
+  "status": "ready",
+  "created": "2026-10-07",
+  "updated": "2026-10-07",
+  "salary": "$195,000–$255,000 (CA band)",
+  "styling_notes": "Near-black type with a single clear green rule — Affirm's plain-language fintech, not a neon consumer app. Lead with Python pipelines, Airflow, MySQL/PostgreSQL, and financial reporting integrity.",
+  "notes": "Python, AWS, MySQL, Kubernetes, and Airflow ETL match the core ask. Spark is not on the resume — Airflow plus ECS/Fargate batch pipelines are the honest analog. Remote-first; CA pay band applies. Company apply link was not returned; apply from the LinkedIn job page. Only 10 applicants at fetch time.",
+  "apply_url": "https://www.linkedin.com/jobs/view/4465401225/",
+  "easy_apply": false,
+  "apply_method": "linkedin_external",
+  "linkedin_job_id": "4465401225",
+  "linkedin_thread_id": null
+}

@@ -1,0 +1,37 @@
+Source: https://jobs.veralto.com/global/en/job/R10269531/Operations-Systems-Analyst
+
+Company: Ott (a Veralto company)
+Role: Operations Systems Analyst
+Location: Fort Collins, Colorado, United States of America (On-site)
+Category: Manufacturing & Operations
+Job ID: R10269531
+Compensation: $78,000 - $85,000 USD per year + Bonus Pay
+
+About the role:
+As part of our team and the broader Veralto network, you'll support the development, optimization, and maintenance of business systems, analytics, and operational processes across the Operations organization. Reporting to the Operations Business Systems Manager, you'll lead defined ERP enhancement projects, strengthen business intelligence capabilities, improve data integrity, and deliver operational efficiencies, partnering closely with Operations, Supply Chain, Finance, IT, Engineering, and Production teams.
+
+This position is located in Fort Collins, CO, and is on-site.
+
+In this role, a typical day will look like:
+- Leading Microsoft Dynamics 365 Business Central enhancement projects, partnering with stakeholders to gather requirements and define business system solutions.
+- Developing and maintaining Power BI dashboards, KPI reporting, and analytical data models, along with the reporting library and its documentation.
+- Coordinating UAT activities and validating system enhancements before deployment.
+- Supporting ERP data migrations and maintaining business system data integrity.
+- Monitoring and maintaining the Consumption Based Procurement/Production (CBP) report and its automated processing.
+- Supporting MCRs, inventory processes, reconciliation activities, and operational reporting.
+- Maintaining and continuously improving the Sales & Operations Planning (S&OP) demand planning framework, aligning demand forecasts with production capacity, inventory strategy, procurement, and business objectives.
+- Identifying and implementing process improvements that reduce waste and improve service levels, working closely with the ERP project manager and outside software vendors.
+
+The essential requirements of the job include:
+- 3+ years of experience in business systems, analytics, or operational excellence roles.
+- Hands-on experience with Dynamics 365 Business Central, Power BI, SQL, SharePoint, and Microsoft Office.
+- Proven track record of driving process improvements and cross-functional initiatives.
+- Strong communication and analytical skills, with a demonstrated ability to influence stakeholders.
+- Solid understanding of manufacturing operations and the business processes that support them.
+
+It would be a plus if you also possess previous experience in:
+- Bachelor's degree in Business, Information Systems, Supply Chain, Operations, or equivalent experience.
+- APICS/ASCM CPIM, CSCP, or a related professional certification.
+- Lean Manufacturing or operational excellence environments, including training in TPS, Lean Supply Chain, or Inventory Management.
+- Power Automate, reporting governance, and business intelligence platforms.
+- Supporting global operational teams and cross-functional initiatives.

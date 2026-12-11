@@ -1,0 +1,17 @@
+{
+  "company": "Healthy Avocado (Craigslist, Berkeley)",
+  "client": null,
+  "role": "FileMaker/AppleScript Programmer (ChatGPT integration script)",
+  "location": "Berkeley, CA (SF Bay Area) \u2014 remote work likely feasible",
+  "match_score": 60,
+  "status": "ready",
+  "created": "2026-10-07",
+  "updated": "2026-10-07",
+  "salary": "$65/hr quoted (contract; hourly/project)",
+  "styling_notes": "Avocado-green accent; LLM/OpenAI API integration and Office/VBA scripting lead the skills list.",
+  "notes": "Lead forwarded by Yin-Chen Chang (posted 2026-09-17). Wants a FileMaker/AppleScript script that sends a question to ChatGPT and saves the answer to a FileMaker field or spreadsheet; asks for experience in exactly this area and a rate. Gap: no FileMaker or AppleScript on resume \u2014 stated upfront in reply; pitched via OpenAI API integration + Insert from URL approach. Rate $65/hr is a placeholder matching the CRM gig \u2014 Cary to confirm before sending.",
+  "apply_url": "https://www.craigslist.org/view/d/berkeley-filemaker-apple-programmer/wop214uAASyoQK6UQ7k7Kr",
+  "apply_method": "craigslist",
+  "contact_email": "b36937d90e583c93a2e1dd3f189336e6@job.craigslist.org",
+  "gmail_draft_id": "r1529482908263667495"
+}

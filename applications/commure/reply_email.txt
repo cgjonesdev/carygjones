@@ -1,14 +1,23 @@
-Subject: Re: Application for Senior Software Engineer, AI Integrations
+Subject: Re: Staff Backend Engineer at Commure
 
-Hi Commure Talent Team,
+Hi Commure team,
 
-Thank you for considering my application for the Senior Software Engineer, AI Integrations position. I am very excited about the opportunity to potentially join Commure and contribute to your innovative work in healthcare technology.
+Thank you for reaching out about the Staff Backend Engineer opportunity with Commure. I'm very interested and would welcome the chance to move forward.
 
-Please let me know if there are any further materials or information I can provide to assist in your decision-making process.
+A quick summary of my fit:
 
-Looking forward to the next steps.
+• Python services. FastAPI, Flask, and Django microservices on AWS, with API latency under 120ms and a 45% throughput gain on ECS/Fargate.
+• Healthcare at production scale. At Alan Health I architected HIPAA-compliant REST APIs for 500k+ user profiles. Before that I spent five years at Hospira verifying hospital infusion-pump software, so I treat clinical reliability as a requirement, not a theme.
+• Platform and reliability. Docker, Kubernetes, CI/CD, and event-driven pipelines (ECS, Fargate, Airflow) processing 2.5M+ daily records at 99.95% accuracy. At Disney I kept financial reporting services at 99.99% uptime.
+• Leading delivery. Scrum Master for an offshore team, design and PR standards, and mentoring junior engineers at Fidelity on API contracts.
+
+I'm based in Santa Monica, CA, available for Los Angeles, CA (On-site), and the $200K–$250K range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
 
 Best regards,
 Cary Jones
-(cgjonesdev@gmail.com)
 (626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

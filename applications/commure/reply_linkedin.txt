@@ -1,14 +1,25 @@
-Hi — I'm interested in the Senior Software Engineer, AI Integrations role at Commure.
+LinkedIn message draft — AWAITING YOUR APPROVAL before send_message
 
-Quick fit summary:
-• 15+ years Python backend + healthcare: HIPAA-compliant APIs (500k+ profiles), regulated medical device verification (Hospira), and production LLM/RAG integration in engineering workflows.
-• End-to-end integration ownership: partner data pipelines, event-driven systems (2.5M+ daily transactions), AWS/GCP, Docker, observability, and on-call reliability.
-• Based in Temple City, CA — comfortable with LA hybrid; excited about Commure's AI-native healthcare platform mission.
+To: [Hiring manager / recruiter — paste LinkedIn profile URL]
+Re: Staff Backend Engineer at Commure
 
-Happy to share more or connect briefly. Resume attached if helpful.
+Hi [Name],
+
+I applied for the Staff Backend Engineer role at Commure (Los Angeles, on-site). The Python, FastAPI, and Kubernetes platform work is what I have been building, including HIPAA backends and regulated clinical systems.
+
+Quick fit:
+• 15+ years Python backend — FastAPI, Flask, Django — on AWS, Docker, and Kubernetes
+• HIPAA-compliant healthcare APIs at Alan Health, 500k+ user profiles
+• Five years verifying hospital infusion-pump software at Hospira
+• Based in Santa Monica, available on-site in Los Angeles
+
+Happy to walk through architecture work or jump on a short call.
 
 Best,
 Cary Jones
-(626) 272-2567
-cgjonesdev@gmail.com
 https://www.linkedin.com/in/cary-g-jones/
+
+---
+APPLY: LinkedIn job page (not Easy Apply). Upload applications/commure/resume.pdf
+URL: https://www.linkedin.com/jobs/view/4448557217/
+Salary: $200K–$250K

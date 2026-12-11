@@ -1,0 +1,16 @@
+Subject: AI trainer invite — Technical/Coding track
+
+Hi,
+
+Answers to your three questions:
+
+1. Track: Technical/Coding ($40/hr). Open to General/Writing as well.
+
+2. Background: Senior software engineer with 15+ years of professional experience, mostly Python (FastAPI, Django, Flask), plus JavaScript, SQL, and Go. I've led code reviews and design reviews as a technical lead, written and maintained large pytest suites (raised one team's coverage from 65% to 92%), and spent years in QA and test automation roles (Rackspace, Dell, Hospira medical devices), so following detailed rubrics and catching edge cases is familiar work. I use AI coding tools (Cursor, Claude, Copilot) daily and regularly review and correct model-generated code. Strong written English; I write technical documentation and specs routinely.
+
+3. Availability: I can complete the 60-minute evaluation within 24 hours of receiving the link.
+
+Could you also share which platform this is for before I register?
+
+Thanks,
+Cary

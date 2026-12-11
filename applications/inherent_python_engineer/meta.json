@@ -1,0 +1,21 @@
+{
+  "company": "Inherent Technologies (client TBD)",
+  "client": "Inherent Technologies",
+  "role": "Python Engineer",
+  "location": "Minneapolis, MN (Remote)",
+  "match_score": 91,
+  "status": "ready",
+  "created": "2026-10-07",
+  "updated": "2026-10-07",
+  "salary": null,
+  "styling_notes": "Deep indigo accent for an AI-platform/agent backend role; Python frameworks and AI/agentic skills lead the skills list, data stores and infra follow.",
+  "notes": "Recruiter: Amrit <amrit@inherenttech.com>. 1-year remote contract. Cary sent resume Jul 13; recruiter followed up Oct 6 ('Are you there?'). Gaps: LlamaIndex, Weaviate, Celery-style task queues, OIDC/JWT and API gateway/service mesh not explicit on resume \u2014 lean on LangChain, Pinecone/ChromaDB, Airflow/Pub/Sub, OAuth2. Ask about rate and C2C vs W2.",
+  "source_email": {
+    "message_id": "1a112baeaca1c7ed",
+    "thread_id": "19f4cd7c15aa32dc",
+    "subject": "Re: Python Engineer -Minneapolis, MN-Remote",
+    "sender": "amrit Inherent <amrit@inherenttech.com>"
+  },
+  "recruiter_name": "Amrit",
+  "gmail_draft_id": "r-1889952846520146913"
+}

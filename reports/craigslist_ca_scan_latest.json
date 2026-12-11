@@ -1,0 +1,1444 @@
+{
+  "phase": "craigslist_scan",
+  "jobs_found": 3625,
+  "search_url": "https://www.craigslist.org/search/subarea/lac?cat=ggg",
+  "search_regions": [
+    {
+      "label": "LA Central gigs",
+      "url": "https://www.craigslist.org/search/subarea/lac?cat=ggg"
+    },
+    {
+      "label": "Bakersfield gigs",
+      "url": "https://bakersfield.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Bakersfield computer gigs",
+      "url": "https://bakersfield.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Chico gigs",
+      "url": "https://chico.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Chico computer gigs",
+      "url": "https://chico.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Fresno / Madera gigs",
+      "url": "https://fresno.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Fresno / Madera computer gigs",
+      "url": "https://fresno.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Gold Country gigs",
+      "url": "https://goldcountry.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Gold Country computer gigs",
+      "url": "https://goldcountry.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Hanford-Corcoran gigs",
+      "url": "https://hanford.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Hanford-Corcoran computer gigs",
+      "url": "https://hanford.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Humboldt gigs",
+      "url": "https://humboldt.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Humboldt computer gigs",
+      "url": "https://humboldt.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Imperial County gigs",
+      "url": "https://imperial.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Imperial County computer gigs",
+      "url": "https://imperial.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Inland Empire gigs",
+      "url": "https://inlandempire.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Inland Empire computer gigs",
+      "url": "https://inlandempire.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "LA Central gigs",
+      "url": "https://losangeles.craigslist.org/search/ggg"
+    },
+    {
+      "label": "LA Central computer gigs",
+      "url": "https://losangeles.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Mendocino gigs",
+      "url": "https://mendocino.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Mendocino computer gigs",
+      "url": "https://mendocino.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Merced gigs",
+      "url": "https://merced.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Merced computer gigs",
+      "url": "https://merced.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Modesto gigs",
+      "url": "https://modesto.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Modesto computer gigs",
+      "url": "https://modesto.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Monterey Bay gigs",
+      "url": "https://monterey.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Monterey Bay computer gigs",
+      "url": "https://monterey.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Orange County gigs",
+      "url": "https://orangecounty.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Orange County computer gigs",
+      "url": "https://orangecounty.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Palm Springs gigs",
+      "url": "https://palmsprings.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Palm Springs computer gigs",
+      "url": "https://palmsprings.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Redding gigs",
+      "url": "https://redding.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Redding computer gigs",
+      "url": "https://redding.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Sacramento gigs",
+      "url": "https://sacramento.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Sacramento computer gigs",
+      "url": "https://sacramento.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "San Diego gigs",
+      "url": "https://sandiego.craigslist.org/search/ggg"
+    },
+    {
+      "label": "San Diego computer gigs",
+      "url": "https://sandiego.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "SF Bay Area gigs",
+      "url": "https://sfbay.craigslist.org/search/ggg"
+    },
+    {
+      "label": "SF Bay Area computer gigs",
+      "url": "https://sfbay.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "San Luis Obispo gigs",
+      "url": "https://slo.craigslist.org/search/ggg"
+    },
+    {
+      "label": "San Luis Obispo computer gigs",
+      "url": "https://slo.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Santa Barbara gigs",
+      "url": "https://santabarbara.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Santa Barbara computer gigs",
+      "url": "https://santabarbara.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Santa Maria gigs",
+      "url": "https://santamaria.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Santa Maria computer gigs",
+      "url": "https://santamaria.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Siskiyou gigs",
+      "url": "https://siskiyou.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Siskiyou computer gigs",
+      "url": "https://siskiyou.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Stockton gigs",
+      "url": "https://stockton.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Stockton computer gigs",
+      "url": "https://stockton.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Susanville gigs",
+      "url": "https://susanville.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Susanville computer gigs",
+      "url": "https://susanville.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Ventura County gigs",
+      "url": "https://ventura.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Ventura County computer gigs",
+      "url": "https://ventura.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Visalia-Tulare gigs",
+      "url": "https://visalia.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Visalia-Tulare computer gigs",
+      "url": "https://visalia.craigslist.org/search/ggg?query=computer"
+    },
+    {
+      "label": "Yuba-Sutter gigs",
+      "url": "https://yubasutter.craigslist.org/search/ggg"
+    },
+    {
+      "label": "Yuba-Sutter computer gigs",
+      "url": "https://yubasutter.craigslist.org/search/ggg?query=computer"
+    }
+  ],
+  "min_score": 58,
+  "generated": [],
+  "skipped": [
+    {
+      "slug": "craigslist_long_beach_web_developer_part_time",
+      "score": 89,
+      "reason": "already tracked",
+      "apply_url": "https://www.craigslist.org/view/d/long-beach-web-developer-part-time/x4cCFC47CPYeKPg1ZpU4A6"
+    },
+    {
+      "slug": "craigslist_redwood_city_memory_developer_in_house",
+      "score": 75,
+      "reason": "already tracked",
+      "apply_url": "https://www.craigslist.org/view/d/redwood-city-memory-developer-in-house/mXmA96EcxWU9a42c1MovVY"
+    },
+    {
+      "slug": "craigslist_oceanside_web_developer",
+      "score": 53,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/oceanside-web-developer/sDiDTtpXRT4sgw3c6mq1zQ"
+    },
+    {
+      "slug": "craigslist_long_beach_web_developer_part_time",
+      "score": 53,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/long-beach-web-developer-part-time/fC11YFegidBE3osh6cPmDC"
+    },
+    {
+      "slug": "craigslist_long_beach_web_developer_part_time",
+      "score": 53,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/long-beach-web-developer-part-time/x4cCFC47CPYeKPg1ZpU4A6"
+    },
+    {
+      "slug": "craigslist_san_gabriel_seeking_admin_basic_office",
+      "score": 51,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/san-gabriel-seeking-admin-basic-office/x4Z8A1rmwPhetnpJnCJ894"
+    },
+    {
+      "slug": "craigslist_san_gabriel_seeking_admin_basic_office",
+      "score": 51,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/san-gabriel-seeking-admin-basic-office/pHMPoWi1JLVAsdfoMrtHAC"
+    },
+    {
+      "slug": "craigslist_fresno_software_development_training",
+      "score": 51,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/fresno-software-development-training/ekKbPHxkvai2r6STQ61gcF"
+    },
+    {
+      "slug": "craigslist_commercial_pressure_washing",
+      "score": 50,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/los-angeles-commercial-pressure-washing/uDHnZZy5xNcsL6QSNHJad6"
+    },
+    {
+      "slug": "craigslist_hemet_podcast_setup_computer_tech_needed",
+      "score": 49,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/hemet-podcast-setup-computer-tech-needed/8wzYuB7kgAbM31NT3gGAHR"
+    },
+    {
+      "slug": "craigslist_culver_city_voicedata_audio_video",
+      "score": 49,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-voicedata-audio-video/gxpcgQSqe8g9vgLoXNkVBB"
+    },
+    {
+      "slug": "craigslist_san_francisco_pt_property_manager_with",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/san-francisco-pt-property-manager-with/jkXrdhQC4NTFukehqJPx67"
+    },
+    {
+      "slug": "craigslist_beverly_hills_property_manager_inland",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/beverly-hills-property-manager-inland/99vfoXD2LkK2QP3eKvTU75"
+    },
+    {
+      "slug": "craigslist_palm_springs_ai_developer_training_and",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/palm-springs-ai-developer-training-and/mFr8Ev22BCsCknbkJVKMuc"
+    },
+    {
+      "slug": "craigslist_fresno_train_as_an_ai_developer_and_get",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/fresno-train-as-an-ai-developer-and-get/r52PiTvCGUSd7RXd3cmpa2"
+    },
+    {
+      "slug": "craigslist_modesto_train_as_an_ai_developer_and",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/modesto-train-as-an-ai-developer-and/8n4XXq4nM1uBKLwAP3Espt"
+    },
+    {
+      "slug": "craigslist_oroville_asset_manager_property_manager",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/oroville-asset-manager-property-manager/er8mia2L5umCvj2SvSfVpT"
+    },
+    {
+      "slug": "craigslist_oroville_property_manager_relationship",
+      "score": 47,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/oroville-property-manager-relationship/hGRc8z1qqdiQ8xz7dukBYs"
+    },
+    {
+      "slug": "craigslist_san_jose_dating_app_profile_tech",
+      "score": 46,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/san-jose-dating-app-profile-tech/nF9XZasnY11Dbp4nMB9LMv"
+    },
+    {
+      "slug": "craigslist_del_mar_live_in_light_housekeeping_meal",
+      "score": 46,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/del-mar-live-in-light-housekeeping-meal/27o9cACBq8L1STQz329zdr"
+    },
+    {
+      "slug": "craigslist_carmichael_are_you_jack_of_all_trades",
+      "score": 45,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/carmichael-are-you-jack-of-all-trades/oSd6e1KwjcAKaNJ126XNjF"
+    },
+    {
+      "slug": "craigslist_brea_cnc_programmer_using_mastercam_for",
+      "score": 45,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/brea-cnc-programmer-using-mastercam-for/3FtW9Bsa2w1esKkXBB6bTN"
+    },
+    {
+      "slug": "craigslist_lamont_python_development_training",
+      "score": 45,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/lamont-python-development-training/wdAVW7vk7dxYHHHgjKu7gN"
+    },
+    {
+      "slug": "craigslist_santa_barbara_studio_designer_software",
+      "score": 45,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/santa-barbara-studio-designer-software/5jkh93kAyn6x9vv6bNFm3E"
+    },
+    {
+      "slug": "craigslist_san_mateo_clone_dual_boot_linux_and_win",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/san-mateo-clone-dual-boot-linux-and-win/mKSD5rfbeqcqHX7Und6BB1"
+    },
+    {
+      "slug": "craigslist_costa_mesa_computer",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/costa-mesa-computer/7ttWUYFUnwLDehNMWKqmbp"
+    },
+    {
+      "slug": "craigslist_lemon_grove_computer_guru_communicator",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/lemon-grove-computer-guru-communicator/g4sjJDDCcyoKKLECQvWoXB"
+    },
+    {
+      "slug": "craigslist_paid_computer_vision_ai",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/los-angeles-paid-computer-vision-ai/7TPqkJbvpszCAb3oAYmqPH"
+    },
+    {
+      "slug": "craigslist_cerritos_paid_computer_vision_ai",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/cerritos-paid-computer-vision-ai/iWrqLFCgCoXZVe4deUXdeU"
+    },
+    {
+      "slug": "craigslist_lemon_grove_computer_guru_communicator",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/lemon-grove-computer-guru-communicator/4DgUdT9YaiQRWsAUeQ1dGU"
+    },
+    {
+      "slug": "craigslist_santa_ana_hundreds_needed_for_high",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/santa-ana-hundreds-needed-for-high/7hGyGgwaPvaDXuaFjv4KtS"
+    },
+    {
+      "slug": "craigslist_san_diego_hundreds_needed_for_high",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/san-diego-hundreds-needed-for-high/iKgrSHak3L53wrbwjCcjoq"
+    },
+    {
+      "slug": "craigslist_escondido_female_full_time_fri_mon_live",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/escondido-female-full-time-fri-mon-live/c8WV732A9bAtebfMnvAobC"
+    },
+    {
+      "slug": "craigslist_culver_city_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/dBa1Fk3Gd4dz6LD9S8dUMX"
+    },
+    {
+      "slug": "craigslist_culver_city_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/tGVs3niizu2LrV2GAhcpry"
+    },
+    {
+      "slug": "craigslist_culver_city_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/7S7GLbjnYpPoYP5VMww13N"
+    },
+    {
+      "slug": "craigslist_culver_city_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/xjspyeo6nT1kMugKfNNdB2"
+    },
+    {
+      "slug": "craigslist_culver_city_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/oaYSgqDVFAigb4YsuNdUup"
+    },
+    {
+      "slug": "craigslist_culver_city_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/hJPPS63UbXTPyW8m1it1Qm"
+    },
+    {
+      "slug": "craigslist_female_live_in_assistant",
+      "score": 43,
+      "reason": "below threshold (title-only)",
+      "apply_url": "https://www.craigslist.org/view/d/los-angeles-female-live-in-assistant/2fPPJpTdP4xU1s58sguzxM"
+    }
+  ],
+  "errors": [],
+  "fetch_errors": [],
+  "title_shortlist": [
+    {
+      "title": "Web Developer $0 Oceanside",
+      "url": "https://www.craigslist.org/view/d/oceanside-web-developer/sDiDTtpXRT4sgw3c6mq1zQ",
+      "score": 53,
+      "profile": "cary",
+      "region": "San Diego computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Web Developer (Part-Time) $0 long beach / 562",
+      "url": "https://www.craigslist.org/view/d/long-beach-web-developer-part-time/fC11YFegidBE3osh6cPmDC",
+      "score": 53,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Web Developer (Part-Time) $0 long beach / 562",
+      "url": "https://www.craigslist.org/view/d/long-beach-web-developer-part-time/x4cCFC47CPYeKPg1ZpU4A6",
+      "score": 53,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Seeking Admin / Basic Office Computer Skills for Live-in Position $0 Temple City / Pasadena",
+      "url": "https://www.craigslist.org/view/d/san-gabriel-seeking-admin-basic-office/x4Z8A1rmwPhetnpJnCJ894",
+      "score": 51,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Seeking Admin / Basic Office Computer Skills for Live-in Position $0 Temple City / Pasadena",
+      "url": "https://www.craigslist.org/view/d/san-gabriel-seeking-admin-basic-office/pHMPoWi1JLVAsdfoMrtHAC",
+      "score": 51,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Software Development Training for Building a Technology Career $0",
+      "url": "https://www.craigslist.org/view/d/fresno-software-development-training/ekKbPHxkvai2r6STQ61gcF",
+      "score": 51,
+      "profile": "cary",
+      "region": "Fresno / Madera gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "COMMERCIAL PRESSURE WASHING / ARTIFICIAL TURF DEEP CLEANING NEEDED $0 highland park",
+      "url": "https://www.craigslist.org/view/d/los-angeles-commercial-pressure-washing/uDHnZZy5xNcsL6QSNHJad6",
+      "score": 50,
+      "profile": "couple",
+      "region": "LA Central gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Podcast Setup Computer Tech needed $0 Hemet",
+      "url": "https://www.craigslist.org/view/d/hemet-podcast-setup-computer-tech-needed/8wzYuB7kgAbM31NT3gGAHR",
+      "score": 49,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Voice&Data/Audio-Video/Security/CCTV/ Home-Integration technician $0 Culver City / Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-voicedata-audio-video/gxpcgQSqe8g9vgLoXNkVBB",
+      "score": 49,
+      "profile": "cary",
+      "region": "LA Central gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "PT Property Manager with Experience Needed 30 Hours a week $0 SF",
+      "url": "https://www.craigslist.org/view/d/san-francisco-pt-property-manager-with/jkXrdhQC4NTFukehqJPx67",
+      "score": 47,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Property manager Inland empire $0 san gabriel valley",
+      "url": "https://www.craigslist.org/view/d/beverly-hills-property-manager-inland/99vfoXD2LkK2QP3eKvTU75",
+      "score": 47,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "AI Developer Training and Getting a Tech Job $0",
+      "url": "https://www.craigslist.org/view/d/palm-springs-ai-developer-training-and/mFr8Ev22BCsCknbkJVKMuc",
+      "score": 47,
+      "profile": "cary",
+      "region": "Palm Springs gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Train as an AI Developer and Get a Tech Job $0",
+      "url": "https://www.craigslist.org/view/d/fresno-train-as-an-ai-developer-and-get/r52PiTvCGUSd7RXd3cmpa2",
+      "score": 47,
+      "profile": "cary",
+      "region": "Fresno / Madera gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Train as an AI Developer and Get a Tech Job $0",
+      "url": "https://www.craigslist.org/view/d/modesto-train-as-an-ai-developer-and/8n4XXq4nM1uBKLwAP3Espt",
+      "score": 47,
+      "profile": "cary",
+      "region": "Modesto gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Asset Manager - Property Manager - Single Asset $0 Oroville",
+      "url": "https://www.craigslist.org/view/d/oroville-asset-manager-property-manager/er8mia2L5umCvj2SvSfVpT",
+      "score": 47,
+      "profile": "cary",
+      "region": "Chico gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Property Manager - Relationship Manager $0 Oroville",
+      "url": "https://www.craigslist.org/view/d/oroville-property-manager-relationship/hGRc8z1qqdiQ8xz7dukBYs",
+      "score": 47,
+      "profile": "cary",
+      "region": "Chico gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Dating App Profile Tech Consultant (Tinder, Hinge, Match) $0 san jose downtown",
+      "url": "https://www.craigslist.org/view/d/san-jose-dating-app-profile-tech/nF9XZasnY11Dbp4nMB9LMv",
+      "score": 46,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Live in light housekeeping/meal prep/shopping/errands (Carmel valley) $0 city of san diego",
+      "url": "https://www.craigslist.org/view/d/del-mar-live-in-light-housekeeping-meal/27o9cACBq8L1STQz329zdr",
+      "score": 46,
+      "profile": "yin-chen",
+      "region": "San Diego gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Are you a jack of all trades / hardware + software/ electronics? $0 Carmichael",
+      "url": "https://www.craigslist.org/view/d/carmichael-are-you-jack-of-all-trades/oSd6e1KwjcAKaNJ126XNjF",
+      "score": 45,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "CNC Programmer using MasterCam for Mold Making Shop $0",
+      "url": "https://www.craigslist.org/view/d/brea-cnc-programmer-using-mastercam-for/3FtW9Bsa2w1esKkXBB6bTN",
+      "score": 45,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Python Development Training & Experience $0",
+      "url": "https://www.craigslist.org/view/d/lamont-python-development-training/wdAVW7vk7dxYHHHgjKu7gN",
+      "score": 45,
+      "profile": "cary",
+      "region": "Bakersfield gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Studio Designer Software General Help $0 Santa Barbara",
+      "url": "https://www.craigslist.org/view/d/santa-barbara-studio-designer-software/5jkh93kAyn6x9vv6bNFm3E",
+      "score": 45,
+      "profile": "cary",
+      "region": "Santa Barbara gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "--Clone dual boot Linux and Win 11 SSD to a 2TB SSD--- $0 foster city",
+      "url": "https://www.craigslist.org/view/d/san-mateo-clone-dual-boot-linux-and-win/mKSD5rfbeqcqHX7Und6BB1",
+      "score": 43,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Computer $0",
+      "url": "https://www.craigslist.org/view/d/costa-mesa-computer/7ttWUYFUnwLDehNMWKqmbp",
+      "score": 43,
+      "profile": "cary",
+      "region": "Orange County computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Computer GURU/communicator $0 Lemon Grove",
+      "url": "https://www.craigslist.org/view/d/lemon-grove-computer-guru-communicator/g4sjJDDCcyoKKLECQvWoXB",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Diego computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udcbb Paid Computer Vision AI Research \u2013 $270\u2013$375 for One Session $0 central LA 213/323",
+      "url": "https://www.craigslist.org/view/d/los-angeles-paid-computer-vision-ai/7TPqkJbvpszCAb3oAYmqPH",
+      "score": 43,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udcbb Paid Computer Vision AI Research \u2013 $270\u2013$375 for One Session $0 central LA 213/323",
+      "url": "https://www.craigslist.org/view/d/cerritos-paid-computer-vision-ai/iWrqLFCgCoXZVe4deUXdeU",
+      "score": 43,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Computer GURU/communicator $0 Lemon Grove",
+      "url": "https://www.craigslist.org/view/d/lemon-grove-computer-guru-communicator/4DgUdT9YaiQRWsAUeQ1dGU",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83c\udf0e Hundreds Needed For High-Paying Market Research & Product Trials $0 Online: Computer or Phone",
+      "url": "https://www.craigslist.org/view/d/santa-ana-hundreds-needed-for-high/7hGyGgwaPvaDXuaFjv4KtS",
+      "score": 43,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83c\udf0e Hundreds Needed For High-Paying Market Research & Product Trials $0 Online: Computer or Phone",
+      "url": "https://www.craigslist.org/view/d/san-diego-hundreds-needed-for-high/iKgrSHak3L53wrbwjCcjoq",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "FEMALE Full-Time (Fri-Mon) Live-In Personal Care Assistant (PCA) $0 Escondido",
+      "url": "https://www.craigslist.org/view/d/escondido-female-full-time-fri-mon-live/c8WV732A9bAtebfMnvAobC",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/dBa1Fk3Gd4dz6LD9S8dUMX",
+      "score": 43,
+      "profile": "cary",
+      "region": "Bakersfield gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/tGVs3niizu2LrV2GAhcpry",
+      "score": 43,
+      "profile": "cary",
+      "region": "Fresno / Madera gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/7S7GLbjnYpPoYP5VMww13N",
+      "score": 43,
+      "profile": "cary",
+      "region": "Hanford-Corcoran gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/xjspyeo6nT1kMugKfNNdB2",
+      "score": 43,
+      "profile": "cary",
+      "region": "Imperial County gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/oaYSgqDVFAigb4YsuNdUup",
+      "score": 43,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/hJPPS63UbXTPyW8m1it1Qm",
+      "score": 43,
+      "profile": "cary",
+      "region": "LA Central gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/los-angeles-female-live-in-assistant/2fPPJpTdP4xU1s58sguzxM",
+      "score": 43,
+      "profile": "cary",
+      "region": "Palm Springs gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/2fQ4vHob73atqeaEGZ7ZEp",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/p1Pj8QpjnTUpFVyNyh5LmE",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Female Live-In Assistant $0 Westside",
+      "url": "https://www.craigslist.org/view/d/culver-city-female-live-in-assistant/2UsvAfjj2gzGoqvhJwGTC9",
+      "score": 43,
+      "profile": "cary",
+      "region": "Visalia-Tulare gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "LIVE-IN HOME & PERSONAL ASSISTANT \u2013 PALM DESERT / EL PASEO $0 Palm Desert",
+      "url": "https://www.craigslist.org/view/d/indian-wells-live-in-home-personal/aK3q2GprUkFHqgteqT1QAC",
+      "score": 43,
+      "profile": "cary",
+      "region": "Palm Springs gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "LIVE-IN PROPERTY CARETAKER \u2014 FREE HOUSING $0 Aguanga",
+      "url": "https://www.craigslist.org/view/d/aguanga-live-in-property-caretaker-free/aAm8pou6xSbZkbFcWmiuyW",
+      "score": 43,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "ROOFING SUBCONTRACTORS WANTED $0",
+      "url": "https://www.craigslist.org/view/d/riverside-roofing-subcontractors-wanted/rX3zWBbXfQfhjDWVV66qkm",
+      "score": 43,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "ROOFING SUBCONTRACTORS WANTED $0",
+      "url": "https://www.craigslist.org/view/d/anaheim-roofing-subcontractors-wanted/o2ndB4GUymEZkEkb1LLNCx",
+      "score": 43,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "ROOFING SUBCONTRACTORS WANTED $0",
+      "url": "https://www.craigslist.org/view/d/palm-springs-roofing-subcontractors/96QcD17HHU3F6YP9SSNTQD",
+      "score": 43,
+      "profile": "cary",
+      "region": "Palm Springs gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "ROOFING SUBCONTRACTORS WANTED $0 central LA 213/323",
+      "url": "https://www.craigslist.org/view/d/los-angeles-roofing-subcontractors/pvh9VBmBFEnDWEHpPN4jsZ",
+      "score": 43,
+      "profile": "cary",
+      "region": "LA Central gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "ROOFING SUBCONTRACTORS WANTED $0 central LA 213/323",
+      "url": "https://www.craigslist.org/view/d/burbank-roofing-subcontractors-wanted/sbMaNTbKUvfQ69wtmd7avC",
+      "score": 43,
+      "profile": "cary",
+      "region": "LA Central gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "ROOFING SUBCONTRACTORS WANTED $0 city of san diego",
+      "url": "https://www.craigslist.org/view/d/san-diego-roofing-subcontractors-wanted/4AWg1UrH2hBWYtsjA2V6Z3",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Roofing Subcontractor Crews Wanted \u2013 Central Coast $0 Santa Barbara County / San Luis Obispo County",
+      "url": "https://www.craigslist.org/view/d/san-luis-obispo-roofing-subcontractor/8NCsK8at1qcgXiu16wFNHm",
+      "score": 43,
+      "profile": "cary",
+      "region": "San Luis Obispo gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Roofing Subcontractor Crews Wanted \u2013 Central Coast $0 Santa Barbara County / San Luis Obispo County",
+      "url": "https://www.craigslist.org/view/d/santa-barbara-roofing-subcontractor/qa3qKM7HB4tRTaQaAH5Feg",
+      "score": 43,
+      "profile": "cary",
+      "region": "Santa Barbara gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Roofing Subcontractor Crews Wanted \u2013 Central Coast $0 Santa Barbara County / San Luis Obispo County",
+      "url": "https://www.craigslist.org/view/d/santa-maria-roofing-subcontractor-crews/ap2Qv8T1iQRqXReEvUDS56",
+      "score": 43,
+      "profile": "cary",
+      "region": "Santa Maria gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Roofing Subcontractor Crews Wanted \u2013 Central Coast $0 Santa Barbara County / San Luis Obispo County",
+      "url": "https://www.craigslist.org/view/d/ventura-roofing-subcontractor-crews/fAfxEbUfRmUxnfQgY1FtjJ",
+      "score": 43,
+      "profile": "cary",
+      "region": "Ventura County gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Section 3 & M/WBE Subcontractors Wanted $0 Sacamento",
+      "url": "https://www.craigslist.org/view/d/sacramento-section-wbe-subcontractors/eNkoFeMECuVUeLVjP29isH",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Seeking Section 3 and M/WBE Subcontractors $0 Sacramento County",
+      "url": "https://www.craigslist.org/view/d/sacramento-seeking-section-and-wbe/syXQmrs2Nufd6BLdJ5iF3o",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Seeking Section 3 and M/WBE Subcontractors (Sacramento County) $0 Sacramento County",
+      "url": "https://www.craigslist.org/view/d/sacramento-seeking-section-and-wbe/eGCDQc3tNsbeHLL49CYjSn",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Seeking Section 3 and M/WBE Subcontractors (Sacramento County) $0 Sacramento County",
+      "url": "https://www.craigslist.org/view/d/sacramento-seeking-section-and-wbe/aeRd86i25nVW1Yb8MX3wGv",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Seeking Section 3/MBE/WBE Subcontractors 3725 Cypress A8 & C36 (Sacram $0 Sacramento",
+      "url": "https://www.craigslist.org/view/d/sacramento-seeking-section-mbe-wbe/sdR5BZZeUsRNzvZMbALytG",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "Seeking Section 3/MBE/WBE Subcontractors 5251 Young St #C & #D, 5731 D $0 Sacramento",
+      "url": "https://www.craigslist.org/view/d/sacramento-seeking-section-mbe-wbe/uoki6EHVZi5fAxTgJzeY5Q",
+      "score": 43,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": false
+    },
+    {
+      "title": "A/V & Livestream Technician Needed \u2013 One-Day Conference \u2013 $400 $0 South Pasadena",
+      "url": "https://www.craigslist.org/view/d/south-pasadena-v-livestream-technician/cgNSoMCNRPRBEXSvqXpK8X",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Developers/Marketers: Turn Skills Into $30-50K Free 5-Month Mentorship $0 Southern California",
+      "url": "https://www.craigslist.org/view/d/west-hollywood-developers-marketers/xpZgfbe8yLrLCxjpoFdFiV",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Experienced Low Voltage / AV Tech Needed \u2013 Finish Residential Project $0 Laguna Hills",
+      "url": "https://www.craigslist.org/view/d/laguna-hills-experienced-low-voltage-av/5jEsiVNMBKv6UfsvGFFW2g",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Fiber tech to attach new SC connector $0 Mission Bay",
+      "url": "https://www.craigslist.org/view/d/san-francisco-fiber-tech-to-attach-new/nPzDVbzZdpxaEfwDQNNPfZ",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Gamers & Tech Lovers Wanted: $150 / 1-Hour In-Person Study $0 burlingame",
+      "url": "https://www.craigslist.org/view/d/burlingame-gamers-tech-lovers-wanted/vsRevPkecn8BzAcuShBFKE",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Gamers & Tech Lovers Wanted: $150 / 1-Hour In-Person Study $0 burlingame",
+      "url": "https://www.craigslist.org/view/d/burlingame-gamers-tech-lovers-wanted/peGJQMSQgh5tefyXCwgB2c",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Get Paid to Read for a Tech Study $0 San Francisco",
+      "url": "https://www.craigslist.org/view/d/san-francisco-get-paid-to-read-for-tech/iNNo6tNnXYjbY1cVy76YUc",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Get Paid to Read for a Tech Study $0 San Francisco",
+      "url": "https://www.craigslist.org/view/d/san-francisco-get-paid-to-read-for-tech/a4z3H6XHgJyEp6xVf8Y1MQ",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Get Paid to Read for a Tech Study $0 San Francisco",
+      "url": "https://www.craigslist.org/view/d/san-francisco-get-paid-to-read-for-tech/bGnKc4AHW6EvgvXy8bxtv7",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Get Paid to Read for a Tech Study $0 San Jose downtown",
+      "url": "https://www.craigslist.org/view/d/san-jose-get-paid-to-read-for-tech-study/6Z4ge77JAdhcqHLR6oS71j",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "IT / Network Engineer \u2014 Contract, On-Site $0 Hawthorne",
+      "url": "https://www.craigslist.org/view/d/hawthorne-it-network-engineer-contract/nTKRdsfL34fQqtf68GHxQk",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "IT Technician Needed (SF) $0 downtown / civic / van ness",
+      "url": "https://www.craigslist.org/view/d/san-francisco-it-technician-needed-sf/aMwNTdgrgiiAzA1k9evLQx",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Memory Developer (in-house) | AI Robotics Training | PM Shift (2-10pm) $0 redwood city",
+      "url": "https://www.craigslist.org/view/d/redwood-city-memory-developer-in-house/mXmA96EcxWU9a42c1MovVY",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Quick Cash Opportunity for an Appliance repair technician $0 Chula Vista / San Diego",
+      "url": "https://www.craigslist.org/view/d/chula-vista-quick-cash-opportunity-for/1hRiXJYcPZtWCDkPXPyCBM",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "part-time Windows Home Office Network IT help. 3 workstations, ongoing $0 Monterey Park",
+      "url": "https://www.craigslist.org/view/d/monterey-park-part-time-windows-home/aWR8bwsGP1B8NsyBKDwYDQ",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udcbb Simple Remote Work \u2013 Flexible Online Opportunity From Home (No Experience $0 San Juan Capistrano",
+      "url": "https://www.craigslist.org/view/d/san-juan-capistrano-simple-remote-work/1Vay9Qvx9PXZfmgDQZHonU",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udccc Calling all IT Field Technicians!! | North Bay\ud83d\udcba\ud83d\udcbb\ud83d\udcbc $0 North bay",
+      "url": "https://www.craigslist.org/view/d/santa-rosa-calling-all-it-field/fR2DT6WbpYVAT1YmQ7G8Ym",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udccc Calling all IT Field Technicians!! | North LA \ud83d\udcbb\ud83d\udcbc FieldTechnicians $0 Santa Clarita",
+      "url": "https://www.craigslist.org/view/d/santa-clarita-calling-all-it-field/qHpUoHUaERcs7aAfEz8weJ",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udccc Calling all IT Field Technicians!! | North LA \ud83d\udcbb\ud83d\udcbc FieldTechnicians $0 Santa Clarita",
+      "url": "https://www.craigslist.org/view/d/santa-clarita-calling-all-it-field/rokdD1CUYv4hUN5P1P8jcE",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "\ud83d\udccc Calling all IT Field Technicians!! | San Diego \ud83d\udcba\ud83d\udcbb\ud83d\udcbc $0 San Diego",
+      "url": "https://www.craigslist.org/view/d/san-diego-calling-all-it-field/1BWm3SkENt6iDm6tcm8fiA",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego computer gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "$150/1Hr Tech Lovers/Gamers for On-Camera Project $0 burlingame",
+      "url": "https://www.craigslist.org/view/d/burlingame-150-1hr-tech-lovers-gamers/pwVyA7mfjCiSAxzhYJVQBU",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "$50/HR - SF Tech Week Brand Activation Staff - 2 Days / 4 Hours Total $0 city of san francisco",
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-hr-sf-tech-week-brand/fzjDD71V52vcftYk1ce6jr",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "AUTO BODY TECH NEEDED for occasional work $0 santa cruz",
+      "url": "https://www.craigslist.org/view/d/santa-cruz-auto-body-tech-needed-for/itzusK9cAYcXQcwfbmXyqW",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "COMMERCIAL APPLIANCE TECH / DOUBLE-STACK CONVECTION OVEN $0 OROVILLE CA",
+      "url": "https://www.craigslist.org/view/d/oroville-commercial-appliance-tech/hcZNUu6dZsXQz1bM68Dwqf",
+      "score": 41,
+      "profile": "cary",
+      "region": "Chico gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "COMMERCIAL DOOR TECH ICIAN REQUIRED $0",
+      "url": "https://www.craigslist.org/view/d/cathedral-city-commercial-door-tech/kFnZdM7p3ne8fmBTs4qjDA",
+      "score": 41,
+      "profile": "cary",
+      "region": "Palm Springs gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Camera Operator for California Polytechnic State Water Polo Tournament $0 1 Grand Ave, San Luis Obispo, CA 93407",
+      "url": "https://www.craigslist.org/view/d/san-luis-obispo-camera-operator-for/5fwyNmpgbsjgjgecYeoZmP",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Luis Obispo gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Car Detailing TECHS ASAP $1000-$1500 Per WEEK ($1000 Signing BONUS) $0 All Sacramento & Surrounding Area",
+      "url": "https://www.craigslist.org/view/d/sacramento-car-detailing-techs-asap-per/a1sAQVgiBqy6xb9h84e6zL",
+      "score": 41,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Church AV / Sound Technician Needed \u2013 San Francisco $0 excelsior / outer mission",
+      "url": "https://www.craigslist.org/view/d/san-francisco-church-av-sound/guUfeHK8Bico9TmWmBoDEn",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Experience electrician or fire protection technician $0 city of san diego",
+      "url": "https://www.craigslist.org/view/d/oceanside-experience-electrician-or/hxBCLsBnBozTvxwsB4sg9E",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Experienced Low Voltage / AV Tech Needed \u2013 Finish Residential Project $0 Laguna Hills",
+      "url": "https://www.craigslist.org/view/d/laguna-hills-experienced-low-voltage-av/vU1uPAs7Mi12h5ZtTxRvyk",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Fiber drop bury tech $0 Irvine",
+      "url": "https://www.craigslist.org/view/d/irvine-fiber-drop-bury-tech/nBNAQs3Qwb7Ysw5FZcHzrj",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Field Service Technician - $27 to $40 /hr $0",
+      "url": "https://www.craigslist.org/view/d/ventura-field-service-technician-27-to/eP1dXywGpkiAPNWVGzoWgz",
+      "score": 41,
+      "profile": "cary",
+      "region": "Ventura County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Field Service Technician - $27 to $40 /hr $0",
+      "url": "https://www.craigslist.org/view/d/ventura-field-service-technician-27-to/bgGuk5p9pGp6NpyG9ZfL1Y",
+      "score": 41,
+      "profile": "cary",
+      "region": "Ventura County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Fire Sprinkler Inspector/ Service Technician $0",
+      "url": "https://www.craigslist.org/view/d/tustin-fire-sprinkler-inspector-service/uneN4YcZHwxdNVsJZe86ah",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Gamers & Tech Lovers Wanted: $150 / 1-Hour In-Person Study $0 burlingame",
+      "url": "https://www.craigslist.org/view/d/burlingame-gamers-tech-lovers-wanted/8aXFTQQCLfFUG827mcUpiq",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Gate Technician Needed ASAP $0 Moreno Valley",
+      "url": "https://www.craigslist.org/view/d/moreno-valley-gate-technician-needed/vfD6m9jSDZFTFjfL7hwpYm",
+      "score": 41,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Get Paid to Read for a Tech Study $0 san jose downtown",
+      "url": "https://www.craigslist.org/view/d/san-jose-get-paid-to-read-for-tech-study/rShbCwqVzTmqGr3q8HFXUu",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "HELP NEEDED - PLEASE BE GOOD WITH TECH $0 Humboldt County",
+      "url": "https://www.craigslist.org/view/d/eureka-help-needed-please-be-good-with/aLHUZLryZ5t6sKb5dkMUcq",
+      "score": 41,
+      "profile": "cary",
+      "region": "Humboldt gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "HVAC tech needed today or tomorrow: vacuum and charge relocated Daikin $0 Twin Oaks",
+      "url": "https://www.craigslist.org/view/d/vista-hvac-tech-needed-today-or/uBsjNkQ4idnxbaAViGyXea",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Handyman / Maintenance Technician $0 San Diego, CA",
+      "url": "https://www.craigslist.org/view/d/san-diego-handyman-maintenance/nCgs85tLfdtEDjQJ7SnArM",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Helpers Wanted, Cash Pay, Start Today up to $320-400 per Day $0 Handyman, Cleaners, Trades, apply at www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/los-angeles-helpers-wanted-cash-pay/9X1DggCg2DJyeLRwMV28Sf",
+      "score": 41,
+      "profile": "cary",
+      "region": "LA Central gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Helpers Wanted, Cash Pay, Start Today up to $320-400 per Day $0 Handyman, Cleaners, Trades, apply at www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/irvine-helpers-wanted-cash-pay-start/jm3hDyrADki9617yyN6NsP",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Helpers Wanted, Cash Pay, Start Today up to $320-400 per Day $0 Handyman, Cleaners, Trades, apply at www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/sacramento-helpers-wanted-cash-pay/q1NxN7KQny5AdXouHRfs14",
+      "score": 41,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/fresno-immediate-openings-sameday/wpDmpszaEVwHbjTTZUNNrx",
+      "score": 41,
+      "profile": "cary",
+      "region": "Fresno / Madera gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/riverside-immediate-openings-sameday/fojrVovoX55YdyLuLQ4fNR",
+      "score": 41,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/modesto-immediate-openings-sameday/j1KwSzVWPpzyhKJwvtwLWF",
+      "score": 41,
+      "profile": "cary",
+      "region": "Modesto gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/sacramento-immediate-openings-sameday/khirsiGrsbcwN9E6yjwrV8",
+      "score": 41,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/sacramento-immediate-openings-sameday/btzvM3ok9xRwETANSZLijm",
+      "score": 41,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/del-mar-immediate-openings-sameday/x9e1b3PNgatysgq6L1YfQX",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/san-jose-immediate-openings-sameday/ukspZE5q5VUaPRU4vutjxo",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/san-luis-obispo-immediate-openings/aNAVh9W8bk4gejjqPiCr11",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Luis Obispo gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Immediate Openings Sameday Approvals Handyman Cleaners Painters & More $0 Cash Pay up to $320-400 per Day www.rentatech.org/app",
+      "url": "https://www.craigslist.org/view/d/visalia-immediate-openings-sameday/mwz4g8yVQwkXcsBtD5CT7r",
+      "score": 41,
+      "profile": "cary",
+      "region": "Visalia-Tulare gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "In need of tech services $0 Desert Hot Springs",
+      "url": "https://www.craigslist.org/view/d/desert-hot-springs-in-need-of-tech/ikcpvjSDFd1s25pTxHECLy",
+      "score": 41,
+      "profile": "cary",
+      "region": "Palm Springs gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Irrigation Technician needed for a Troubleshooting/Repair Service \ud83d\udca6 $0 Menifee Murrieta Temecula Winchester All Surrounding Areas",
+      "url": "https://www.craigslist.org/view/d/menifee-irrigation-technician-needed/jvnDuGBpN6HzPvjXonLoLX",
+      "score": 41,
+      "profile": "cary",
+      "region": "Inland Empire gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Looking for a RV Solar Tech $0",
+      "url": "https://www.craigslist.org/view/d/shasta-lake-looking-for-rv-solar-tech/op6Zsms6cwmJGmMZ7ovpxU",
+      "score": 41,
+      "profile": "cary",
+      "region": "Redding gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Looking for developers to try a code review tool (remote) $0",
+      "url": "https://www.craigslist.org/view/d/san-francisco-looking-for-developers-to/5LGND9kcRMMoLP2uq69xP4",
+      "score": 41,
+      "profile": "cary",
+      "region": "Sacramento gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Looking to buy 50 vuori mens strato tech t shirts at a steep discount $0 san diego",
+      "url": "https://www.craigslist.org/view/d/san-diego-looking-to-buy-50-vuori-mens/a5mhgt1DpdsnWgj8LXSVbc",
+      "score": 41,
+      "profile": "cary",
+      "region": "San Diego gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Make Extra Cash- Tech -savvy Assistant Wanted $0 Fullerton",
+      "url": "https://www.craigslist.org/view/d/fullerton-make-extra-cash-tech-savvy/5xwza2fMzAbRgror8Ko3R5",
+      "score": 41,
+      "profile": "cary",
+      "region": "Orange County gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Memory Developer (in-house) | AI Robotics Training | PM Shift (2-10pm) $0 redwood city",
+      "url": "https://www.craigslist.org/view/d/redwood-city-memory-developer-in-house/mHiMfCm7Cjr4eoJ8kFNvbP",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Memory Developer (in-house) | AI Robotics Training | PM Shift (2-10pm) $0 redwood city",
+      "url": "https://www.craigslist.org/view/d/redwood-city-memory-developer-in-house/vjGq1TaBc5D3Q9dRasWwsy",
+      "score": 41,
+      "profile": "cary",
+      "region": "SF Bay Area gigs",
+      "computer_priority": true
+    },
+    {
+      "title": "Merchandise Technician $0 Redding",
+      "url": "https://www.craigslist.org/view/d/redding-merchandise-technician/w1k4zL5E1GQ2Tm5J3FKErX",
+      "score": 41,
+      "profile": "cary",
+      "region": "Redding gigs",
+      "computer_priority": true
+    }
+  ],
+  "finished_at": "2026-10-07T20:26:33.154233+00:00"
+}

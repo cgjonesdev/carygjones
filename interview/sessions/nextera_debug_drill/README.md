@@ -8,7 +8,7 @@ Practice for the format Dinesh described (Sep 17, 2026):
 
 ```bash
 cd interview/sessions/nextera_debug_drill
-python3 -m pytest test_readings.py -v
+python3 -m pytest test_readings.py -v --rootdir=.
 ```
 
 Do **not** open `BUG.md` until after you’ve debugged.

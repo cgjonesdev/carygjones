@@ -1,0 +1,28 @@
+Source: Craigslist (forwarded by Yin-Chen Chang, Oct 7, 2026)
+URL: https://www.craigslist.org/view/d/san-francisco-crm-developer-custom/41KQxrfyas9NxgJk3nXqpw
+Post ID: 7972278486 (posted 2026-09-24)
+Reply: 1e287e7295383bb7812a7d2c67650354@job.craigslist.org
+
+CRM Developer (Custom Access/SQL CRM, Data Scraping) - Remote OK
+compensation: Submit rates | employment type: contract | experience level: senior level
+
+We buy and sell high-tech machinery across the USA, Canada, and Mexico. We're an LA-based firm looking for a highly experienced CRM Developer to join our team and take over development of our custom-built CRM, which runs on Microsoft Access and SQL.
+Our first goal is to maintain and improve what we have. Longer term, we want to modernize the system and bring it into the modern era with automations.
+What you'll do:
+Develop, maintain, and improve our custom-built Access/SQL CRM
+Design and optimize databases, queries, and reports
+Build and manage data scraping tools to collect and update contact and market data
+Keep our data clean, organized, and usable for the sales team
+Help plan and build automations and upgrades as the CRM evolves
+What we're looking for:
+Strong, proven experience with Microsoft Access and SQL
+Significant experience with database development and data scraping
+Comfort working with a custom-built system rather than an off-the-shelf CRM
+Ability to work independently and deliver reliable results
+Must sign NDA
+Details:
+Location: Remote OK (our office is in Los Angeles)
+Pay: Let us know your rate
+Type: Contract
+This is a great opportunity for a long-term relationship with an established company. Please be very experienced with this type of work.
+To apply: email with your resume, your rates, contact info, and a short description of similar CRM or database projects you've done. Applications without a resume will not be considered.

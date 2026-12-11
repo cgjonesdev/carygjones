@@ -1,0 +1,26 @@
+My name is Nitish Sethi and I am a Staffing Specialist at Tekshapers Inc.   I came across your info, and I wanted to see if you are interested in exploring opportunities.  This is a  1 Years  opportunity in the N/A  USA.
+Please review the job description below and contact me ASAP.
+***Please disregard this email if you feel you received it in error or are not looking for a new opportunity. Your resume has been identified in our database as a potential fit for an opening with one of our clients***
+Job Title - Python Lead Architect with React and AI
+Location - {JobPosting : city}, N/A
+Job Description :
+Role: Senior Python Fullstack Developer (Enterprise AI Platform)
+Location: USA Remote
+Role Overview: We are seeking a hands-on Senior Python Fullstack Developer with 10+ years of experience to design, build, and scale our AI-powered enterprise platform, CollateralIQ. In this role, you will lead end-to-end feature development across modern React frontends and asynchronous Python backends while driving the integration of cutting-edge AI features, specialized graph databases, and high-throughput data pipelines.
+Key Responsibilities & Tech Stack:
+Fullstack Engineering: Architect and write clean, scalable code using Python (FastAPI/Django) and React (TypeScript/Hooks), implementing state management via Redux or Context API.
+Backend & API Systems: Design high-performance RESTful APIs, utilizing async/await patterns and SQL Alchemy ORM within a distributed microservices architecture.
+AI & Graph Integration: Implement semantic search and OpenAI API integrations, working with specialized database paradigms like Neo4j (Cypher) alongside PostgreSQL.
+Data & Infrastructure: Collaborate with data teams on ETL/ELT pipelines (AWS Glue/Spark) and deploy containerized microservices using Docker and Kubernetes (AWS EKS).
+Qualifications:
+Bachelor's or Master's degree in Computer Science, Engineering, or a related field.
+10+ years of production experience in full-stack software development, database query optimization, and cloud-native systems.
+Thank you very much for your time. If you’re interested, please send a quick response with your most up-to-date resume.
+Best Regards,
+Nitish  Sethi
+2488467372
+nitish2@tekshapers.com
+Tekshapers Inc
+850 Stephenson Hwy, Suite 205, Troy, MI 48083
+Disclaimer:     This E-Mail may contain Confidential and/or legally privileged Information and is meant for the intended recipient(s) only. If you have received this e-mail in error and are not the inte
+…

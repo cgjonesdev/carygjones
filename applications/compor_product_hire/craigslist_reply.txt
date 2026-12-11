@@ -1,0 +1,24 @@
+Subject: Product Hire — hands-on tester who breaks things and follows fixes into production
+
+Hello,
+
+I'm responding to your Product Hire post. I know you're looking for someone early in their career, and I'm not. But the work you describe is what I've done best for a long time: getting into the product every day, trying to break it, writing bug reports engineers can act on, and retesting until the fix is really in production.
+
+What I'd bring:
+- Five years verifying software for hospital infusion pumps at Hospira, where a missed bug matters a lot. That meant requirements-based and smoke testing, defect tracking, and working directly with engineers to reproduce and resolve issues.
+- Test automation at Rackspace, Dell, and Headway, including a test generator that uncovered critical edge-case bugs before release.
+- I'm also a full-stack developer, so I can dig into why something broke, not just that it broke. I've also built web apps for real estate clients, so the housing side of your product isn't new to me.
+
+I'm drawn to what you're building. Designing a home is a process that's overdue for good software, and I'd like to help make yours feel effortless to homeowners, architects, and builders.
+
+I'm based in the Los Angeles area. Could you let me know whether the role is on-site in Palo Alto, and what the compensation range looks like?
+
+My resume is attached. Contact info:
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/
+
+Thanks,
+Cary Jones

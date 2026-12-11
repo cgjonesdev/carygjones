@@ -1,0 +1,19 @@
+Subject: UI/UX Software Designer — LA-based engineer with healthcare platform experience
+
+Hi Arisha,
+
+I saw your post about making Patient List's health record software easier for doctors to view, understand, and edit. I'm a senior full-stack engineer in the LA area (Temple City) with 15+ years designing and building web applications, and healthcare is where I've done some of my most careful work.
+
+A few things I'd bring:
+- Healthcare experience: I architected the backend for a HIPAA-compliant healthcare platform serving 500k+ user profiles, and spent five years verifying hospital infusion-pump software at Hospira, so I know how much clarity and correctness matter when clinicians work with patient data.
+- Interface work end to end: site maps and application-flow diagrams to plan screens, then React, HTML, and CSS to build them, plus the APIs and databases behind them. That means designs I hand over are ones I know can be built.
+- A practical approach: I'd start by watching how a doctor moves through a record today, find where they slow down or get confused, and simplify those screens first.
+
+My CV is attached. I'm a US citizen, comfortable with a part-time 1099 arrangement, and happy to meet in Beverly Hills or work remotely. I'd be glad to look at the current screens and share some first ideas.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

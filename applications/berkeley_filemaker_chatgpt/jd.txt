@@ -1,0 +1,19 @@
+compensation:
+Hourly/project
+employment type:
+contract
+experience level:
+senior level
+job title:
+FileMaker/applescript.coder
+QR Code Link to This Post
+FileMaker/ AppleScript programmer needed to:
+Make an apple and/or FileMaker script that would call up ChatGPT then input a question at the prompt,
+ask ChatGPT to save the result as a spreadsheet and save to a FileMaker record OR
+Save the chapgpt text answer to a FM field in that record.
+Perhaps other scripts needed
+Please send note with your experience in exactly this area and the rate you ask
+Thanks
+Principals only. Recruiters, please don't contact this job poster.
+post id: 7968210504
+posted:  2
