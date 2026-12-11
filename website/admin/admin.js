@@ -1630,7 +1630,43 @@
     if (pullGcs) pullGcs.addEventListener("click", () => pullFromGcsLocal());
     document.getElementById("btn-refresh").addEventListener("click", () => {
       void loadDashboardData();
+      void loadJobInbox();
     });
+
+    const copyInboxBtn = document.getElementById("btn-copy-job-inbox-link");
+    if (copyInboxBtn) {
+      copyInboxBtn.addEventListener("click", async () => {
+        const input = document.getElementById("job-inbox-link");
+        if (!input || !input.value) return;
+        try {
+          await navigator.clipboard.writeText(input.value);
+          setStatus(document.getElementById("job-inbox-status"), "Private link copied.", "ok");
+        } catch (_) {
+          input.select();
+          setStatus(document.getElementById("job-inbox-status"), "Select and copy the link above.", "warn");
+        }
+      });
+    }
+
+    const regenInboxBtn = document.getElementById("btn-regen-job-inbox-link");
+    if (regenInboxBtn) {
+      regenInboxBtn.addEventListener("click", async () => {
+        if (!confirm("Generate a new private link? The old link will stop working.")) return;
+        const statusEl = document.getElementById("job-inbox-status");
+        setStatus(statusEl, "Generating new link…", "running");
+        try {
+          const resp = await AdminAuth.fetchWithAuth(`${state.apiBase}/api/admin/job-inbox/regenerate-token`, {
+            method: "POST",
+          });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const data = await resp.json();
+          setJobInboxLink(data.token || "");
+          setStatus(statusEl, "New private link generated. Send the updated link to Yin-Chen.", "ok");
+        } catch (err) {
+          setStatus(statusEl, `Could not regenerate link: ${err.message}`, "err");
+        }
+      });
+    }
 
     const signOut = document.getElementById("btn-sign-out");
     if (signOut) {
@@ -1639,6 +1675,120 @@
         AdminAuth.clearAuth();
         location.reload();
       });
+    }
+  }
+
+  function setJobInboxLink(token) {
+    const input = document.getElementById("job-inbox-link");
+    if (!input) return;
+    if (!token) {
+      input.value = "";
+      return;
+    }
+    const base = new URL("../jobs/", window.location.href).href;
+    input.value = `${base}#${token}`;
+  }
+
+  function renderJobInboxList(leads, statuses) {
+    const container = document.getElementById("job-inbox-list");
+    const countEl = document.getElementById("job-inbox-count");
+    if (!container) return;
+    if (countEl) countEl.textContent = leads.length ? `${leads.length} posted` : "0 posted";
+    if (!leads.length) {
+      container.innerHTML = '<p class="empty">No jobs posted yet.</p>';
+      return;
+    }
+    const statusOptions = Object.entries(statuses || {
+      new: "New",
+      reviewing: "Reviewing",
+      applied: "Applied",
+      interview: "Interview",
+      skipped: "Skipped",
+    });
+    container.innerHTML = "";
+    leads.forEach((lead) => {
+      const card = document.createElement("div");
+      card.style.cssText = "border:1px solid var(--border,#334155);border-radius:8px;padding:0.75rem;margin-bottom:0.65rem;";
+      const head = document.createElement("div");
+      head.style.cssText = "display:flex;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;align-items:center;";
+      const link = document.createElement("a");
+      link.href = lead.url || "#";
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = lead.display_title || lead.url;
+      link.style.fontWeight = "600";
+      const meta = document.createElement("span");
+      meta.className = "hint";
+      meta.textContent = lead.meta_label || "";
+      head.append(link, meta);
+      card.appendChild(head);
+
+      if (lead.note) {
+        const note = document.createElement("p");
+        note.style.margin = "0.4rem 0 0";
+        note.textContent = lead.note;
+        card.appendChild(note);
+      }
+
+      const controls = document.createElement("div");
+      controls.style.cssText = "display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;margin-top:0.6rem;";
+      const select = document.createElement("select");
+      statusOptions.forEach(([val, label]) => {
+        const opt = document.createElement("option");
+        opt.value = val;
+        opt.textContent = label;
+        if (val === lead.status) opt.selected = true;
+        select.appendChild(opt);
+      });
+      const replyInput = document.createElement("input");
+      replyInput.type = "text";
+      replyInput.placeholder = "Reply to Yin-Chen…";
+      replyInput.value = lead.reply || "";
+      replyInput.style.flex = "1";
+      replyInput.style.minWidth = "180px";
+
+      const saveBtn = document.createElement("button");
+      saveBtn.type = "button";
+      saveBtn.className = "btn btn-primary";
+      saveBtn.textContent = "Save";
+      saveBtn.addEventListener("click", async () => {
+        const statusEl = document.getElementById("job-inbox-status");
+        saveBtn.disabled = true;
+        try {
+          const resp = await AdminAuth.fetchWithAuth(
+            `${state.apiBase}/api/admin/job-inbox/${encodeURIComponent(lead.id)}`,
+            {
+              method: "PATCH",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ status: select.value, reply: replyInput.value }),
+            }
+          );
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          setStatus(statusEl, "Saved update.", "ok");
+        } catch (err) {
+          setStatus(statusEl, `Save failed: ${err.message}`, "err");
+        } finally {
+          saveBtn.disabled = false;
+        }
+      });
+
+      controls.append(select, replyInput, saveBtn);
+      card.appendChild(controls);
+      container.appendChild(card);
+    });
+  }
+
+  async function loadJobInbox() {
+    if (!state.apiBase) return;
+    const countEl = document.getElementById("job-inbox-count");
+    try {
+      const resp = await AdminAuth.fetchWithAuth(`${state.apiBase}/api/admin/job-inbox`);
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = await resp.json();
+      setJobInboxLink(data.token || "");
+      renderJobInboxList(data.leads || [], data.statuses);
+    } catch (_) {
+      if (countEl) countEl.textContent = "offline";
     }
   }
 
@@ -1664,6 +1814,7 @@
     } catch (_) {
       /* hydrateFromStatic already surfaced error in board */
     }
+    void loadJobInbox();
   }
 
   async function init() {

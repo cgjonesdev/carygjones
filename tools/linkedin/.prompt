@@ -12,7 +12,7 @@ Account: Cary Jones — https://www.linkedin.com/in/cary-g-jones/
 
 ## Prerequisites
 
-1. **Linked API MCP** configured in Cursor (`user-linkedapi` server, status ready).
+1. **Linked API MCP** configured in Cursor (`user-linkedapi` server, status ready). Subscription is cancelled and stays usable through **2026-11-09** (`cancelAtPeriodEnd`); do not assume it works after that date.
 2. **LinkedIn account** connected at app.linkedapi.io (identification token in MCP config).
 3. **Browser MCP** (`cursor-ide-browser`) for Easy Apply only.
 4. **Gmail scan** optional but recommended for LinkedIn alert emails.

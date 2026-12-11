@@ -119,13 +119,12 @@ def build_reply_body(
             ]
         )
 
+    based = contact.get("display_location") or "Santa Monica, CA"
     location = meta.get("location", "")
     if location:
-        availability = (
-            f"I'm based in Temple City (Los Angeles area), available for {location}"
-        )
+        availability = f"I'm based in {based}, available for {location}"
     else:
-        availability = "I'm based in Temple City (Los Angeles area), available for remote work"
+        availability = f"I'm based in {based}, available for remote work"
     if salary:
         availability += f", and the {salary} range aligns with my expectations"
     availability += ". I'd love to learn more about the team and next steps when you have a moment."

@@ -20,7 +20,7 @@
         </div>
         <div class="admin-nav-actions">
           <div id="header-apply-actions" class="btn-row apply-actions"></div>
-          <a href="index.html">← Admin dashboard</a>
+        <a href="index.html">← Admin dashboard</a>
         </div>
       </nav>
     </header>
@@ -196,15 +196,15 @@
           const base = meta?.settings
             ? { ...meta.settings }
             : {
-                recruiter_email: meta?.recruiter_email || "",
-                recruiter_name: meta?.recruiter_name || "",
-                apply_url: meta?.apply_url || "",
-                gmail_message_id: meta?.gmail_message_id || "",
-                email_subject: meta?.email_subject || "",
-                status: meta?.status || "ready",
-                notes: meta?.notes || "",
-                gmail_draft_id: meta?.gmail_draft_id || "",
-              };
+            recruiter_email: meta?.recruiter_email || "",
+            recruiter_name: meta?.recruiter_name || "",
+            apply_url: meta?.apply_url || "",
+            gmail_message_id: meta?.gmail_message_id || "",
+            email_subject: meta?.email_subject || "",
+            status: meta?.status || "ready",
+            notes: meta?.notes || "",
+            gmail_draft_id: meta?.gmail_draft_id || "",
+          };
           if (base.interview_notes == null || base.interview_notes === "") {
             base.interview_notes = meta?.interview_notes || "";
           }
@@ -967,10 +967,10 @@
               const resp = await fetch(
                 `apps/${encodeURIComponent(prepAssetsSlug())}/${encodeURIComponent(filename)}`
               );
-              if (!resp.ok) {
-                frame.srcdoc = `<p style="font-family:sans-serif;padding:1rem;color:#b91c1c">Prep file not found (${escapeHtml(filename)}).</p>`;
-                return;
-              }
+            if (!resp.ok) {
+              frame.srcdoc = `<p style="font-family:sans-serif;padding:1rem;color:#b91c1c">Prep file not found (${escapeHtml(filename)}).</p>`;
+              return;
+            }
               text = await resp.text();
             }
             if (filename.endsWith(".html")) {
@@ -991,8 +991,8 @@
           const message = document.getElementById("llm-input").value.trim();
           if (!message) {
             setStatus(statusEl, "Enter a question or prompt.", "err");
-            return;
-          }
+                return;
+              }
           if (!canUseProtocolApi()) {
             setStatus(statusEl, "Sign in on the dashboard (admin password) to use the LLM assistant.", "err");
             return;
@@ -1019,20 +1019,20 @@
         }
 
         function renderDocInFrame(frame, spec, text) {
-          if (spec.file.endsWith(".html")) {
-            frame.srcdoc = text;
-          } else {
-            const cleaned = spec.file.endsWith(".txt") ? cleanJdText(text) : text;
-            frame.srcdoc = `<pre style="white-space:pre-wrap;font-family:monospace;padding:1rem">${escapeHtml(cleaned)}</pre>`;
-          }
+              if (spec.file.endsWith(".html")) {
+                frame.srcdoc = text;
+              } else {
+                const cleaned = spec.file.endsWith(".txt") ? cleanJdText(text) : text;
+                frame.srcdoc = `<pre style="white-space:pre-wrap;font-family:monospace;padding:1rem">${escapeHtml(cleaned)}</pre>`;
+              }
         }
 
         async function loadDocFromLocal(spec) {
           const frame = document.getElementById("doc-frame");
           if (spec.file.endsWith(".txt") || spec.file.endsWith(".html")) {
             renderDocInFrame(frame, spec, await fetchApplicationFileText(spec.file));
-            return;
-          }
+              return;
+            }
           frame.srcdoc = "";
           frame.src = `apps/${encodeURIComponent(slug)}/${spec.file}`;
         }
@@ -1070,8 +1070,8 @@
             }
             if (useLocal) {
               await loadDocFromLocal(spec);
-              return;
-            }
+                return;
+              }
             if (canUseProtocolApi()) {
               await loadDocFromCloud(spec);
               return;
@@ -1082,10 +1082,10 @@
               try {
                 await loadDocFromLocal(spec);
                 return;
-              } catch (_) {
+            } catch (_) {
                 /* show cloud error below */
-              }
             }
+          }
             frame.removeAttribute("src");
             frame.srcdoc = `<p style="font-family:sans-serif;padding:1rem;color:#b91c1c">${escapeHtml(err.message)}</p>`;
           }
@@ -1109,9 +1109,9 @@
         }
 
         async function staticApplicationRow(targetSlug = slug) {
-          const resp = await fetch("data/applications.json");
+            const resp = await fetch("data/applications.json");
           if (!resp.ok) return null;
-          const data = await resp.json();
+              const data = await resp.json();
           return (data.applications || []).find((a) => a.slug === targetSlug) || null;
         }
 
@@ -1171,7 +1171,7 @@
           }
           const linksEl = document.getElementById("meta-links");
           if (linksEl) {
-            linksEl.innerHTML = AdminAuth.linksHtml(AdminAuth.buildApplicationLinks(meta, slug));
+          linksEl.innerHTML = AdminAuth.linksHtml(AdminAuth.buildApplicationLinks(meta, slug));
           }
           fillSettingsForm(settingsFromMeta(meta));
           updateApplyUI(meta);
@@ -1203,7 +1203,7 @@
           if (!meta) {
             document.getElementById("app-subtitle").textContent = slug;
             updateApplyUI({ slug, apply_method: "email" });
-            loadDoc(doc in files ? doc : "resume");
+          loadDoc(doc in files ? doc : "resume");
             return;
           }
 
@@ -1235,21 +1235,21 @@
         }
 
         async function downloadFileFromLocal(filename) {
-          const resp = await fetch(`apps/${encodeURIComponent(slug)}/${filename}`);
+              const resp = await fetch(`apps/${encodeURIComponent(slug)}/${filename}`);
           if (!resp.ok) {
             throw new Error(
               `${filename} not found locally — run: python scripts/build_admin_data.py --slug ${slug}`
             );
           }
-          const blob = await resp.blob();
-          const objectUrl = URL.createObjectURL(blob);
-          const anchor = document.createElement("a");
-          anchor.href = objectUrl;
-          anchor.download = filename;
-          document.body.appendChild(anchor);
-          anchor.click();
-          anchor.remove();
-          URL.revokeObjectURL(objectUrl);
+              const blob = await resp.blob();
+              const objectUrl = URL.createObjectURL(blob);
+              const anchor = document.createElement("a");
+              anchor.href = objectUrl;
+              anchor.download = filename;
+              document.body.appendChild(anchor);
+              anchor.click();
+              anchor.remove();
+              URL.revokeObjectURL(objectUrl);
         }
 
         async function downloadFile(filename, btnId) {

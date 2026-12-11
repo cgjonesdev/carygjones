@@ -67,8 +67,11 @@ def get_gmail_service(*, scopes: list[str] | None = None):
     if token_data:
         creds = Credentials.from_authorized_user_info(token_data, scopes)
 
-    needs_auth = not creds or not creds.valid
-    if creds and creds.expired and creds.refresh_token:
+    # Readonly refreshes rewrite token.json with only the readonly scope, so a
+    # compose caller must refresh rather than reuse that narrower access token.
+    missing_scopes = not set(scopes) <= set((token_data or {}).get("scopes") or [])
+    needs_auth = not creds or not creds.valid or missing_scopes
+    if creds and creds.refresh_token and (creds.expired or missing_scopes):
         try:
             creds.refresh(Request())
             _save_token_data(creds)

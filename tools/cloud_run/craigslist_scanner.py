@@ -18,6 +18,38 @@ DEFAULT_SEARCH_REGIONS: list[tuple[str, str]] = [
     ("San Diego gigs", "https://sandiego.craigslist.org/search/ggg"),
 ]
 
+# (display label, craigslist subdomain). Used when CRAIGSLIST_ALL_CA=1.
+CALIFORNIA_GIG_REGIONS: list[tuple[str, str]] = [
+    ("Bakersfield", "bakersfield"),
+    ("Chico", "chico"),
+    ("Fresno / Madera", "fresno"),
+    ("Gold Country", "goldcountry"),
+    ("Hanford-Corcoran", "hanford"),
+    ("Humboldt", "humboldt"),
+    ("Imperial County", "imperial"),
+    ("Inland Empire", "inlandempire"),
+    ("LA Central", "losangeles"),
+    ("Mendocino", "mendocino"),
+    ("Merced", "merced"),
+    ("Modesto", "modesto"),
+    ("Monterey Bay", "monterey"),
+    ("Orange County", "orangecounty"),
+    ("Palm Springs", "palmsprings"),
+    ("Redding", "redding"),
+    ("Sacramento", "sacramento"),
+    ("San Diego", "sandiego"),
+    ("SF Bay Area", "sfbay"),
+    ("San Luis Obispo", "slo"),
+    ("Santa Barbara", "santabarbara"),
+    ("Santa Maria", "santamaria"),
+    ("Siskiyou", "siskiyou"),
+    ("Stockton", "stockton"),
+    ("Susanville", "susanville"),
+    ("Ventura County", "ventura"),
+    ("Visalia-Tulare", "visalia"),
+    ("Yuba-Sutter", "yubasutter"),
+]
+
 # Backward compat for callers/tests that referenced a single default URL.
 DEFAULT_SEARCH_URL = DEFAULT_SEARCH_REGIONS[0][1]
 
@@ -34,8 +66,17 @@ CARY_KEYWORDS: list[tuple[str, int]] = [
     ("subcontract", 8),
     ("sub contract", 8),
     ("integration", 8),
-    ("computer", 6),
-    ("tech", 5),
+    ("computer", 8),
+    ("tech", 6),
+    ("programmer", 10),
+    ("coding", 8),
+    ("it support", 8),
+    ("network", 6),
+    ("linux", 8),
+    ("javascript", 8),
+    ("react", 8),
+    ("database", 8),
+    ("sql", 8),
     ("property manager", 12),
     ("apartment manager", 12),
     ("resident manager", 12),
@@ -125,6 +166,26 @@ def search_regions() -> list[tuple[str, str]]:
     raw = os.environ.get("CRAIGSLIST_SEARCH_URL", "").strip()
     if raw:
         return [("Craigslist gigs", raw)]
+    if os.environ.get("CRAIGSLIST_ALL_CA", "").lower() in ("1", "true", "yes"):
+        regions: list[tuple[str, str]] = []
+        for label, host in CALIFORNIA_GIG_REGIONS:
+            base = f"https://{host}.craigslist.org/search/ggg"
+            regions.append((f"{label} gigs", base))
+            regions.append(
+                (
+                    f"{label} computer gigs",
+                    f"{base}?query=computer",
+                )
+            )
+        # LA Central subarea (matches legacy default coverage).
+        regions.insert(
+            0,
+            (
+                "LA Central gigs",
+                "https://www.craigslist.org/search/subarea/lac?cat=ggg",
+            ),
+        )
+        return regions
     return list(DEFAULT_SEARCH_REGIONS)
 
 
@@ -274,7 +335,7 @@ def _generate_reply(job: dict[str, str], score: int, profile: str) -> str:
 
 Dear Hiring Manager,
 
-We are Cary and Yin-Chen Jones, a professional live-in couple based in the Los Angeles area (Temple City). Your posting for {role} looks like a strong fit for how we work together.
+We are Cary and Yin-Chen Jones, a professional live-in couple based in Santa Monica (Los Angeles area). Your posting for {role} looks like a strong fit for how we work together.
 
 Yin-Chen brings Culinary Institute of America training, Michelin-level kitchen experience, and meticulous interior/housekeeping standards. Cary handles exterior/grounds coordination, maintenance triage, AppFolio-style property workflows, and reliable on-site reporting. Together we have 20+ completed live-in house sits and 17+ five-star TrustedHousesitters reviews.
 
@@ -310,9 +371,9 @@ Dear Hiring Manager,
 
 I am interested in your Craigslist posting for {role}.
 
-I am Cary Jones, a senior software engineer and independent consultant in Temple City (Los Angeles County) with 15+ years of professional experience. Relevant background includes Python/automation, web and CRM integrations, AppFolio property workflows, real-estate acquisitions/due diligence, and reliable on-site work when needed.
+I am Cary Jones, a senior software engineer and independent consultant in Santa Monica (Los Angeles area) with 15+ years of professional experience. Relevant background includes Python/automation, web and CRM integrations, AppFolio property workflows, real-estate acquisitions/due diligence, and reliable on-site work when needed.
 
-I communicate promptly, follow direction well, and am comfortable discussing scope and {price} before starting. Based in Temple City with valid driver's license and reliable transportation.
+I communicate promptly, follow direction well, and am comfortable discussing scope and {price} before starting. Based in Santa Monica with valid driver's license and reliable transportation.
 
 Happy to talk through details and next steps at your convenience.
 
@@ -437,7 +498,30 @@ def run_craigslist_scan(
         score, profile = _score_listing(job["title"], "")
         if score >= 40:
             title_ranked.append((score, job, profile))
-    title_ranked.sort(key=lambda x: (-x[0], x[1].get("title") or ""))
+    def _computer_pref(job: dict[str, str]) -> int:
+        blob = f"{job.get('title') or ''} {job.get('region') or ''}".lower()
+        if "computer gigs" in blob:
+            return 2
+        computer_terms = (
+            "computer",
+            "python",
+            "software",
+            "developer",
+            "programmer",
+            "web ",
+            " it ",
+            "tech",
+            "coding",
+            "javascript",
+            "wordpress",
+            "crm",
+            "automation",
+        )
+        return 1 if any(t in blob for t in computer_terms) else 0
+
+    title_ranked.sort(
+        key=lambda x: (-x[0], -_computer_pref(x[1]), x[1].get("title") or "")
+    )
 
     detailed: list[tuple[int, dict[str, str], str]] = []
     fetches = 0
@@ -528,6 +612,19 @@ def run_craigslist_scan(
                 }
             )
 
+    title_shortlist = [
+        {
+            "title": job.get("title") or "",
+            "url": job.get("url") or "",
+            "score": score,
+            "profile": profile,
+            "region": job.get("region") or "",
+            "computer_priority": bool(_computer_pref(job)),
+        }
+        for score, job, profile in title_ranked[:120]
+        if score >= 40
+    ]
+
     return {
         "phase": "craigslist_scan",
         "jobs_found": len(listings),
@@ -538,5 +635,6 @@ def run_craigslist_scan(
         "skipped": skipped[:40],
         "errors": errors,
         "fetch_errors": fetch_errors,
+        "title_shortlist": title_shortlist,
         "finished_at": datetime.now(timezone.utc).isoformat(),
     }

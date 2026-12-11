@@ -1,0 +1,80 @@
+# France job-board protocol
+
+Scan French job boards for senior Python / backend / fullstack roles and report a shortlist. This is discovery only — it does **not** replace the New JDs agent for tailoring.
+
+**Trigger phrases:** `France protocol`, `france protocol`, `run France protocol`, `run france protocol`
+
+Account: Cary Jones. Stack: Python, Django, FastAPI, Flask, Postgres, AWS, backend / fullstack.
+
+---
+
+## Location policy (this protocol only)
+
+- **Onsite, hybrid, and remote in France are all in scope.** Do not apply `tools/cloud_run/location_score.py` (LA/SF-only onsite rule).
+- French CDI / “télétravail” still means **living in France** (or Spain when a posting says so) on French payroll. That is the constraint, not remote-only.
+- Do **not** create `applications/{slug}/` folders unless Cary explicitly asks to generate or apply.
+
+---
+
+## Run France protocol (checklist)
+
+When the user says **France protocol** / **france protocol**, execute all phases and produce a summary. Skip nothing unless a phase fails (report the failure and continue).
+
+### Phase 1 — Indeed France
+
+```bash
+cd tools/france
+python scanner.py --out /tmp/france_indeed_scan.json
+```
+
+Uses `indeed-co: FR`. Default queries: python backend, senior python, développeur python, django, fastapi, software engineer python, python remote, backend engineer @ Télétravail. Last 14 days (`FRANCE_DAYS_OLD`).
+
+### Phase 2 — Other boards
+
+1. **Welcome to the Jungle** — search/fetch Python, FastAPI, Django, software engineer in France. Search UI may be login-walled; fetch individual job URLs. Drop listings that say the offer is no longer available.
+2. **HelloWork** — `développeur python senior` France.
+3. **LinkedIn** — MCP `user-linkedapi` `search_jobs` with `location: France`, term `Python Software Engineer`, `filter.datePosted: pastWeek`, `experienceLevels: [midSeniorLevel]`. If the MCP returns `subscriptionRequired`, note it and continue.
+4. **Apec / France Travail** — try; if login-walled, report and skip.
+
+### Phase 3 — Shortlist
+
+Prefer **product companies** over ESNs (Sopra, Inetum, Talan, Alten, Capgemini, Jems, NEXTON, hn services, etc. — `is_esn` on Indeed rows). Rank by stack fit, not raw keyword score (95s are inflated).
+
+Always include onsite and hybrid Paris (and other French cities) alongside remote-France.
+
+Known high-fit checks (verify still open each run):
+
+- Ekie — Senior Backend FastAPI, Paris
+- Partoo — Lead Developer Python/React, Paris hybrid
+- Alan — Fullstack Product Platform, remote FR/ES, English OK
+- Scaleway — Backend Python/DevOps, hybrid
+- C12 Quantum — Senior Software Engineer, Paris
+- Kraken / Octopus Energy FR — Python/Django (French required)
+- Dailymotion — Senior Backend video (French required)
+- Comand AI — Fullstack Paris/London (EU/UK citizenship — flag)
+
+### Phase 4 — Canvas report
+
+Write or update:
+
+`/Users/devs/.cursor/projects/Users-devs-cgjonesdev-job-search/canvases/france-job-board-scan.canvas.tsx`
+
+Follow the Cursor canvas skill (`cursor/canvas` only, no hex/gradients/emojis). Include:
+
+- Board coverage (what worked / what was blocked)
+- Work-mode counts (onsite / hybrid / remote-france / remote)
+- Shortlist table with apply links (company, role, board, work mode, comp, catch)
+- Closed / ESN-skip notes
+
+Link the canvas in the chat reply.
+
+### Phase 5 — Summary
+
+Chat summary:
+
+1. Boards scanned and failures
+2. Top 3 apply-first roles with URLs
+3. Hard blockers (citizenship, French required, closed)
+4. Reminder: no application folders unless Cary asks to generate
+
+**Never** auto-apply or auto-email.

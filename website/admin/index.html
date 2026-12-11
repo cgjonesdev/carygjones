@@ -148,6 +148,25 @@
         </div>
       </details>
 
+      <details class="panel panel-collapsible" id="job-inbox-panel">
+        <summary>
+          <span class="panel-collapsible-title">Job inbox (Yin-Chen)</span>
+          <span id="job-inbox-count" class="panel-collapsible-meta">…</span>
+        </summary>
+        <div style="margin-top:0.75rem">
+          <p class="hint">
+            Private link for Yin-Chen to post job search results. Share only with her.
+          </p>
+          <div class="btn-row" style="margin-bottom:0.75rem;align-items:center">
+            <input id="job-inbox-link" type="text" readonly style="flex:1;min-width:240px" placeholder="Sign in to load private link…">
+            <button id="btn-copy-job-inbox-link" class="btn btn-primary" type="button">Copy link</button>
+            <button id="btn-regen-job-inbox-link" class="btn" type="button">New link</button>
+          </div>
+          <div id="job-inbox-status" class="status-bar"></div>
+          <div id="job-inbox-list" style="margin-top:0.75rem"><p class="empty">Loading…</p></div>
+        </div>
+      </details>
+
       <section class="panel" id="manual-jd-panel">
         <h2>Manual JD entry</h2>
         <p class="hint">Paste a job description. Scores against your resume and generates a full application folder when ≥80% match.</p>

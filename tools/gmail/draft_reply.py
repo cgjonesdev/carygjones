@@ -65,7 +65,7 @@ def reply_to_address(source: dict | None, meta: dict) -> str:
         if source.get("reply_to"):
             return source["reply_to"]
 
-    notes = meta.get("notes", "")
+    notes = meta.get("notes") or ""
     match = re.search(r"Recruiter:\s*[^@\n]*<([^>]+)>", notes, re.I)
     if match:
         return match.group(1)

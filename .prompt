@@ -8,8 +8,9 @@ I am looking for a job. My base resume is `base/cary_jones_resume.html` (content
 | **run response protocol** | Response | `tools/response/.prompt` |
 | **run Google protocol** | GCloud email parser | `tools/gmail/.prompt` |
 | **run LinkedIn protocol** | LinkedIn | `tools/linkedin/.prompt` |
+| **France protocol** / **france protocol** | France job boards | `tools/france/.prompt` |
 
-**run protocols** order: (1) response → (2) Google → (3) LinkedIn. Each protocol can also run alone via its own trigger.
+**run protocols** order: (1) response → (2) Google → (3) LinkedIn. Each protocol can also run alone via its own trigger. **France protocol** is standalone (not part of run protocols).
 
 When I post a job description (abbreviated as "JD"):
 
@@ -58,6 +59,7 @@ When I post a job description (abbreviated as "JD"):
      - LinkedIn: https://www.linkedin.com/in/cary-g-jones/
      - GitHub: https://github.com/cgjonesdev
      - Portfolio: https://cgjonesdev.github.io/carygjones/
+   - Location: use `display_location` (**Fort Collins, CO**) on resumes, cover letters, and any “based in” line. Use `location` (**1506 W Horsetooth Rd, Fort Collins, CO 80526**) only when a full mailing address is required (forms, background checks, anything that asks for street or ZIP).
    - Cover letter sender block: one contact item per line (`<br>` between lines — name, location, phone, email, LinkedIn, GitHub, portfolio). Do not pipe-separate contact on one line. Left-align sender, meta, subject, and closing; justify body paragraphs only.
    - Use existing applications in `applications/` and content in `archive/` as references
 
