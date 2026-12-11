@@ -1,0 +1,16 @@
+---
+description: Scan French job boards for Python/backend roles — run France protocol
+globs: tools/france/**
+alwaysApply: false
+---
+
+# France protocol
+
+Read and follow `tools/france/.prompt` when the user says **France protocol**, **france protocol**, **run France protocol**, or **run france protocol**.
+
+- **In scope:** Indeed France (`tools/france/scanner.py`), Welcome to the Jungle, HelloWork, LinkedIn France search, canvas shortlist. Onsite, hybrid, and remote-in-France are all in scope.
+- **Out of scope:** Do not apply LA/SF `location_score.py`. Do not create `applications/` folders unless Cary asks to generate. Tailoring is the root `.prompt` New JDs agent.
+
+**Never** auto-apply or auto-email.
+
+Default trigger: full checklist in `tools/france/.prompt` ending with a canvas + summary.

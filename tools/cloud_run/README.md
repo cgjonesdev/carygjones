@@ -60,6 +60,7 @@ Skip phases with env vars on the job (re-deploy or override at execute time):
 | `FREELANCER_MAX_PER_RUN=5` | Cap new Freelancer applications per scan |
 | `SKIP_CRAIGSLIST_SCAN=1` | Skip Craigslist gigs scan — LA Central, SF Bay Area, San Diego (default on `run all`) |
 | `CRAIGSLIST_SEARCH_URL=…` | Override with a single Craigslist search URL (default: all three regions) |
+| `CRAIGSLIST_ALL_CA=1` | Scan all California Craigslist gig feeds (general + `?query=computer` per region) |
 | `CRAIGSLIST_MATCH_THRESHOLD=60` | Minimum score to create reply folders |
 | `CRAIGSLIST_MAX_PER_RUN=5` | Cap new Craigslist applications per scan |
 | `SKIP_INDEED_SCAN=1` | Skip Indeed job search (default on `run all`) |

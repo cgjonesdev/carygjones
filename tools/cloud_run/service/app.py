@@ -35,6 +35,7 @@ from phases.gmail_draft import run_gmail_draft  # noqa: E402
 from phases.generate_slug import run_generate_for_slug  # noqa: E402
 from phases.manual_jd import run_manual_jd  # noqa: E402
 from interview_llm import run_interview_chat  # noqa: E402
+import job_inbox  # noqa: E402
 import prep_assets  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -92,6 +93,21 @@ class GenerateSlugRequest(BaseModel):
 class InterviewLlmRequest(BaseModel):
     message: str = Field(..., min_length=1, max_length=12000)
     mode: str = Field(default="assistant")
+
+
+class JobInboxSubmitRequest(BaseModel):
+    url: str = ""
+    title: str = ""
+    location: str = ""
+    source: str = ""
+    source_auto: str = "1"
+    note: str = ""
+    post_text: str = ""
+
+
+class JobInboxAdminUpdateRequest(BaseModel):
+    status: str | None = None
+    reply: str | None = None
 
 
 def _require_admin_key(x_admin_key: str | None = Header(default=None)) -> None:
@@ -402,6 +418,107 @@ def api_manual_jd(body: ManualJdRequest, _: None = Depends(_require_admin_key)) 
         subject=body.subject,
         force=body.force,
     )
+
+
+# —— Private Job Search Inbox (Yin-Chen) ——
+
+
+def _require_job_inbox_token(token: str) -> None:
+    if not job_inbox.token_valid(token):
+        raise HTTPException(status_code=404, detail="Invalid or expired job inbox link.")
+
+
+@app.get("/api/job-inbox/{token}")
+def api_job_inbox_list(token: str) -> dict[str, Any]:
+    _require_job_inbox_token(token)
+    return {
+        "leads": job_inbox.public_leads(),
+        "sources": job_inbox.SOURCES,
+        "default_source": job_inbox.DEFAULT_SOURCE,
+        "limits": job_inbox.limits_dict(),
+    }
+
+
+@app.post("/api/job-inbox/{token}", status_code=201)
+def api_job_inbox_add(token: str, body: JobInboxSubmitRequest):
+    _require_job_inbox_token(token)
+    try:
+        lead = job_inbox.submit_lead(body.model_dump())
+    except job_inbox.DuplicateJobError as exc:
+        return JSONResponse(
+            status_code=409,
+            content={"error": str(exc), "lead": exc.existing},
+        )
+    except ValueError as exc:
+        return JSONResponse(status_code=400, content={"error": str(exc)})
+    return JSONResponse(status_code=201, content={"lead": lead})
+
+
+@app.put("/api/job-inbox/{token}/{lead_id}")
+def api_job_inbox_edit(token: str, lead_id: str, body: JobInboxSubmitRequest):
+    _require_job_inbox_token(token)
+    try:
+        lead = job_inbox.edit_lead(lead_id, body.model_dump())
+    except job_inbox.DuplicateJobError as exc:
+        return JSONResponse(
+            status_code=409,
+            content={"error": str(exc), "lead": exc.existing},
+        )
+    except ValueError as exc:
+        return JSONResponse(status_code=400, content={"error": str(exc)})
+    if not lead:
+        return JSONResponse(status_code=404, content={"error": "Job not found."})
+    return {"lead": lead}
+
+
+@app.delete("/api/job-inbox/{token}/{lead_id}")
+def api_job_inbox_delete(token: str, lead_id: str):
+    _require_job_inbox_token(token)
+    if not job_inbox.delete_lead(lead_id):
+        return JSONResponse(status_code=404, content={"error": "Job not found."})
+    return {"ok": True}
+
+
+@app.get("/api/admin/job-inbox")
+def api_admin_job_inbox(_: None = Depends(_require_admin_key)) -> dict[str, Any]:
+    token = job_inbox.ensure_token()
+    leads = job_inbox.public_leads()
+    return {
+        "token": token,
+        "leads": leads,
+        "count": len(leads),
+        "statuses": job_inbox.STATUSES,
+    }
+
+
+@app.post("/api/admin/job-inbox/regenerate-token")
+def api_admin_job_inbox_regenerate(_: None = Depends(_require_admin_key)) -> dict[str, Any]:
+    return {"token": job_inbox.regenerate_token()}
+
+
+@app.patch("/api/admin/job-inbox/{lead_id}")
+def api_admin_job_inbox_update(
+    lead_id: str,
+    body: JobInboxAdminUpdateRequest,
+    _: None = Depends(_require_admin_key),
+) -> dict[str, Any]:
+    try:
+        lead = job_inbox.admin_update_lead(lead_id, status=body.status, reply=body.reply)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    if not lead:
+        raise HTTPException(status_code=404, detail="Job not found")
+    return {"lead": lead}
+
+
+@app.delete("/api/admin/job-inbox/{lead_id}")
+def api_admin_job_inbox_delete(
+    lead_id: str,
+    _: None = Depends(_require_admin_key),
+) -> dict[str, Any]:
+    if not job_inbox.delete_lead(lead_id):
+        raise HTTPException(status_code=404, detail="Job not found")
+    return {"ok": True}
 
 
 if ADMIN_STATIC.is_dir():

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <title>Job inbox — Cary Jones</title>
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <meta name="theme-color" content="#0b1120">
+    <link rel="stylesheet" href="job-inbox.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <span class="logo">Cary Jones</span>
+      <span class="inbox-tag">Private job inbox</span>
+    </header>
+
+    <section class="hero" id="content">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">Private page</p>
+        <h1>Job inbox</h1>
+        <p class="lead">
+          Paste the link to any job post that looks like a fit. Cary sees every job here in one place,
+          and you can see what happened to each one below.
+        </p>
+      </div>
+    </section>
+
+    <main class="inbox-main" data-job-inbox>
+      <section class="section" id="inbox-locked" hidden>
+        <h2>Link not recognized</h2>
+        <p id="inbox-locked-msg">
+          This private job inbox link is missing or has expired. Ask Cary for the current link.
+        </p>
+      </section>
+
+      <div id="inbox-body" hidden>
+        <section class="section" aria-labelledby="job-form-title">
+          <h2 id="job-form-title">Add a job</h2>
+          <p class="intake-lead">Only the link is required. A sentence on why it's a fit helps Cary apply fast.</p>
+
+          <div role="status" id="job-add-status"></div>
+
+          <form class="intake-form" novalidate autocomplete="off" data-job-form="new" data-default-source="linkedin">
+            <input type="hidden" name="source_auto" value="1">
+            <p class="intake-error" role="alert" id="job-error" hidden></p>
+
+            <label class="intake-block">
+              <span>Link to the job post <em aria-hidden="true">*</em></span>
+              <input type="url" name="url" inputmode="url" maxlength="2000" required
+                placeholder="https://www.linkedin.com/jobs/view/…">
+            </label>
+
+            <div class="intake-grid">
+              <label class="intake-full">
+                <span>Job title or company <small>(optional)</small></span>
+                <input type="text" name="title" maxlength="160"
+                  placeholder="Senior Python Engineer — Acme Corp">
+              </label>
+              <label>
+                <span>City or remote <small>(optional)</small></span>
+                <input type="text" name="location" maxlength="80"
+                  placeholder="Remote / Santa Monica">
+              </label>
+              <label>
+                <span>Where you found it <small class="source-hint" data-source-hint hidden>Set from link</small></span>
+                <select name="source">
+                  <option value="linkedin" selected>LinkedIn</option>
+                  <option value="indeed">Indeed</option>
+                  <option value="craigslist">Craigslist</option>
+                  <option value="glassdoor">Glassdoor</option>
+                  <option value="builtin">Built In</option>
+                  <option value="wellfound">Wellfound</option>
+                  <option value="company">Company site</option>
+                  <option value="referral">Referral</option>
+                  <option value="other">Other</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="intake-block">
+              <span>Why it's a fit <small>(optional)</small></span>
+              <textarea name="note" rows="3" maxlength="1000"
+                placeholder="Remote Python/AWS backend role, good salary range, hiring manager active."></textarea>
+            </label>
+
+            <label class="intake-block">
+              <span>Job description / post text <small>(optional, paste what the post says)</small></span>
+              <textarea name="post_text" rows="4" maxlength="5000"
+                placeholder="Copy the job description here so Cary can tailor his resume right away."></textarea>
+            </label>
+
+            <div class="intake-actions">
+              <button type="submit" class="btn btn-primary" data-busy-label="Adding…">Add to inbox</button>
+              <p class="intake-fineprint">Bookmark this page. The link is private, so please don't share it.</p>
+            </div>
+          </form>
+        </section>
+
+        <section class="section" aria-labelledby="job-list-title">
+          <h2 id="job-list-title" tabindex="-1">Your jobs <span data-job-count></span></h2>
+          <div role="status" id="job-list-status"></div>
+          <p class="list-intro" data-job-intro hidden>
+            Newest first. The status and any reply from Cary update as he works each job. You can edit or delete anything you added.
+          </p>
+          <p class="list-empty" data-job-empty>
+            Nothing here yet. Jobs you add show up here with what Cary did about each one.
+          </p>
+          <ul class="job-list" data-job-list hidden></ul>
+
+          <template id="job-row-template">
+            <li class="job-item">
+              <div class="job-item-head">
+                <a class="job-item-title" data-job="title" href="#" target="_blank" rel="noopener noreferrer"></a>
+                <span class="job-status job-status--new" data-job="status">New</span>
+              </div>
+              <p class="job-item-meta" data-job="meta"></p>
+              <p class="job-item-note" data-job="note" hidden></p>
+              <div class="job-item-reply" data-job="reply" hidden>
+                <strong>Cary:</strong>
+                <p data-job="reply-text"></p>
+              </div>
+              <div class="job-item-actions">
+                <details class="job-action" data-job-action="edit">
+                  <summary class="btn btn-secondary btn-sm" data-job="edit-summary">Edit</summary>
+                  <form class="intake-form job-action-panel" novalidate autocomplete="off" data-job-form="edit">
+                    <input type="hidden" name="source_auto" value="0">
+                    <p class="intake-error" role="alert" data-job="edit-error" hidden></p>
+                    <label class="intake-block">
+                      <span>Link to the job post <em aria-hidden="true">*</em></span>
+                      <input type="url" name="url" inputmode="url" maxlength="2000" required>
+                    </label>
+                    <div class="intake-grid">
+                      <label class="intake-full">
+                        <span>Job title or company <small>(optional)</small></span>
+                        <input type="text" name="title" maxlength="160">
+                      </label>
+                      <label>
+                        <span>City or remote <small>(optional)</small></span>
+                        <input type="text" name="location" maxlength="80">
+                      </label>
+                      <label>
+                        <span>Where you found it <small class="source-hint" data-source-hint hidden>Set from link</small></span>
+                        <select name="source">
+                          <option value="linkedin">LinkedIn</option>
+                          <option value="indeed">Indeed</option>
+                          <option value="craigslist">Craigslist</option>
+                          <option value="glassdoor">Glassdoor</option>
+                          <option value="builtin">Built In</option>
+                          <option value="wellfound">Wellfound</option>
+                          <option value="company">Company site</option>
+                          <option value="referral">Referral</option>
+                          <option value="other">Other</option>
+                        </select>
+                      </label>
+                    </div>
+                    <label class="intake-block">
+                      <span>Why it's a fit <small>(optional)</small></span>
+                      <textarea name="note" rows="3" maxlength="1000"></textarea>
+                    </label>
+                    <label class="intake-block">
+                      <span>Job description / post text <small>(optional)</small></span>
+                      <textarea name="post_text" rows="4" maxlength="5000"></textarea>
+                    </label>
+                    <div class="intake-actions">
+                      <button type="submit" class="btn btn-primary btn-sm" data-busy-label="Saving…">Save changes</button>
+                      <button type="button" class="btn btn-secondary btn-sm" data-close-action>Cancel</button>
+                    </div>
+                  </form>
+                </details>
+                <details class="job-action" data-job-action="delete">
+                  <summary class="btn btn-secondary btn-sm" data-job="delete-summary">Delete</summary>
+                  <form class="job-action-panel job-delete" data-job-delete>
+                    <p class="intake-error" role="alert" data-job="delete-error" hidden></p>
+                    <p>Delete this job? It's removed from your list and Cary's inbox.</p>
+                    <div class="intake-actions">
+                      <button type="submit" class="btn btn-danger btn-sm" data-busy-label="Deleting…">Yes, delete</button>
+                      <button type="button" class="btn btn-secondary btn-sm" data-close-action>Cancel</button>
+                    </div>
+                  </form>
+                </details>
+              </div>
+            </li>
+          </template>
+        </section>
+      </div>
+    </main>
+
+    <script src="job-inbox.js" defer></script>
+  </body>
+</html>
