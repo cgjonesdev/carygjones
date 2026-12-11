@@ -1,62 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cover Letter</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            margin: 0;
-            padding: 0;
-        }
-        .container {
-            width: 80%;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .contact-info {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .contact-info span {
-            display: block;
-        }
-        h1 {
-            font-size: 1.5em;
-            margin-bottom: 10px;
-        }
-        p {
-            margin-bottom: 10px;
-            text-align: justify;
-        }
+<meta charset="utf-8">
+<title>Cover Letter — Cary Jones — Staff Backend Engineer, Commure</title>
+<style>
+  :root { --text: #1a2332; --muted: #5c6b7a; --accent: #0c3d5c; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Iowan Old Style", Palatino, Georgia, serif;
+    font-size: 11pt;
+    line-height: 1.5;
+    color: var(--text);
+  }
+  main { max-width: 7.2in; margin: 0 auto; padding: 0.75in 0.8in; }
+  .sender, .meta, .subject, .closing { text-align: left; }
+  .sender { margin-bottom: 1.1rem; font-size: 0.95rem; }
+  .sender a, .meta a { color: inherit; text-decoration: none; }
+  .meta { margin-bottom: 1rem; font-size: 0.92rem; color: var(--muted); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .subject { font-weight: 700; margin: 0 0 1rem; color: var(--accent); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  p { margin: 0 0 0.85rem; text-align: justify; }
+  ul { margin: 0 0 0.9rem 1.2rem; }
+  li { margin-bottom: 0.4rem; }
+  .closing { margin-top: 1.1rem; }
+
+      /* cover-letter-block-layout */
+      .sender,
+      .meta,
+      .subject,
+      .closing {
+        text-align: left;
+      }
     </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Cary Jones</h1>
-            <div class="contact-info">
-                <span>Temple City, CA 91780</span>
-                <span><a href="tel:+1.626.272.2567">(626) 272-2567</a></span>
-                <span><a href="mailto:cgjonesdev@gmail.com">cgjonesdev@gmail.com</a></span>
-                <span><a href="https://www.linkedin.com/in/cary-g-jones/">linkedin.com/in/cary-g-jones</a></span>
-            </div>
-        </header>
-        <p>Dear Commure Talent Team,</p>
-        <p>I am writing to express my interest in the Senior Software Engineer, AI Integrations position at Commure. With over 15 years of experience in software engineering and a deep specialization in AI and cloud architecture, I am excited about the opportunity to contribute to Commure's mission of transforming healthcare through technology.</p>
-        <p>Throughout my career, I have successfully integrated AI and machine learning technologies into enterprise solutions, significantly enhancing system capabilities and user experiences. My expertise in frameworks such as FastAPI, Django, and Flask, combined with my proficiency in Python, allows me to build scalable and efficient microservices tailored to specific business needs.</p>
-        <p>At CGJSoftware, Inc., I have led projects that involved deploying containerized microservices on AWS and integrating LLMs and vector search capabilities to automate complex data processes. These experiences have equipped me with the skills necessary to drive innovation and efficiency at Commure.</p>
-        <p>Moreover, my background in the healthcare domain, particularly in developing HIPAA-compliant systems, aligns well with Commure's focus. I am adept at navigating the complexities of healthcare regulations and ensuring that solutions meet the highest standards of security and compliance.</p>
-        <p>I am enthusiastic about the prospect of joining Commure and contributing to the development of cutting-edge AI integrations that can revolutionize healthcare delivery. Thank you for considering my application. I look forward to the possibility of discussing how I can contribute to your team.</p>
-        <p>Sincerely,</p>
-        <p>Cary Jones</p>
-    </div>
+<main>
+<div class="sender">
+Cary Jones<br>
+Santa Monica, CA<br>
+<a href="tel:+1.626.272.2567">(626) 272-2567</a><br>
+<a href="mailto:cgjonesdev@gmail.com">cgjonesdev@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/cary-g-jones/">https://www.linkedin.com/in/cary-g-jones/</a><br>
+<a href="https://github.com/cgjonesdev">https://github.com/cgjonesdev</a><br>
+<a href="https://cgjonesdev.github.io/carygjones/">https://cgjonesdev.github.io/carygjones/</a>
+</div>
+<div class="meta">October 7, 2026<br><br>
+Engineering Hiring Team<br>
+Commure<br>
+Los Angeles, CA</div>
+<p class="subject">Application for Staff Backend Engineer</p>
+<p>Dear Commure Hiring Team,</p>
+<p>I am applying for the Staff Backend Engineer role in Los Angeles. Commure’s bet — one platform for how care is documented and paid for — is the kind of backend problem I have spent my career on: Python services that have to stay correct when the data is clinical or financial.</p>
+<p>The stack in the posting is the stack I ship:</p>
+<ul>
+  <li><b>Python services.</b> FastAPI, Flask, and Django microservices on AWS, with API latency under 120ms and a 45% throughput gain on ECS/Fargate.</li>
+  <li><b>Healthcare at production scale.</b> At Alan Health I architected HIPAA-compliant REST APIs for 500k+ user profiles. Before that I spent five years at Hospira verifying hospital infusion-pump software, so I treat clinical reliability as a requirement, not a theme.</li>
+  <li><b>Platform and reliability.</b> Docker, Kubernetes, CI/CD, and event-driven pipelines (ECS, Fargate, Airflow) processing 2.5M+ daily records at 99.95% accuracy. At Disney I kept financial reporting services at 99.99% uptime.</li>
+  <li><b>Leading delivery.</b> Scrum Master for an offshore team, design and PR standards, and mentoring junior engineers at Fidelity on API contracts.</li>
+</ul>
+<p>I live in Santa Monica and can be on-site in Los Angeles. I would like to help Commure’s backend stay reliable as the platform takes on more of the care and revenue workflow.</p>
+<div class="closing">Sincerely,<br><br>Cary Jones</div>
+</main>
 </body>
 </html>

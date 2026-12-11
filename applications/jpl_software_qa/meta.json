@@ -1,0 +1,15 @@
+{
+  "company": "NASA Jet Propulsion Laboratory (JPL)",
+  "client": null,
+  "role": "Software Quality Assurance Engineer III (TS/SCI) \u2014 R5798",
+  "location": "Pasadena, CA (JPL Campus, onsite)",
+  "match_score": 71,
+  "status": "ready",
+  "created": "2026-10-07",
+  "updated": "2026-10-07",
+  "salary": "$126,672 - $144,040",
+  "styling_notes": "NASA blue (#0b3d91) accent; verification, test automation, and embedded/safety-critical skills lead; cloud/web items de-emphasized.",
+  "notes": "Generated at Cary's request despite 71% score. BLOCKER: posting requires an ACTIVE TS clearance (SSBI within 5 years) approved for SCI \u2014 Cary has no active clearance; nothing in the application claims one. Other gaps: BS typically required (Cary has AS); no NASA-STD-8739.8 / NPR 7150.2 / JPL flight software process or proposal-writing experience; C/C++/VxWorks not on resume. Strengths: 5 yrs Hospira infusion-pump V&V (regulated, safety-critical), Python test frameworks (Rackspace, Dell, Headway), Linux, GitHub/JIRA, Marine Corps veteran, lives a few miles from JPL. Apply via Workday (no recruiter email).",
+  "apply_url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Software-Quality-Assurance-Engineer-III-TS-SCI_R5798-1",
+  "apply_method": "workday"
+}

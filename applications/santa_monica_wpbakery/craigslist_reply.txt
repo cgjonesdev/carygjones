@@ -1,0 +1,21 @@
+Subject: WP Bakery site help — LA-based web developer, available this week
+
+Hi,
+
+I saw your post about help with your live WordPress / WPBakery site. I'm a senior software engineer in the LA area (Temple City) with 15+ years building and maintaining web applications: HTML/CSS/JavaScript, Python backends, and troubleshooting production sites.
+
+For your site I can:
+- Format and restyle pages in WPBakery (rows, columns, elements, responsive layout)
+- Make content and design changes without breaking the live site
+- Troubleshoot layout glitches, plugin conflicts, and mobile display issues
+- Leave short notes on anything I change so you can maintain it yourself
+
+Happy to meet in Santa Monica to go over specs, then work remotely.
+
+On rate: my usual rate for this kind of work is $45/hour. Most WPBakery fixes go quickly, so the total is usually small. If you share a list of the changes you need, I can give you a time estimate up front.
+
+Thanks,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://cgjonesdev.github.io/carygjones/

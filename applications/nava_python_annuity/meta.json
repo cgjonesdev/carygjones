@@ -1,0 +1,21 @@
+{
+  "company": "Nava Software (client TBD)",
+  "client": "Nava Software",
+  "role": "Sr. Python Developer",
+  "location": "Remote",
+  "match_score": 87,
+  "status": "ready",
+  "created": "2026-09-17",
+  "updated": "2026-09-17",
+  "salary": null,
+  "styling_notes": "Conservative navy accent for insurance/annuity platform; emphasize Python APIs, AWS, testing, and AI-assisted delivery.",
+  "notes": "Recruiter: Shyam Sundar <sam.s@navasoftware.com>. Annuity/insurance servicing platform. Terraform/CDK is lighter \u2014 emphasize AWS + CI/CD ownership.",
+  "source_email": {
+    "message_id": "1a0ab2e15ddd320c",
+    "thread_id": "1a0ab2e15ddd320c",
+    "subject": "HIRING Sr. Python Developer - Remote.",
+    "sender": "Shyam Sundar <sam.s@navasoftware.com>"
+  },
+  "recruiter_name": "Shyam Sundar",
+  "gmail_draft_id": "r2212497622851038068"
+}

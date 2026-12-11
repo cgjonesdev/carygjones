@@ -1,0 +1,23 @@
+Subject: Re: Python Engineer -Minneapolis, MN-Remote
+
+Hi Amrit,
+
+Yes, I'm here, and still very interested in the Python Engineer role. Sorry we missed each other back in July.
+
+The role is a strong fit for my background:
+
+- 15+ years of expert-level Python, building high-throughput APIs with FastAPI, Django, and Sanic
+- LLM integration with OpenAI and LangChain, plus RAG and vector search (Pinecone, ChromaDB) in production pipelines
+- PostgreSQL, Redis, and MongoDB, with event-driven and asynchronous processing (Airflow, Pub/Sub) handling 2.5M+ daily transactions
+- Docker on AWS (ECS/Fargate, Lambda) and GCP, with OAuth2-secured microservices
+
+My updated resume and a cover letter tailored to this role are attached. I'm based in Temple City, CA (Los Angeles area), a US citizen, and available for the 1-year remote contract.
+
+Is the position still open? If so, what is the rate, and is it W2 or C2C? I'm free for a call this week, so just let me know a time that works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

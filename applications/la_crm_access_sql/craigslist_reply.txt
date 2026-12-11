@@ -1,0 +1,25 @@
+Subject: CRM Developer (Access/SQL CRM, Data Scraping) — LA-based senior developer, resume attached
+
+Hello,
+
+I'm responding to your post for a CRM Developer to take over your custom Access/SQL CRM. I'm a senior software engineer based in the LA area (Temple City) with 15+ years building and maintaining the kind of business systems sales teams depend on, and I'm comfortable inheriting a custom-built system rather than an off-the-shelf CRM.
+
+Similar work I've done:
+- Database development and SQL: designed and optimized relational databases, queries, and reports (PostgreSQL, MySQL, Redshift), including a 38% speedup on complex reporting queries.
+- VBA and Office automation: built VBA macros and COM/Office interop integrations between desktop Office applications and backend systems, extracting structured data and cutting manual document processing. That's the same VBA toolset Access runs on.
+- Data scraping: wrote Python scrapers that ingested county appraisal-district records and automated property offer calculations for a real estate investment firm, increasing analysis throughput by 400%.
+- Clean, usable data and automation: built ETL pipelines processing 2.5M+ daily records at 99.95% accuracy, plus automated payment/messaging systems and EDI order automation that cut manual processing by 90%.
+
+My approach would be to stabilize and document what you have first, fix the pain points your sales team feels day to day, and then plan the automations and modernization in stages so nothing breaks along the way.
+
+Rate: $65/hour, contract. I'm happy to sign your NDA.
+
+My resume is attached. Contact info:
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/
+
+Thanks,
+Cary Jones

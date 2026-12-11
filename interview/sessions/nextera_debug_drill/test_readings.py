@@ -1,6 +1,6 @@
 """Failing tests for the NextEra-style debug drill."""
 
-from readings import daily_totals, merge_windows
+from readings import daily_totals
 
 
 def test_daily_totals_groups_by_site_and_utc_date():
@@ -19,12 +19,3 @@ def test_daily_totals_groups_by_site_and_utc_date():
 
 def test_daily_totals_empty():
     assert daily_totals([]) == []
-
-
-def test_merge_windows_overlaps_and_touching():
-    assert merge_windows([[1, 3], [2, 6], [8, 10], [15, 18]]) == [
-        [1, 6],
-        [8, 10],
-        [15, 18],
-    ]
-    assert merge_windows([[1, 4], [4, 5]]) == [[1, 5]]

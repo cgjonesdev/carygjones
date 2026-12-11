@@ -1,0 +1,23 @@
+Subject: Re: Senior Software Engineer, Backend (Loan Origination and Reporting) — Affirm
+
+Hi Affirm team,
+
+Thank you for reaching out about the Senior Software Engineer, Backend (Loan Origination and Reporting) opportunity with Affirm. I'm very interested and would welcome the chance to move forward.
+
+A quick summary of my fit:
+
+• Python at scale. Fifteen years shipping Python services. At Disney I built financial and reporting backends processing more than $10M in daily transaction metrics, on AWS at 99.99% uptime.
+• Pipelines. Event-driven ETL with Airflow, ECS, and Fargate handling 2.5M+ daily records at 99.95% accuracy across PostgreSQL, Redis, and external APIs. I also cut a month-end reconciliation from 8 hours to 45 minutes.
+• AWS, MySQL/PostgreSQL, Kubernetes. Containerized services on ECS/Fargate, relational schemas held to 100% integrity through a migration, and Kubernetes in the deployment path. Redshift reporting queries improved 38% under stress tests.
+• Standards and mentoring. At Fidelity I mentored junior engineers while taking a provisioning API from 4 hours of manual work to 10 minutes. I treat code review and tests as how a large codebase stays changeable.
+
+I'm based in Santa Monica, CA, available for Remote (US; posting lists Madison, WI), and the $195,000–$255,000 (CA band) range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

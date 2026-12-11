@@ -1,0 +1,24 @@
+Subject: FileMaker/AppleScript + ChatGPT script — experience and rate
+
+Hello,
+
+I'm responding to your post for a script that sends a question to ChatGPT and saves the answer into a FileMaker record or a spreadsheet.
+
+My experience in this area:
+- I've integrated the OpenAI API (the engine behind ChatGPT) into client data pipelines: send a prompt, get the answer back, and write it into a database record automatically. One of those projects automated document classification and cut manual data entry by 60%.
+- I've built VBA macros and COM/Office interop scripts that move data between desktop applications and databases, and I have 15+ years of SQL and database work.
+- To be upfront: FileMaker and AppleScript aren't on my resume. The heavy lifting here is the API call and getting the answer back into the right record, which is work I do regularly.
+
+How I'd approach it: rather than having a script drive the ChatGPT app or website, which tends to break whenever the interface changes, I'd call the OpenAI API directly from a FileMaker script. FileMaker's "Insert from URL" step can make that call, and the answer can go straight into a field in the current record. Exporting to a spreadsheet as well is easy to add. You would need an OpenAI API key, which is billed per use and is separate from a ChatGPT subscription. Usage for this kind of task usually costs pennies per question.
+
+Rate: $65/hour, or a flat price for the first script once I've seen your FileMaker file and which version you're running. Happy to quote the "other scripts" the same way.
+
+My resume is attached. Contact info:
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/
+
+Thanks,
+Cary Jones

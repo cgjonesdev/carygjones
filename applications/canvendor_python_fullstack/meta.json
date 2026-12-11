@@ -1,0 +1,21 @@
+{
+  "company": "Canvendor Inc. (client TBD)",
+  "client": "Canvendor Inc.",
+  "role": "Python Full-Stack Engineer",
+  "location": "Remote (US)",
+  "match_score": 86,
+  "status": "ready",
+  "created": "2026-10-07",
+  "updated": "2026-10-07",
+  "salary": null,
+  "styling_notes": "Teal accent for a health-tech-leaning full-stack role; skills split into Back End / Front End / SQL / Cloud / Security to mirror the JD's full-stack checklist.",
+  "notes": "Recruiter: Sana Siddiqui <sana@canvendor.com>. 6+ month remote contract. Gaps: JD requires BS/BTech (Cary has AS, Computer Electronics); Vue/Ember not on resume (React is). Strength: HIPAA healthcare APIs at Alan Health match the health-tech nice-to-have. Ask about rate, W2 vs C2C, and the end client.",
+  "source_email": {
+    "message_id": "1a0eeb71d70cc1e6",
+    "thread_id": "1a0eeb71d70cc1e6",
+    "subject": "Python Full-Stack Engineer :: Remote",
+    "sender": "Sana <sana@canvendor.com>"
+  },
+  "recruiter_name": "Sana",
+  "gmail_draft_id": "r-1058446281331092623"
+}

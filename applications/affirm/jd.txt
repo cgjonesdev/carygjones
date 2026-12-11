@@ -1,0 +1,36 @@
+Source: https://www.linkedin.com/jobs/view/4465401225/
+LinkedIn search: senior software engineer python backend — Los Angeles, remote/hybrid, past week
+Posted: 4 days ago | Applicants: 10 | Easy Apply: no
+
+Senior Software Engineer, Backend (Loan Origination and Reporting)
+Affirm
+Madison, WI (Remote)
+Full-time
+USA base pay (CA, WA, NY, NJ, CT): $195,000–$255,000
+USA base pay (all other U.S. states): $173,000–$233,000
+
+At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.
+
+About The Role
+
+As a Senior Software Engineer on Loan Origination and Reporting, you’ll build and scale the data platforms and services that process loan originations in real time and deliver accurate reporting to Affirm and its financial partners, strengthening the core financial engine behind transparent, reliable ways to pay over time.
+
+What you’ll do
+
+- Own and deliver quarterly goals, leading engineers through ambiguity.
+- Collaborate with product, design, and analytics on ideation, constraints, and trade-offs.
+- Identify project, process, technology, or business issues and lead in solving them.
+- Support operations and availability: metrics, escalation, on-call, keep-the-lights-on.
+- Set code review and design standards; develop talent through feedback and example.
+
+What we look for
+
+- 4+ years designing, developing, and launching backend systems at scale using languages like Python or Kotlin.
+- Track record of highly available distributed systems using technologies like AWS, MySQL, and Kubernetes.
+- Deep expertise designing and operating scalable backend data pipelines and batch processing using Spark, Airflow, or similar distributed frameworks.
+- Experience defining a technical plan for a significant feature or system component.
+- Proficient at making significant changes in a large code base safely.
+- Strong verbal and written communication with a global engineering team.
+- Bachelor’s degree in a related field or equivalent practical experience.
+
+Affirm is remote-first. Most roles can be done from almost anywhere within the country of employment. New hires attend an in-person onboarding.

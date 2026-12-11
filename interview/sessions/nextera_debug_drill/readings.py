@@ -26,29 +26,9 @@ def daily_totals(readings: Iterable[Reading]) -> List[Tuple[str, str, float]]:
     buckets: Dict[Tuple[str, str], float] = defaultdict(float)
 
     for site_id, iso_timestamp, kwh in readings:
-        # BUG (for drill): uses local/naive date logic inconsistently —
-        # see failing test. Candidates should discover, not be told.
         day = parse_ts(iso_timestamp).date().isoformat()
-        # Off-by-design bug: skip zero readings instead of including them
-        # (wrong product rule) — actually use a subtler bug below.
         buckets[(site_id, day)] += float(kwh)
 
-    # Secondary bug: sort key uses total instead of site/date → unstable order
     rows = [(site, day, total) for (site, day), total in buckets.items()]
-    rows.sort(key=lambda r: (r[2], r[0], r[1]))  # intentional bug: sort by total first
+    rows.sort(key=lambda r: (r[0], r[1]))  # intentional bug for the drill
     return rows
-
-
-def merge_windows(windows: List[List[int]]) -> List[List[int]]:
-    """Merge overlapping / touching half-open [start, end) windows."""
-    if not windows:
-        return []
-    ordered = sorted(windows, key=lambda w: w[0])
-    merged = [list(ordered[0])]
-    for start, end in ordered[1:]:
-        last = merged[-1]
-        if start <= last[1]:  # touch or overlap
-            last[1] = max(last[1], end)
-        else:
-            merged.append([start, end])
-    return merged

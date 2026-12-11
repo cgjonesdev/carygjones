@@ -1,13 +1,39 @@
-Source: https://app.ashbyhq.com/api/images/user-content/91a64651-f472-406d-b381-be99c3d1f4b4/a2668554-1188-4e45-b4ec-8603039f769c/Commure%20LinkedIn%20Profile%20Banner%202024.png
+Source: https://www.linkedin.com/jobs/view/4448557217/
+LinkedIn alert: Staff Backend Engineer at Commure (Los Angeles, CA, on-site)
+Posted: 1 day ago | Applicants: 89 | Easy Apply: no
 
-Hi Cary Jones,
+Staff Backend Engineer
+Commure
+Los Angeles, CA (On-site)
+Full-time
+Compensation: $200K–$250K
 
-Thanks for your interest in the Senior Software Engineer, AI Integrations role at Commure.
+At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs.
 
-Your application has been received and we will review it within the next few days.
+Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for "Overall NLP Company of the Year."
 
-If your skills and experience are a strong match for the role, a member of our team will reach out to you to schedule an interview for a conversation.
+About The Role
 
-Regards,
+At Commure, our engineering team is at the forefront of revolutionizing healthcare technology by building and scaling the systems powering our suite of healthcare products. We are looking for a talented Staff Backend Engineer to help us craft user-friendly, responsive, and secure interfaces that operate reliably at scale and enhance the healthcare experience for both providers and patients.
 
-Commure Talent Team
+What You'll Do
+
+- Drive the technical vision and architecture for critical backend systems and platform services.
+- Lead large, cross-functional engineering initiatives from design through production.
+- Influence engineering strategy and architectural decisions across multiple teams.
+- Design scalable, reliable, and secure distributed systems that power mission-critical healthcare workflows.
+- Mentor engineers through design reviews, technical guidance, and engineering best practices.
+- Improve system reliability, observability, performance, and developer productivity.
+- Partner closely with Product, Infrastructure, and Clinical teams to deliver impactful technical solutions.
+- Build and operate services using Python, Go, FastAPI, Flask, Kubernetes, and cloud-native technologies.
+
+What You Have
+
+- Bachelor's degree in Computer Science, Engineering, or equivalent practical experience.
+- 8+ years of backend software engineering experience building large-scale distributed systems.
+- Deep expertise in Python and/or Go and modern backend architectures.
+- Experience leading technical initiatives and influencing engineering direction across teams.
+- Strong knowledge of cloud infrastructure, Docker, Kubernetes, APIs, and microservices.
+- Proven track record delivering scalable, reliable systems and making sound architectural decisions.
+- Excellent communication, mentorship, and cross-functional collaboration skills.
+- A builder mindset with a passion for moving quickly and solving complex healthcare challenges.

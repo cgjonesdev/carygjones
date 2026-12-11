@@ -1,0 +1,22 @@
+Source: Sana <sana@canvendor.com> (2026-09-29)
+Subject: Python Full-Stack Engineer :: Remote
+
+Role: Full-Stack Engineer
+Location: Remote in US
+Duration: 6+ Months Contract
+Minimum Qualifications:
+BS/BTech (or higher) in Computer Science, Engineering, or a related field
+7+ years’ experience as an engineer building full-stack web applications as part of a cross-functional team
+3+ years of experience working with SQL or other database querying language on large multi-table data sets
+2+ years of experience acting as a trusted technical decision-maker in a team setting, solving for short-term and long-term business value
+Required:
+Experience building a full stack web application(Python)
+Proficiency with CSS/HTML/Javascript and modern JavaScript frameworks ( React, VueJs/Ember)
+Expertise in Python Language
+Familiarity with relational database systems
+Experience with API design and development
+Experience with cloud based technologies such as AWS, Azure or google cloud
+Knowledge of containerization and orchestration technologies such as Docker and Kubernetes
+Familiarity with continuous integration and continuous deployment(CI/CD) pipelines ○ Experience with security and systems that handle sensitive data
+Good to Have:
+● Experience with health-tech systems, like Electronic Health Records, Clinical data, etc.

@@ -1,0 +1,25 @@
+LinkedIn message draft — AWAITING YOUR APPROVAL before send_message
+
+To: [Hiring manager / recruiter — paste LinkedIn profile URL]
+Re: Senior Software Engineer, Backend (Loan Origination and Reporting) at Affirm
+
+Hi [Name],
+
+I applied for the Senior Software Engineer, Backend role on Loan Origination and Reporting. I have spent years on Python financial backends and batch pipelines where the numbers have to stay exact.
+
+Quick fit:
+• Python services and AWS distributed systems (ECS/Fargate, Kubernetes)
+• Airflow and event-driven ETL — 2.5M+ daily records at 99.95% accuracy
+• Disney financial reporting: $10M+ daily metrics, 99.99% uptime, reconciliation cut from 8 hours to 45 minutes
+• Remote from Santa Monica, CA (California pay band)
+
+Happy to talk through pipeline design or hop on a short call.
+
+Best,
+Cary Jones
+https://www.linkedin.com/in/cary-g-jones/
+
+---
+APPLY: LinkedIn job page (not Easy Apply). Upload applications/affirm/resume.pdf
+URL: https://www.linkedin.com/jobs/view/4465401225/
+Salary: $195,000–$255,000 (CA)

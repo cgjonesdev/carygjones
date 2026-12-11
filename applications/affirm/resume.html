@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Cary Jones — Senior Software Engineer, Backend</title>
+    <style>
+      :root {
+        --text: #141414;
+        --muted: #5a5a5a;
+        --accent: #0d7a4f;
+        --rule: #e6e6e6;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.42;
+        color: var(--text);
+      }
+      main { max-width: 8.5in; margin: 0 auto; padding: 0.48in 0.58in; }
+      header {
+        margin-bottom: 0.85rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 3px solid var(--text);
+      }
+      .fullname { font-size: 1.65rem; font-weight: 700; letter-spacing: -0.03em; }
+      .title { margin-top: 0.2rem; font-size: 0.88rem; color: var(--accent); font-weight: 600; }
+      .contact {
+        margin-top: 0.45rem;
+        font-size: 0.76rem;
+        color: var(--muted);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.12rem 0.9rem;
+      }
+      a { color: inherit; text-decoration: none; }
+      h1 {
+        font-size: 0.66rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--text);
+        margin: 0.85rem 0 0.38rem;
+        border-bottom: 1px solid var(--accent);
+        padding-bottom: 0.12rem;
+      }
+      section p { text-align: justify; margin-bottom: 0.35rem; }
+      ul { margin-left: 1rem; }
+      li { margin-bottom: 0.24rem; }
+      section#skills ul { list-style: none; margin-left: 0; }
+      section#skills li { margin-bottom: 0.32rem; }
+      dl { margin-bottom: 0.6rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--rule); }
+      section dl:last-child { border-bottom: none; }
+      dt { margin-bottom: 0.08rem; }
+      dt u { font-size: 0.92rem; font-weight: 650; text-decoration: none; }
+      dt:not(:has(u)) { font-size: 0.8rem; color: var(--muted); }
+      dd { margin-left: 0; }
+      dd ul { margin-top: 0.18rem; }
+      @media print {
+        main { padding: 0.38in 0.48in; }
+        body { font-size: 9.5pt; }
+        dl { break-inside: avoid; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="fullname">Cary Jones</p>
+        <p class="title">Senior Backend Engineer | Python, Data Pipelines &amp; AWS</p>
+        <div class="contact">
+          <span>Santa Monica, CA (Remote)</span>
+          <span><a href="tel:+1.626.272.2567">(626) 272-2567</a></span>
+          <span><a href="mailto:cgjonesdev@gmail.com">cgjonesdev@gmail.com</a></span>
+          <span><a href="https://www.linkedin.com/in/cary-g-jones/">linkedin.com/in/cary-g-jones</a></span>
+          <span><a href="https://github.com/cgjonesdev">github.com/cgjonesdev</a></span>
+          <span><a href="https://cgjonesdev.github.io/carygjones/">cgjonesdev.github.io/carygjones</a></span>
+        </div>
+      </header>
+
+      <section id="summary">
+        <h1>Summary</h1>
+        <p><b>Senior backend engineer</b> with 15+ years building Python services and data pipelines on AWS. Has operated financial reporting systems processing <b>$10M+ in daily transaction metrics</b> and event-driven ETL (<b>Airflow, ECS, Fargate</b>) at <b>2.5M+ records a day</b> and <b>99.95% accuracy</b>. Experienced with <b>MySQL and PostgreSQL</b>, Kubernetes, and keeping large codebases safe to change. Remote, based in California.</p>
+      </section>
+
+      <section id="skills">
+        <h1>Core Competencies</h1>
+        <ul>
+          <li><b>Backend:</b> Python, FastAPI, Django, Flask, pytest — services at scale, API design, safe changes in large codebases</li>
+          <li><b>Data platforms:</b> Airflow, event-driven ETL, batch pipelines, PostgreSQL, MySQL, Redis, Redshift query performance</li>
+          <li><b>Cloud:</b> AWS (ECS, Fargate, Lambda, RDS, S3), Docker, Kubernetes, CloudWatch, CI/CD</li>
+          <li><b>Financial systems:</b> transaction reporting, reconciliation, data integrity through migrations, on-call-style uptime ownership</li>
+        </ul>
+      </section>
+
+      <section id="accomplishments">
+        <h1>Selected Impact</h1>
+        <ul>
+          <li>Engineered ETL on <b>AWS ECS, Fargate, and Airflow</b> — <b>2.5M+ daily transactions</b>, <b>99.95% accuracy</b>, PostgreSQL and Redis.</li>
+          <li>Built Disney financial and reporting backends for <b>$10M+ daily metrics</b> at <b>99.99% AWS uptime</b>.</li>
+          <li>Cut end-of-month reconciliation from <b>8 hours to 45 minutes</b> with an automated costing system.</li>
+          <li>Wrote Python–PostgreSQL interfaces that held <b>100% data integrity</b> through a large migration; sped Redshift reporting queries by <b>38%</b>.</li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <h1>Professional Experience</h1>
+
+        <dl>
+          <dt><u>Senior Software Engineer</u></dt>
+          <dt>October 2021 – November 2022 | Disney Corporation (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Owned Python modules for enterprise financial and reporting systems processing <b>$10M+ in daily transaction metrics</b>.</li>
+              <li>Co-architected an automated accounting costing system, cutting reconciliation from <b>8 hours to 45 minutes</b>.</li>
+              <li>Monitored AWS reporting applications at <b>99.99% uptime</b> and built PostgreSQL interfaces that preserved <b>100% data integrity</b> during migration.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Principal Software Engineering Consultant / Technical Lead</u></dt>
+          <dt>Jan 2023 – Present | CGJSoftware, Inc. — Los Angeles, CA / Remote</dt>
+          <dd>
+            <ul>
+              <li>Shipped containerized Python microservices on <b>AWS ECS/Fargate</b> and Docker — latency under <b>120ms</b>, throughput up <b>45%</b>.</li>
+              <li>Ran event-driven pipelines across PostgreSQL, Redis, and external APIs with production monitoring and CI test gates.</li>
+              <li>Defined technical plans with client engineering leads and raised review and test standards on the teams I joined.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Python Software Developer and System Architect</u></dt>
+          <dt>July 2019 – October 2021 | CGJSoftware, Inc. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Designed async AWS architectures (Pub/Sub, Boto3) with <b>zero data loss</b> at peak load.</li>
+              <li>Optimized SQL for <b>Redshift</b> stress tests, improving warehouse reporting queries by <b>38%</b>.</li>
+              <li>Deployed containerized services to GCP; increased deployment frequency by <b>3x</b>.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Python API Developer</u></dt>
+          <dt>August 2013 – April 2014 | Fidelity Investments, Irving, TX</dt>
+          <dd>
+            <ul>
+              <li>Delivered Django REST APIs that removed manual network provisioning — <b>4 hours to 10 minutes</b>, errors down <b>95%</b>.</li>
+              <li>Mentored junior engineers on API design, tests, and changing a shared codebase safely.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>API Developer, System Architect, and Scrum Master</u></dt>
+          <dt>January 2018 – July 2019 | Alan Health &amp; Science Corp. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Led delivery for a cross-functional team: design reviews, CI gates, and production Linux at <b>99.9% availability</b>.</li>
+              <li>Architected Python REST APIs with OAuth2 for a platform serving <b>500k+ profiles</b>.</li>
+            </ul>
+          </dd>
+        </dl>
+      </section>
+
+      <section id="education">
+        <h1>Education</h1>
+        <dl>
+          <dt><u>Associate of Science, Computer Electronics</u></dt>
+          <dt>ITT Technical Institute — GPA 3.67</dt>
+        </dl>
+        <dl>
+          <dt><u>United States Marine Corps</u></dt>
+          <dt>Field Wireman &amp; Communications Specialist — Honorably Discharged</dt>
+        </dl>
+      </section>
+    </main>
+  </body>
+</html>

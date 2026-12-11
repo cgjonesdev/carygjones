@@ -1,0 +1,23 @@
+Subject: Re: Operations Systems Analyst — Ott (Veralto)
+
+Hi Ott team,
+
+Thank you for reaching out about the Operations Systems Analyst opportunity with Ott (Veralto). I'm very interested and would welcome the chance to move forward.
+
+A quick summary of my fit:
+
+• SQL analytics, data migrations & reconciliation: At Disney, I co-architected an automated accounting reconciliation system that cut end-of-month processing from 8 hours to 45 minutes and maintained 100% data integrity across PostgreSQL migrations. I have also optimized AWS Redshift reporting queries by 38% and built ETL pipelines processing 2.5M+ daily transactions at 99.95% accuracy.
+• UAT, validation & regulated product releases: At Hospira, I partnered with hardware, firmware, and operations teams to run requirements-based verification and delivered five formal first-lot-to-stock validation cycles ahead of schedule. Across multiple QA and Scrum Master roles, I have coordinated testing, tracked defects, and verified enhancements before production deployment.
+• Process automation & Microsoft Office proficiency: I have automated B2B EDI order-fulfillment workflows (cutting manual processing by 90% at KeyIngredient) and built Excel/VBA and Office automation tools (at FileTrek) to standardize reporting and eliminate repetitive manual work.
+• Cross-functional stakeholder alignment: I am accustomed to partnering with Finance, Engineering, IT, and Operations teams to gather requirements, document systems clearly, and turn operational pain points into reliable, maintainable solutions.
+
+I'm based in Fort Collins, CO, available for Fort Collins, CO (On-site), and the $78,000–$85,000/yr + Bonus range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/
