@@ -10,6 +10,7 @@ import json
 import os
 import re
 import secrets
+import time
 import uuid
 from datetime import datetime, timezone
 from typing import Any
@@ -19,6 +20,16 @@ import gcs_apps
 
 TOKEN_BLOB = f"{gcs_apps.STATE_PREFIX}/job_inbox_token.json"
 LEADS_BLOB = f"{gcs_apps.STATE_PREFIX}/job_inbox.json"
+
+_CACHE_TTL_S = 60.0
+_token_cache: tuple[float, str] | None = None
+_leads_cache: tuple[float, list[dict[str, Any]]] | None = None
+
+
+def _clear_cache() -> None:
+    global _token_cache, _leads_cache
+    _token_cache = None
+    _leads_cache = None
 
 MAX_LEADS = 2000
 URL_MAX = 2000
@@ -80,9 +91,13 @@ class DuplicateJobError(ValueError):
 
 
 def current_token() -> str:
+    global _token_cache
     env_token = os.environ.get("JOB_INBOX_TOKEN", "").strip()
     if env_token:
         return env_token
+    now = time.monotonic()
+    if _token_cache is not None and (now - _token_cache[0]) < _CACHE_TTL_S:
+        return _token_cache[1]
     raw = gcs_apps.download_text(TOKEN_BLOB)
     if not raw:
         return ""
@@ -90,7 +105,10 @@ def current_token() -> str:
         data = json.loads(raw)
     except json.JSONDecodeError:
         return ""
-    return str(data.get("token") or "").strip()
+    token = str(data.get("token") or "").strip()
+    if token:
+        _token_cache = (now, token)
+    return token
 
 
 def ensure_token() -> str:
@@ -101,6 +119,7 @@ def ensure_token() -> str:
 
 
 def regenerate_token() -> str:
+    global _token_cache
     token = secrets.token_urlsafe(24)
     gcs_apps.upload_json(
         TOKEN_BLOB,
@@ -109,6 +128,7 @@ def regenerate_token() -> str:
             "updated_at": datetime.now(timezone.utc).isoformat(),
         },
     )
+    _token_cache = (time.monotonic(), token)
     return token
 
 
@@ -194,25 +214,35 @@ def _resolve_source(values: dict[str, Any], url: str) -> str:
 
 
 def _load_leads() -> list[dict[str, Any]]:
+    global _leads_cache
+    now = time.monotonic()
+    if _leads_cache is not None and (now - _leads_cache[0]) < _CACHE_TTL_S:
+        return [dict(item) for item in _leads_cache[1]]
     raw = gcs_apps.download_text(LEADS_BLOB)
     if not raw:
+        _leads_cache = (now, [])
         return []
     try:
         data = json.loads(raw)
     except json.JSONDecodeError:
         return []
     leads = data.get("leads") if isinstance(data, dict) else data
-    return leads if isinstance(leads, list) else []
+    result = leads if isinstance(leads, list) else []
+    _leads_cache = (now, [dict(item) for item in result])
+    return result
 
 
 def _save_leads(leads: list[dict[str, Any]]) -> None:
+    global _leads_cache
+    trimmed = leads[:MAX_LEADS]
     gcs_apps.upload_json(
         LEADS_BLOB,
         {
-            "leads": leads[:MAX_LEADS],
+            "leads": trimmed,
             "updated_at": datetime.now(timezone.utc).isoformat(),
         },
     )
+    _leads_cache = (time.monotonic(), [dict(item) for item in trimmed])
 
 
 def _format_date(iso_str: str) -> str:

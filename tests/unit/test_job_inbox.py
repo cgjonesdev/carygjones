@@ -29,6 +29,7 @@ def fake_gcs(monkeypatch):
     monkeypatch.delenv("JOB_INBOX_TOKEN", raising=False)
     monkeypatch.setattr(job_inbox.gcs_apps, "download_text", download_text)
     monkeypatch.setattr(job_inbox.gcs_apps, "upload_json", upload_json)
+    job_inbox._clear_cache()
     return store
 
 
