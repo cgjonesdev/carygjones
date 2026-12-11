@@ -42,6 +42,9 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 ADMIN_STATIC = Path(
     os.environ.get("ADMIN_STATIC_DIR", REPO_ROOT / "website" / "admin")
 )
+JOBS_STATIC = Path(
+    os.environ.get("JOBS_STATIC_DIR", ADMIN_STATIC.parent / "jobs")
+)
 ALLOWED_ORIGINS = [
     o.strip()
     for o in os.environ.get(
@@ -523,6 +526,8 @@ def api_admin_job_inbox_delete(
 
 if ADMIN_STATIC.is_dir():
     app.mount("/admin", StaticFiles(directory=str(ADMIN_STATIC), html=True), name="admin")
+if JOBS_STATIC.is_dir():
+    app.mount("/jobs", StaticFiles(directory=str(JOBS_STATIC), html=True), name="jobs")
 
 
 @app.get("/")

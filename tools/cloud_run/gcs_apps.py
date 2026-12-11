@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import functools
 import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from google.api_core.exceptions import NotFound
 from google.cloud import storage
 
 INBOX_PREFIX = "inbox/recruiter"
@@ -22,6 +24,7 @@ def bucket_name() -> str:
     return name
 
 
+@functools.lru_cache(maxsize=1)
 def _client() -> storage.Client:
     return storage.Client()
 
@@ -46,16 +49,18 @@ def upload_json(path: str, payload: dict[str, Any]) -> str:
 
 def download_text(path: str) -> str | None:
     blob = _bucket().blob(path)
-    if not blob.exists():
+    try:
+        return blob.download_as_text(encoding="utf-8")
+    except NotFound:
         return None
-    return blob.download_as_text(encoding="utf-8")
 
 
 def download_bytes(path: str) -> bytes | None:
     blob = _bucket().blob(path)
-    if not blob.exists():
+    try:
+        return blob.download_as_bytes()
+    except NotFound:
         return None
-    return blob.download_as_bytes()
 
 
 def list_blobs(prefix: str) -> list[str]:
