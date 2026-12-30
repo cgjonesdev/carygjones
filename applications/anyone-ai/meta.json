@@ -1,0 +1,22 @@
+{
+  "company": "Anyone AI",
+  "client": null,
+  "role": "Software Engineering Consultant",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-16",
+  "updated": "2026-11-16",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to emphasize professionalism and technical expertise.",
+  "notes": "Cary has extensive experience in software engineering and cloud architecture, proficient in Python and microservices architecture, and a strong background in AI integration and cloud services (AWS, GCP).",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1d770f11f2557c",
+    "thread_id": "1a1d770f11f2557c",
+    "subject": "Software Engineering Consultant: Anyone AI hired near you",
+    "sender": "LinkedIn <messages-noreply@linkedin.com>"
+  }
+}

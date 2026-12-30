@@ -1,0 +1,23 @@
+Source: https://www.linkedin.com/comm/jobs/view/4463657511/?trackingId=OyABD4gI9CrX0%2BV8bqM0vg%3D%3D&refId=r4Y%2FGS2%2Buo36ukC%2BcwNIzQ%3D%3D
+
+Staff Back End Engineer, Platform
+Altruist
+Los Angeles, CA
+
+This company is actively hiring
+
+Responsibilities:
+- Design, develop, and maintain scalable backend services and APIs.
+- Collaborate with cross-functional teams to deliver high-quality software solutions.
+- Implement best practices for software development, including code reviews and testing.
+- Optimize system performance and ensure high availability and reliability.
+- Mentor junior engineers and contribute to team growth.
+
+Requirements:
+- Extensive experience in backend development with Python frameworks (FastAPI, Django).
+- Strong cloud infrastructure knowledge (AWS, GCP).
+- Proven track record in microservices architecture and API design.
+- Experience in leading cross-functional teams and acting as a Scrum Master.
+- Familiarity with financial services platforms is a plus.
+
+Salary: $181K-$265K / year

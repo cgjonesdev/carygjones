@@ -1,0 +1,24 @@
+{
+  "company": "ITBrainiac Inc.",
+  "client": null,
+  "role": "Full Stack Engineer",
+  "location": "Denver, CO or St. Louis, MO",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-26",
+  "updated": "2026-11-26",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean layout, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Cary has strong Python and cloud platform experience but lacks direct React, TypeScript, and Terraform experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a214a1b204875b3",
+    "thread_id": "1a214a1b204875b3",
+    "subject": "immediately Full Stack Engineer onsite",
+    "sender": "Harshitha Edupuganti <harshitha@itbtalent.com>"
+  },
+  "recruiter_email": "harshitha@itbtalent.com",
+  "recruiter_name": "Harshitha"
+}

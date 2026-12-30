@@ -1,0 +1,22 @@
+{
+  "company": "HRL Laboratories, LLC",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "Calabasas, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-15",
+  "updated": "2026-09-15",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to enhance readability and highlight key achievements.",
+  "notes": "The role requires extensive experience in software engineering, particularly in developing scalable systems and microservices. Familiarity with cloud platforms, especially AWS and GCP, is essential.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4464578956/?trackingId=eHIQYsfKgyQznGrsZ9qXvw%3D%3D&refId=ybxtbbcXvF4WKo89oikT4w%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4464578956",
+  "source_email": {
+    "message_id": "1a09148da4cfbfb8",
+    "thread_id": "1a09148da4cfbfb8",
+    "subject": "Senior Software Engineer at HRL Laboratories, LLC",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

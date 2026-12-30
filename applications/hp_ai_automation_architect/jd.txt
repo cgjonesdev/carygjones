@@ -1,0 +1,40 @@
+Source: https://hp.dejobs.org/fort-collins-co/ai-automation-architect/1872F42233754823AC0138B01FEFEFD1/job/?vs=8009
+
+Company: HP Inc.
+Role: AI Automation Architect
+Location: Fort Collins, CO
+Schedule: Full time
+Travel: No
+Relocation: No
+Pay: $105,050 to $161,800 USD annually + bonus and/or equity
+Posting Expiration Date: 2/1/27
+
+Description:
+This role is responsible for delivering software solutions that meet the needs and expectations of users and stakeholders by upholding quality standards and advocating for best practices. The role collaborates with project managers, development teams, and stakeholders to define testing requirements and priorities. The role oversees the creation and execution of test plans, test cases, and test scripts. The role provides regular updates on QA metrics, test coverage, and defect trends to the stakeholders and leadership.
+
+HP occasionally offers work authorization sponsorship for critical need roles. However, this opportunity currently does not offer work authorization sponsorship and HP will not provide any assistance or sign documentation in support of immigration sponsorship including Optional Practical Training (OPT).
+
+Key Responsibilities:
+- Design and build AI-native automation platforms using LLMs, Agentic AI, RAG, MCP, and modern AI frameworks.
+- Architect scalable AI-driven test automation solutions for desktop, web, APIs, cloud, and edge applications.
+- Define and implement enterprise AI automation standards, frameworks, and best practices.
+
+Required Qualifications:
+- 8+ years of software engineering, automation, or platform engineering experience.
+- 5+ years designing large-scale automation frameworks and enterprise quality solutions.
+- Strong hands-on coding expertise in: Python TypeScript/JavaScript APIs and microservices
+- Proven experience developing AI-powered applications using LLMs and Generative AI technologies.
+- Experience building AI agents and agent orchestration solutions.
+- Strong understanding of: Agentic AI Retrieval Augmented Generation (RAG) MCP (Model Context Protocol) LLM evaluation techniques Prompt engineering AI guardrails and governance
+- Experience designing enterprise-scale automation platforms.
+- Strong cloud experience with Azure, AWS, or GCP.
+- Deep knowledge of CI/CD, DevOps, and software delivery practices.
+
+Preferred Qualifications:
+- Experience implementing AI copilots or enterprise AI assistants.
+- Experience with local and cloud-hosted LLMs.
+- Knowledge of vector databases and knowledge retrieval systems.
+- Experience with AI model evaluation and benchmarking frameworks.
+- Exposure to NVIDIA ecosystem, GPU acceleration, PyTorch, and model deployment.
+- Experience building AI solutions for software quality engineering and test automation.
+- Open-source contributions related to AI, automation, or developer productivity.

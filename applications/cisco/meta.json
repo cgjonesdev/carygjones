@@ -1,0 +1,24 @@
+{
+  "company": "Cisco",
+  "client": null,
+  "role": "Senior Security Automation Engineer (Python / DevSecOps)",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing readability and clarity, suitable for technical roles.",
+  "notes": "Tailor the resume to highlight experience with Python, Django, REST API development, and DevSecOps practices. Address gaps in JavaScript, TypeScript, and React by emphasizing transferable skills.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a178e1541d0e73f",
+    "thread_id": "1a178e1541d0e73f",
+    "subject": "Remote Opportunity :: Senior Security Automation Engineer (Python / DevSecOps) :: Cisco",
+    "sender": "Rohit Sharma <rohit.sharma@apetan.com>"
+  },
+  "recruiter_email": "rohit.sharma@apetan.com",
+  "recruiter_name": "Rohit"
+}

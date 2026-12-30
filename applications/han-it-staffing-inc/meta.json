@@ -1,0 +1,24 @@
+{
+  "company": "HAN IT Staffing Inc.",
+  "client": null,
+  "role": "Python Developer/AI Agent Engineer",
+  "location": "San Francisco, CA (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-24",
+  "updated": "2026-09-24",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing technical skills and experience relevant to backend and AI development roles.",
+  "notes": "Cary has strong Python and backend systems engineering experience, as well as hands-on experience with AI development tools like GitHub Copilot. However, there's no specific mention of SQL skills or experience with MCP connectors.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0cff2daf326474",
+    "thread_id": "1a0cff2daf326474",
+    "subject": "Urgent Hiring | Python Developer/AI Agent Engineer | San Francisco, CA (Hybrid) | Contract",
+    "sender": "Rishabh Pandey <rishabhpandey@hanstaffing.com>"
+  },
+  "recruiter_email": "rishabhpandey@hanstaffing.com",
+  "recruiter_name": "Rishabh"
+}

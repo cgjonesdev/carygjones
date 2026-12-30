@@ -1,0 +1,25 @@
+Source: https://www.linkedin.com/comm/jobs/view/4473152798/?trackingId=UulzWyMXBKDBOEHJmXMlVQ%3D%3D&refId=OGr8plIC8uf1ZHGUCPRDyw%3D%3D
+
+Your job alert for Senior Software Engineer in Los Angeles
+Software Systems Engineer (Experienced/Senior)
+Boeing
+El Segundo, CA
+
+This company is actively hiring
+
+Boeing Software Systems Engineer (Experienced/Senior): Job Description
+At Boeing, we innovate and lead in the aerospace industry. We are seeking an experienced Software Systems Engineer to join our team in El Segundo, CA. The ideal candidate will have a strong background in software engineering, cloud infrastructure, and microservices architecture. Experience in regulated environments, such as healthcare or aerospace, is a plus.
+
+Responsibilities:
+- Design, develop, and implement software systems for aerospace applications.
+- Collaborate with cross-functional teams to enhance system performance and reliability.
+- Ensure compliance with industry standards and regulations.
+- Integrate cloud-based solutions to improve scalability and efficiency.
+
+Qualifications:
+- Proven experience in software engineering and architecture.
+- Strong knowledge of cloud infrastructure, particularly AWS and GCP.
+- Expertise in microservices and API development.
+- Experience in regulated environments is preferred.
+
+This position offers the opportunity to work on cutting-edge aerospace projects and contribute to the future of aviation technology.

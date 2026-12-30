@@ -1,0 +1,52 @@
+Source: https://job-boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007
+NoCo / Greenhouse listing also referenced from: https://nocojobs.com/jobs/anduril-industries-staff-software-engineer-radar/ (different Staff Radar role)
+
+Company: Anduril Industries
+Role: Software Engineer (Radar product software)
+Location: Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+Job ID: 5327905007
+Compensation: $123,000 - $162,000 USD base + equity
+
+About the Team
+The Battlespace Awareness (BA) team develops state-of-the-art radar systems, deployed to tackle the most significant security challenges of America and its allies. Working across hardware, software, and firmware; in both the RF and digital domains; the team delivers radar architectures that enable advanced surveillance, reconnaissance, and targeting in the contemporary and future battlespace. The Radar team is responsible for all aspects of radar system development; from concepts and architectures through to fielding and sustainment. In this role, you will work closely with an interdisciplinary technical team to develop radar product software, integrate it with partner systems, perform testing, and mature the prototypes into products.
+
+About the Job
+We are looking for a Radar Software Engineer to build the product software that controls our radars, connects them to external systems, and keeps them running correctly. You will develop C++ services and interfaces that command the sensor, schedule its work, report its state and tracks, and integrate with vehicle, weapon and command-and-control partners.
+
+The work spans more than a single interface. Some days you may implement and verify a message set against a partner's lab or reject an out-of-order command without leaving a bad state; others you may add fault states and a safe mode, publish and record scheduler state, reproduce a field failure from a recording, or bring the radar up against a partner's mission computer for a bench or flight test. You will own a defined component from implementation through integration, working with algorithm, firmware and hardware engineers who will help you learn the radar.
+
+Our software uses C++ and CUDA on embedded Linux, with Python for tooling and analysis. Prior radar experience is valuable, but strong systems and interface engineers from robotics, avionics, autonomy or other sensing and control domains can be a good fit. Expertise in GPU programming or RTL is not a prerequisite.
+
+What You'll Do
+- Implement, test and maintain C++ services for radar control, mode management, configuration and orchestration.
+- Implement and verify external interfaces and message sets to specification, including serialization, versioning and compatibility tests, and verify interoperability with partner systems in the lab.
+- Integrate radar control and messaging with vehicle computers, hardware controllers and command-and-control systems.
+- Implement built-in test reporting, fault states, watchdogs, crash recovery and safe states, and exercise them with fault injection in simulation and on the bench.
+- Publish and record diagnostics and status, support engineering displays, and build recording and replay that reproduces field failures.
+- Maintain typed, versioned contracts with firmware and algorithm components, working with the embedded and algorithm teams.
+- Support bench, chamber and field tests, analyze recorded data, and turn diagnosed failures into regression tests.
+- Participate in code reviews and contribute to shared components used across radar products.
+
+Required Qualifications
+- Bachelor's degree in computer science, electrical or computer engineering, or a related field, or equivalent practical experience, and typically 2+ years of professional software development.
+- Strong hands-on C++ development skills, including concurrency, memory management and maintainable interface design.
+- Experience implementing message or protocol interfaces, including serialization, versioning and error handling, and integrating with systems you did not control.
+- Experience building asynchronous or multithreaded software with explicit state or lifecycle handling on Linux.
+- Experience isolating failures in integrated systems using logs, recordings or replay.
+- Experience writing automated unit, integration or replay-based tests and working with Git and CI.
+- Experience carrying a feature through implementation, integration and validation, with clear ownership of your technical contribution.
+- Clear communication and willingness to work with hardware in the laboratory and support field testing as needed.
+- Eligible to obtain and maintain a U.S. security clearance.
+
+Preferred Qualifications
+Preferred items are not screening criteria; no single item is required.
+- Experience with sensor, radar, robotics, autonomy or avionics software.
+- Familiarity with defense or command-and-control interface standards (for example open weapon or vehicle message standards) and ICD-driven development.
+- Experience with schema and code-generation tooling such as protobuf, including compatibility checks.
+- Experience with built-in test, watchdogs, safe states, fault injection or authenticated command interfaces.
+- Experience building recording, replay or data tooling.
+- Experience with embedded Linux on NVIDIA or similar platforms.
+- Experience with hardware-in-the-loop or software-in-the-loop integration.
+- Working knowledge of radar signal processing such as pulse compression, Doppler processing or beamforming.
+- Familiarity with reproducible build environments such as Nix and automated regression testing.
+- Disciplined use of AI-assisted development tools to accelerate implementation, analysis, or testing while maintaining code-review and correctness standards.

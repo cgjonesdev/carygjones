@@ -1,0 +1,24 @@
+{
+  "company": "K&K Global Talent Solutions",
+  "client": null,
+  "role": "Google Cloud Software Developer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-21",
+  "updated": "2026-09-21",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and modern layout with a focus on readability, emphasizing key skills and experiences relevant to the role.",
+  "notes": "The role aligns well with Cary's experience in Python and cloud technologies, particularly AWS and GCP. However, specific Big Data experience is not explicitly mentioned.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0b5d499e4567dc",
+    "thread_id": "1a0b5d499e4567dc",
+    "subject": "Your IntelliSearch Alert: Google Cloud Software Developer | Python | Big Data || Remote at K&K Global Talent Solutions.",
+    "sender": "Dice <dice@connect.dice.com>"
+  },
+  "recruiter_email": "dice@connect.dice.com",
+  "recruiter_name": "Dice"
+}

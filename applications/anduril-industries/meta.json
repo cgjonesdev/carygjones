@@ -1,0 +1,22 @@
+{
+  "company": "Anduril Industries",
+  "client": null,
+  "role": "Senior Software Engineer, Data Engineering",
+  "location": "Santa Ana, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-21",
+  "updated": "2026-08-21",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for technical roles.",
+  "notes": "Extensive experience in software engineering and cloud architecture aligns well with the role. Proficiency in Python and data engineering practices is a strong match. Experience with microservices and API development is relevant. Strong background in AI and machine learning integration is beneficial, though specific experience in defense technology is not mentioned.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4446139482/?trackingId=pQShtPINu3RFDdUTV2C4Mg%3D%3D&refId=tX%2Fbb%2FutyqFasevtNlmcmQ%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4446139482",
+  "source_email": {
+    "message_id": "1a01b446de8ccd5d",
+    "thread_id": "1a01b446de8ccd5d",
+    "subject": "Senior Software Engineer, Data Engineering at Anduril Industries",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

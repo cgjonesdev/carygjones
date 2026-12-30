@@ -1,0 +1,32 @@
+Source: https://www.linkedin.com/comm/jobs/view/4463085763/?trackingId=yBzsqUCCQ%2BKBc82EG%2FLLXw%3D%3D&refId=8dC8ZRV9RFa%2FlUMDEFXYqQ%3D%3D
+
+Senior Backend Software Engineer
+Hungryroot
+United States
+
+About Us:
+Hungryroot is using AI to build the most personalized grocery experience. We are a fast-growing company that is transforming how people shop for groceries by using data and AI to recommend the best products for their needs. Our mission is to make healthy eating easy and accessible for everyone.
+
+Job Description:
+We are looking for a Senior Backend Software Engineer to join our team. You will be responsible for designing and building scalable backend systems that power our AI-driven grocery platform. You will work closely with our data science and product teams to implement new features and improve existing ones.
+
+Responsibilities:
+- Design and develop scalable backend systems and APIs
+- Collaborate with data science and product teams to implement new features
+- Optimize and improve the performance of existing systems
+- Ensure the security and reliability of our systems
+- Participate in code reviews and provide mentorship to junior engineers
+
+Qualifications:
+- Extensive experience in backend development and API design
+- Strong proficiency in Python and cloud technologies (AWS, GCP)
+- Experience with microservices architecture and containerization (Docker, Kubernetes)
+- Knowledge of AI/ML is a plus
+- Excellent problem-solving skills and attention to detail
+- Strong communication skills and ability to work in a team environment
+
+Benefits:
+- Competitive salary and benefits package
+- Opportunity to work in a fast-paced, innovative environment
+- Chance to make a significant impact on a growing company
+- Remote work flexibility

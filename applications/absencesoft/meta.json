@@ -1,0 +1,22 @@
+{
+  "company": "AbsenceSoft",
+  "client": null,
+  "role": "Software Engineer III",
+  "location": "United States (Remote)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-21",
+  "updated": "2026-09-21",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing readability and clarity, which is suitable for technical roles.",
+  "notes": "Strong alignment with Python and microservices experience. No specific experience with AbsenceSoft's domain mentioned.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4463563549/?trackingId=g5nRXut0SfYgCK7q9c%2FQ8A%3D%3D&refId=cTGbl9V4V%2BXf736kOPsfcQ%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4463563549",
+  "source_email": {
+    "message_id": "1a0b64d0dd17dc56",
+    "thread_id": "1a0b64d0dd17dc56",
+    "subject": "AbsenceSoft is hiring for a Remote role",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

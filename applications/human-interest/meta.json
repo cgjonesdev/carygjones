@@ -1,0 +1,22 @@
+{
+  "company": "Human Interest",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-29",
+  "updated": "2026-09-29",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and modern palette to emphasize professionalism and clarity, aligning with industry standards for tech roles.",
+  "notes": "The candidate has strong experience in Python, cloud architecture, and API development, which aligns well with the job requirements. However, there is no specific experience mentioned in the financial or retirement services domain.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4453514081/?trackingId=eqKGBGQkITPnEJ101F%2BRfQ%3D%3D&refId=6FW4cMP1kqimOkO1SCQ7qQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_jobs_facet_suggestions%3BAmT2g5AwSNCH4xOzmKW7Gg%3D%3D&midToken=AQHu2FYfZAge0g&midSig=3Rga9PzHl5ocs1&trk=eml-email_jobs_facet_suggestions-JOBS_POSTING_SECTION-0-view_job&trkEmail=eml-email_jobs_facet_suggestions-JOBS_POSTING_SECTION-0-view_job-null-7pciz~mulfvkq2~x9-null-null&eid=7pciz-mulfvkq2-x9&otpToken=MjQ4ODdmZWJlOTQ4OTgxZTllZGVmYTUyYzc2NzUwYWNiNTliNzc4Mzg0MGY3ZmY5Yjk5MjgyNzRkODdhZTg5ZWU5Yzk2ZjNmN2RiYWJjYjcxNzRlYTY1YzAyODA0NmRkNjA1NjZhYzZlNjk4ODEzNmExYTVhN2FlZDBhNmRmODA1YzlhYzI1ZDYyNGMsMiwx",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4453514081",
+  "source_email": {
+    "message_id": "1a0e8c3c4623415d",
+    "thread_id": "1a0e8c3c4623415d",
+    "subject": "Human Interest is hiring for a Remote role",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

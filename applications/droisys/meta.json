@@ -1,0 +1,24 @@
+{
+  "company": "Droisys",
+  "client": null,
+  "role": "Senior Python Backend Developer",
+  "location": "San Francisco/Milpitas, CA-Hybrid",
+  "match_score": 92,
+  "status": "ready",
+  "created": "2026-09-25",
+  "updated": "2026-09-25",
+  "salary": null,
+  "styling_notes": "The resume design should maintain a professional and clean aesthetic, emphasizing technical skills and experience relevant to backend development.",
+  "notes": "Strong match for Python, FastAPI, and PostgreSQL experience. Lacks specific experience in event-driven architectures and fintech.",
+  "apply_url": null,
+  "apply_method": "Email application to sunil.k@droisys.com",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0d5584d7114135",
+    "thread_id": "1a0d5584d7114135",
+    "subject": "Looking for Senior Python Backend Developer  in San Francisco/Milpitas, CA-Hybrid",
+    "sender": "Sunil k Singh <sunil.k@droisys.com>"
+  },
+  "recruiter_email": "sunil.k@droisys.com",
+  "recruiter_name": "Sunil"
+}

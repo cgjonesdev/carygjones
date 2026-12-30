@@ -1,17 +1,22 @@
 {
   "company": "Atticus",
   "client": null,
-  "role": "Senior Backend Engineer — Representation",
-  "location": "Los Angeles, CA (Remote; periodic LA travel)",
-  "match_score": 89,
-  "status": "applied",
-  "created": "2026-08-06",
-  "updated": "2026-08-06",
-  "salary": "$157,250–$230,000 + equity",
-  "styling_notes": "Mission-driven legal aid / B Corp — deep navy (#1e3a5f) with warm gold accent (#b8860b); trust + social impact; backend architecture and regulated-industry empathy",
-  "apply_url": "https://jobs.ashbyhq.com/atticus/7663356d-e896-48d0-b884-1fe685c2509e/application?utm_source=ye7J1OmoJn",
-  "easy_apply": false,
-  "apply_method": "ashby_external",
+  "role": "Senior Software Engineer - Product",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-05",
+  "updated": "2026-11-05",
+  "salary": "$157,250\u2013$230,000 + equity",
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing readability and clarity, which aligns with the expectations for a senior engineering role.",
+  "notes": "The role emphasizes product development, requiring strong Python skills and experience with frameworks like FastAPI and Django. Cary's experience in scalable microservices and APIs aligns well with the role, although direct product management experience is not highlighted.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4392161396/?trackingId=6Q3wWbVuxTsVnAiMBlI9EQ%3D%3D&refId=3r%2B4rJ%2Fwzveeq92%2FEwrpoA%3D%3D",
+  "apply_method": "LinkedIn",
   "linkedin_job_id": "4392161396",
-  "notes": "Applied 2026-08-06 via Ashby (resume.pdf + cover_letter.pdf). Sourced via LinkedIn MCP search. Strong fit: backend APIs/data modeling, regulated healthcare/finance (Alan Health HIPAA, Disney, Hospira), 0-to-1 ownership via CGJSoftware, mentoring, product partnership. Gaps: no direct legal-domain product; Go is bonus not required."
+  "source_email": {
+    "message_id": "1a1a76047fdf929e",
+    "thread_id": "1a1a76047fdf929e",
+    "subject": "Senior Software Engineer - Product at Atticus",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
 }

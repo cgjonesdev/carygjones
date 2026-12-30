@@ -1,0 +1,22 @@
+{
+  "company": "GitHub",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-30",
+  "updated": "2026-10-30",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional palette with a focus on clarity and readability, emphasizing key skills and experiences relevant to the role.",
+  "notes": "Extensive experience in AI and cloud architecture, proficient in Python and related frameworks, strong background in microservices and API development, experience with GitHub Copilot.",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1899a77035dbfe",
+    "thread_id": "1a1899a77035dbfe",
+    "subject": "GitHub overhauls Copilot",
+    "sender": "LinkedIn News <editors-noreply@linkedin.com>"
+  }
+}

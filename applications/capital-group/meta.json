@@ -1,0 +1,22 @@
+{
+  "company": "Capital Group",
+  "client": null,
+  "role": "AI Engineer Lead",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-19",
+  "updated": "2026-11-19",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for a senior engineering role.",
+  "notes": "Extensive experience in AI and machine learning integration, strong background in Python and cloud architecture (AWS, GCP), proven leadership and experience as a Scrum Master, experience in developing microservices and RESTful APIs. Gaps include specific experience in financial services or investment management not mentioned, no direct mention of leading AI projects or teams.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4490190202/?trackingId=7yFaXXPvxlMjsDRrEsB76g%3D%3D&refId=dqMBLb6ebny1RLJFKbNnPw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4490190202",
+  "source_email": {
+    "message_id": "1a1eac0c449a090d",
+    "thread_id": "1a1eac0c449a090d",
+    "subject": "Capital Group AI Engineer Lead",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

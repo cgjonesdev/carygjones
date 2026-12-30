@@ -1,0 +1,23 @@
+Source: LinkedIn
+
+Senior Software Engineer
+Coalition, Inc.
+United States
+
+Coalition is seeking a Senior Software Engineer to join our team. As a Senior Software Engineer, you will be responsible for designing, building, and maintaining scalable and reliable software systems. You will work closely with cross-functional teams to deliver high-quality software solutions that meet customer needs. The ideal candidate will have a strong background in software engineering, with expertise in Python, cloud technologies (AWS, GCP), and microservices architecture. Experience in healthcare and compliance-related projects is a plus.
+
+Key Responsibilities:
+- Design, develop, and maintain scalable software systems
+- Collaborate with cross-functional teams to define and implement new features
+- Ensure software quality through code reviews, testing, and best practices
+- Participate in architecture and design discussions
+- Troubleshoot and resolve software issues
+
+Qualifications:
+- Extensive experience in software engineering and architecture
+- Strong proficiency in Python and cloud technologies (AWS, GCP)
+- Proven track record in developing scalable microservices and APIs
+- Experience in healthcare and compliance-related projects is a plus
+- Excellent problem-solving skills and attention to detail
+
+Source: https://www.linkedin.com/comm/jobs/view/4434906115/?trackingId=YvS6%2BQfRums4xymfl6mRLA%3D%3D&refId=2l4cd8rgkA9fM3g8GCZkgg%3D%3D

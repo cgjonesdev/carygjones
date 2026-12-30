@@ -1,0 +1,24 @@
+{
+  "company": "Ampcus",
+  "client": null,
+  "role": "Senior Python Engineer",
+  "location": "Irvine, CA (Onsite)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-12",
+  "updated": "2026-11-12",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for technical roles.",
+  "notes": "Strong alignment with Python fundamentals, OOP, and backend services. Limited mention of async Python experience and test configuration database support.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a169325f493ad91",
+    "thread_id": "1a169325f493ad91",
+    "subject": "Hiring - Senior Python Engineer - Irvine, CA (Onsite) - CGEMJP00361378",
+    "sender": "Aditya Sharma <aditya.sharma@ampcus.com>"
+  },
+  "recruiter_email": "aditya.sharma@ampcus.com",
+  "recruiter_name": "Aditya"
+}

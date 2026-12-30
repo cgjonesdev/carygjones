@@ -1,0 +1,22 @@
+{
+  "company": "Large solution provider to the Small Business Administration (SBA)",
+  "client": null,
+  "role": "Senior Full Stack Python Developer",
+  "location": "100% Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-21",
+  "updated": "2026-08-21",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Cary Jones has extensive experience with Python frameworks and cloud architecture, which aligns well with the job requirements. However, the resume does not specifically mention Vue.js or similar JS frameworks, and the Public Trust clearance requirement is not addressed.",
+  "apply_url": null,
+  "apply_method": "LinkedIn message",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0206acdfd6495a",
+    "thread_id": "1a0206acdfd6495a",
+    "subject": "Fullstack developer (Python/JS) opening-100% Remote",
+    "sender": "Chadd Kelly <inmail-hit-reply@linkedin.com>"
+  }
+}

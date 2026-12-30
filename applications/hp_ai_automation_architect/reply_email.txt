@@ -1,0 +1,23 @@
+Subject: Re: AI Automation Architect — HP Inc.
+
+Hi HP Inc. team,
+
+Thank you for reaching out about the AI Automation Architect opportunity with HP Inc.. I'm very interested and would welcome the chance to move forward.
+
+A quick summary of my fit:
+
+• Test automation across APIs and desktop applications: At Rackspace I built a Python REST client that ran 1,000+ automated cases per hour. At Headway I converted manual regression into automated suites for desktop apps. At Dell I refactored an enterprise Python test framework used for server hardware testing.
+• Quality ownership: At Hospira I verified infusion-pump software through requirements-based testing, defect tracking, and formal verification, and I served as verification team technical lead for device networking issues.
+• LLM and retrieval integration: In recent consulting I integrated OpenAI APIs, LangChain, RAG, and vector search into client pipelines, and I rolled out Cursor, Claude, and GitHub Copilot in engineering workflows that expanded automated test coverage from 65% to 92%.
+• Cloud and delivery: I have shipped Python APIs and microservices on AWS and GCP with Git, CI/CD, Docker, and Linux operations.
+
+I'm based in Fort Collins, CO, available for Fort Collins, CO, and the $105,050–$161,800/yr + bonus and/or equity range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

@@ -1,0 +1,69 @@
+Subject: Job Opening_ Java Api Developer _ Huntington Bank _ Hybrid _ Detroit, MI, Columbus, OH, Minneapolis, MN, Dallas, TX _ Contract to Hire
+
+.atsMBlock *{box-sizing: border-box;}
+}
+}
+}
+
+}
+
+Hi Cary,
+
+Senior Software Engineer:
+
+The ideal candidate is a Senior Software Engineer with 10+ years of experience designing, developing, and supporting enterprise applications.
+
+The candidate should have a strong understanding of modern application architecture, cloud technologies, APIs and integrations, DevOps practices, and the full software development lifecycle.
+
+Key experience I’m looking for:
+
+10+ years of software engineering or application development experience delivering enterprise technology solutions
+Strong experience with modern programming languages, frameworks, and application development patterns
+Experience designing and developing REST APIs, system integrations, microservices, and event-driven solutions
+Strong knowledge of SQL, relational databases, data structures, and application-to-database integration
+Experience with Git, CI/CD pipelines, automated testing, code reviews, and modern DevOps practices
+Experience with cloud-based application development and deployment, preferably GCP, including containerized applications
+Strong understanding of application design principles, including performance, scalability, resiliency, maintainability, and security
+Experience troubleshooting complex application, integration, and data issues across development, test, and production environments
+Strong Agile/Scrum experience and experience working within ADO
+Experience collaborating across product, BSA, QA, and architecture teams
+Strong written and verbal communication skills
+
+Additional Required Skills:
+
+Experience supporting applications throughout the complete SDLC, including production implementation and support
+Experience using GitHub Copilot, Microsoft Copilot, ChatGPT, Claude, or other generative AI tools to support software engineering, troubleshooting, testing, documentation, or automation
+Ability to identify opportunities where AI and automation can improve software delivery, application support, and existing IT processes
+
+Preferred, but not required:
+
+Experience with Docker, Kubernetes, Terraform, or Harness
+Experience with application monitoring and observability
+Experience working in banking, financial services, or another regulated environment
+
+Intermediate Software Engineer:
+
+For the Intermediate Software Engineer role, the background/expertise should be that of the Senior role, but I would be looking for candidates with 4-9 years of experience.
+
+With Regards,
+
+Manigandan
+Team Lead
+
+919-925-0425 (Direct)
+
+manign@devcare.com | www.devcare.com
+
+If you do not wish to receive an email or phone call, please send an email to the following email addresses.
+
+Do Not Disturb (Email) donotmail@devcare.com
+
+Do Not Disturb (Phone): donotcall@devcare.com
+
+579 Executive Campus Dr, Ste 370, Westerville, OH 43082
+
+"Inc 5000: Fastest Growing Companies in America"
+"Columbus Business First: 2020 Largest Minority-Owned Businesses"
+“Certified Minority Business Enterprise – MBE”
+
+“Certified Woman-Owned Business Enterprise – WBE”

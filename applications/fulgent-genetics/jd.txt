@@ -1,0 +1,32 @@
+Source: LinkedIn
+
+Senior Software Engineer I
+Fulgent Genetics
+El Monte, CA
+
+About Us
+Founded in 2011, Fulgent Genetics is a technology-driven company focused on transforming genetic data into actionable information for physicians and patients. We are committed to providing the most comprehensive and accurate genetic testing available, combining state-of-the-art technology with a deep understanding of genetics.
+
+Job Description
+We are seeking a highly skilled Senior Software Engineer I to join our dynamic team. The ideal candidate will have extensive experience in software engineering, a strong background in Python and cloud technologies, and a passion for developing innovative solutions in the healthcare industry.
+
+Responsibilities:
+- Design, develop, and maintain scalable software solutions using Python and cloud technologies (AWS, GCP).
+- Collaborate with cross-functional teams to define, design, and ship new features.
+- Implement microservices architecture and API development to support healthcare applications.
+- Ensure software quality through code reviews, automated testing, and adherence to best practices.
+- Contribute to the continuous improvement of our development processes and tools.
+
+Qualifications:
+- Bachelor’s degree in Computer Science, Engineering, or related field.
+- 5+ years of experience in software development with a focus on Python and cloud technologies.
+- Proven experience with microservices architecture and API development.
+- Familiarity with healthcare compliance standards and regulations is a plus.
+- Strong problem-solving skills and ability to work in a fast-paced environment.
+- Excellent communication and teamwork skills.
+
+Preferred Skills:
+- Experience with Fulgent Genetics' proprietary technologies or frameworks.
+- Knowledge of specific healthcare compliance standards beyond general HIPAA knowledge.
+
+Apply now: [LinkedIn Job Posting](https://www.linkedin.com/comm/jobs/view/4490511275/?trackingId=olp%2Br9Ey%2FG73A1u2l36nXA%3D%3D&refId=5hZtj7gQcE%2FDpGYV7dK9Gg%3D%3D)

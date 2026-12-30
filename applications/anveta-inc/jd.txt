@@ -1,0 +1,47 @@
+Source: Dice
+
+Senior Cloud Engineer --- (Onsite) in SFO, CA (near Alameda, CA) --12+months
+
+Role: Senior Cloud Engineer
+Location: (Onsite) in SFO, CA (near Alameda, CA)
+Duration: 12+months
+Rate: $55 per hour on a W2 (no benefits) or $65 per hour on a C2C (if you have your own LLC)
+
+Role Summary
+Technical Expertise
+- AWS services: EKS, EC2, S3
+- Argo CD for application deployment and GitOps workflows
+- DevOps and CI/CD pipeline implementation and management
+- Cloud infrastructure and platform operations
+- Cloud security best practices
+- Any one Analytics platform(Tableau/Spotfire/Posit) - Nice to have. We can train if the candidate is strong in other areas.
+
+Project Management
+- Jira for backlog and project tracking
+- Experience working in Agile Scrum environments
+- Sprint planning, execution, and delivery management
+
+Communication & Stakeholder Management
+- Strong stakeholder management and collaboration skills
+- Excellent presentation and facilitation abilities
+- Strong verbal and written communication skills
+- Ability to effectively engage with business and technical teams
+
+Technical Leadership Experience
+- Backlog grooming and prioritization
+- Quarterly planning and roadmap management
+- Creation and management of features, epics, and user stories
+- Resource planning and allocation management
+- Monitoring and maintaining team velocity
+- Offshore team coordination and delivery oversight
+- Leading cross-functional teams to deliver project objectives
+
+Thanks & Regards
+Sean Wright
+Lead Recruiting Specialist
+US Direct: 972-600-2679
+Email: sean.wright@anveta.com
+Linkedin: https://www.linkedin.com/in/sean-sam-wright-3b7288164/
+ANVETA, Inc
+Address: 1333 Corporate Drive, Suite #108 Irving, TX 75038, USA
+URL: http://www.anveta.com

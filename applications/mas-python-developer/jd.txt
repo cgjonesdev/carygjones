@@ -1,0 +1,30 @@
+Source: iHireTechnology
+
+Just Posted!
+MAS Python Developer (VA ESOM)
+Remote Work
+
+View
+
+View
+
+Job Description:
+We are seeking a talented MAS Python Developer to join our team. The ideal candidate will have extensive experience in Python development, microservices architecture, and cloud infrastructure (AWS, GCP). The role involves integrating AI and machine learning solutions into existing systems. Candidates should be comfortable working remotely and have a track record of delivering high-quality software solutions.
+
+Responsibilities:
+- Develop and maintain Python-based applications
+- Design and implement microservices architecture
+- Work with cloud platforms like AWS and GCP
+- Integrate AI and machine learning models
+- Collaborate with cross-functional teams to deliver solutions
+
+Qualifications:
+- Proven experience in Python development
+- Strong understanding of microservices architecture
+- Experience with AWS and GCP
+- Familiarity with AI and machine learning integration
+- Excellent problem-solving skills
+
+Preferred:
+- Experience with MAS or ESOM systems
+- Background in relevant industry domains

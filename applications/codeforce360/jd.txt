@@ -1,0 +1,22 @@
+Source: Dice
+
+Subject: AI-Native Software Engineer, Cloud (AWS) at Bay Area, CA or RTP, NC – Remote for 6+ Months
+
+Job Title: AI-Native Software Engineer, Cloud (AWS)
+Location: Bay Area, CA or RTP, NC – Remote
+Duration: 6+ Months
+Pay Rate: $50-55/ Hourly/ W2
+
+Job Description:
+Key Requirements:
+- Design, develop, deploy, and support highly scalable and secure cloud-native applications on AWS.
+- Strong hands-on experience with AWS services including EC2, Lambda, ECS/EKS, S3, RDS/DynamoDB, and API Gateway.
+- Strong full-stack development experience using Python, Java, Node.js, React, and JavaScript.
+- Demonstrated experience using AI/GenAI technologies throughout the software development lifecycle, including AI-assisted coding, testing, automated defect resolution, and deployment.
+- Experience building and maintaining production-grade, customer-facing applications with high availability and fault tolerance.
+- Strong knowledge of distributed systems and technologies such as Kafka, Elasticsearch, MongoDB, Oracle, and CockroachDB.
+- Experience with REST APIs, microservices, application modernization, and legacy-to-cloud transformation.
+- Strong understanding of cloud security, scalability, performance, reliability, and enterprise architecture.
+- Ability to collaborate effectively with engineering teams and leadership to define technical solutions and execution plans.
+- Experience working in Agile/Scrum environments and following modern software development and deployment practices.
+- AWS certifications such as Solutions Architect/Developer or security certifications such as CISSP/CCSP are a plus.

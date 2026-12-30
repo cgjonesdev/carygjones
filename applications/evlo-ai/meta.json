@@ -1,0 +1,22 @@
+{
+  "company": "Evlo AI",
+  "client": null,
+  "role": "Backend Engineer",
+  "location": "Los Angeles, CA (Remote)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-31",
+  "updated": "2026-08-31",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for tech roles.",
+  "notes": "The role aligns well with Cary's experience in backend development, cloud infrastructure, and AI integration. Highlight specific AI technologies used at Evlo AI if possible.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4459493663/?trackingId=4PADA%2ByGQPVp4T7hJBEeuw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4459493663",
+  "source_email": {
+    "message_id": "1a0537c8cc06b95c",
+    "thread_id": "1a0537c8cc06b95c",
+    "subject": "Backend Engineer at Evlo AI",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

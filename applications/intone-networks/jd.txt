@@ -1,0 +1,132 @@
+Source: Intone Networks
+
+Subject: Career Opportunity – Software Quality Tooling & Dashboarding Engineer (AD/ADAS Product Integrity) – Remote
+
+Greetings,
+
+I hope you’re doing well.
+
+I’m reaching out regarding a potential career opportunity that may align well with your professional background and experience. I came across your profile and believe your skills and expertise could be a good match for an opportunity we’re currently working on.
+
+Job Title: Software Quality Tooling & Dashboarding Engineer (AD/ADAS Product Integrity)
+Location: Remote (United States), with optional hybrid attendance at the Ann Arbor, MI office
+Position: W2 Contract
+Duration: 6 Months + Extension
+
+Must-Have Skills (Must Be Included in Resume)
+
+Strong Python software engineering skills with hands-on data processing using pandas or similar libraries.
+Internal tooling and developer automation experience, including building scripts, workflow automation, and engineering productivity tools.
+Dashboard and data pipeline development, including interactive dashboards, filters, drill-downs, trend charts, and metric reporting.
+API and CI/CD integration experience with REST APIs, GitHub, Jira, Google Sheets, and GitHub Actions.
+Software quality and compliance tooling exposure, including static analysis, code coverage, C/C++ tooling, or safety-critical/automotive standards such as ISO 26262 or Automotive SPICE.
+
+About the Role
+
+We are seeking a contract Software Engineer to support software quality and compliance tooling within the Product Integrity function of the Automated Driving organization.
+
+The role will focus on building and improving internal tooling, data pipelines, dashboards, reporting, and developer automation used to measure software quality and compliance.
+
+Key Responsibilities
+
+Quality & Compliance Measurement
+
+Build and maintain data pipelines, calculations, dashboards, and reporting for:
+
+Software Quality Index (SQI)
+Core Process Chart (CPC) compliance
+Product Maturity
+Related software quality and compliance metrics
+
+Extend existing measurement capabilities across additional codebases and engineering teams.
+
+Dashboarding & Reporting
+
+Develop interactive dashboards with:
+
+Filtering
+Drill-down capabilities
+Trend visualization
+Team-level reporting
+Clear metric traceability
+
+Initial priorities may include creating a unified Product Maturity dashboard across the Automated Driving organization.
+
+Developer Automation
+
+Build internal tooling, scripts, and workflow automation that help development teams identify, track, and close software quality and compliance gaps.
+
+Integrations may include:
+
+Jira
+GitHub
+Google Sheets
+Internal development and quality systems
+
+Engineering Evidence & Compliance Tooling
+
+Develop automation that generates, validates, or checks software quality, safety, and process evidence.
+Support tools used for software quality measurement, static analysis, code coverage, and compliance reporting.
+
+Tool Integration & Maintenance
+
+Integrate solutions with existing development, CI/CD, and quality tooling.
+Maintain and document existing software quality and reporting tools as requirements evolve.
+
+Initial Priorities
+
+Unified Product Maturity dashboard across the Automated Driving organization.
+Automated SQI measurement for additional codebases.
+Per-team quality and compliance gap tracking.
+Automation of manual measurement and reporting workflows.
+
+Required Qualifications
+
+4+ years of professional software engineering experience.
+Strong experience building internal tools, data pipelines, dashboards, developer tooling, or engineering automation.
+Strong Python development skills.
+Experience with Python data-processing libraries such as pandas or similar.
+Experience building interactive dashboards with filtering, drill-down, and trend visualization.
+Experience integrating REST APIs and automating engineering workflows.
+Experience with CI/CD and GitHub Actions.
+Strong understanding of data validation, reproducibility, and technical documentation.
+Ability to clearly document how metrics and reported values are calculated.
+Comfortable working with evolving priorities and partially defined requirements.
+Strong technical English and cross-functional communication skills.
+
+Preferred Qualifications
+
+Jira API experience.
+GitHub API experience.
+Google Sheets API experience.
+Bazel experience.
+Artifactory experience.
+Familiarity with C/C++ static analysis and code coverage tooling, including:
+
+Parasoft C/C++test
+CodeQL
+lcov
+llvm-cov
+
+Automotive or safety-critical software experience.
+Familiarity with ISO 26262.
+Familiarity with Automotive SPICE.
+Experience working within Toyota, Denso, or another Tier 1 automotive supplier environment.
+
+Regards
+
+Shammi Alam
+
+Sr. IT Recruiter
+
+Email id: Shammi.alam@intone.com
+
+Phone: 732-242-5030 Ext. 104
+
+LinkedIn: Shammi Alam | LinkedIn
+
+10 Austin Ave,
+
+Iselin, New Jersey – 08830
+
+www.intone.com

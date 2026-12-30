@@ -1,0 +1,24 @@
+{
+  "company": "Infosys",
+  "client": null,
+  "role": "Lead Python Developer",
+  "location": "Austin, TX",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-28",
+  "updated": "2026-10-28",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and professional palette to highlight technical skills and leadership experience effectively.",
+  "notes": "Cary has extensive backend development experience with Python, FastAPI, and Flask, and strong technical leadership skills. Gaps include no direct experience with Node.js or the npm ecosystem, limited exposure to frontend technologies like React and TypeScript, and no specific mention of experience with GitLab CI/CD or Kubernetes.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1789f8d9388418",
+    "thread_id": "1a1789f8d9388418",
+    "subject": "Lead Python Developer | Austin TX - onsite",
+    "sender": "Preeti Verma <preeti.verma@ampstek.com>"
+  },
+  "recruiter_email": "preeti.verma@ampstek.com",
+  "recruiter_name": "Preeti"
+}

@@ -1,0 +1,22 @@
+Source: https://www.linkedin.com/comm/jobs/view/4464578956/?trackingId=eHIQYsfKgyQznGrsZ9qXvw%3D%3D&refId=ybxtbbcXvF4WKo89oikT4w%3D%3D
+
+Senior Software Engineer
+HRL Laboratories, LLC
+Calabasas, CA
+
+This company is actively hiring
+
+HRL Laboratories, an IBM company, pioneers the development of innovative technologies and solutions. We are seeking a Senior Software Engineer to join our team and contribute to the advancement of cutting-edge projects. The ideal candidate will have extensive experience in software engineering, particularly in developing scalable systems and microservices. Familiarity with cloud platforms, especially AWS and GCP, is essential. Experience in regulated environments, such as healthcare, is a plus.
+
+Responsibilities:
+- Design, develop, and maintain scalable software systems and microservices.
+- Collaborate with cross-functional teams to deliver high-quality solutions.
+- Implement best practices for software development and testing.
+- Ensure compliance with industry standards and regulations.
+
+Qualifications:
+- Over 10 years of experience in software engineering.
+- Strong expertise in Python and cloud architecture (AWS, GCP).
+- Proven track record in developing microservices and APIs.
+- Experience in healthcare or other regulated environments is preferred.
+- Familiarity with IBM technologies is a plus.

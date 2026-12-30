@@ -1,0 +1,28 @@
+Source: iHireTechnology
+
+Python Developer (Agentic AI)
+
+Concord, CA
+
+Agentic AI is seeking a skilled Python Developer to join our dynamic team. As a Python Developer, you will be responsible for designing, implementing, and maintaining scalable software solutions. You will work closely with cross-functional teams to integrate AI and machine learning capabilities into our products.
+
+Responsibilities:
+- Develop and maintain Python applications
+- Collaborate with data scientists and engineers to integrate AI models
+- Optimize applications for maximum speed and scalability
+- Write reusable, testable, and efficient code
+- Implement security and data protection solutions
+
+Requirements:
+- Proven experience as a Python Developer
+- Strong understanding of Python frameworks such as Django, Flask, or FastAPI
+- Experience with AI and machine learning integration
+- Familiarity with cloud services (AWS, GCP)
+- Strong problem-solving skills and attention to detail
+
+Preferred:
+- Experience with microservices architecture
+- Knowledge of vector databases and LLMs
+- Familiarity with modern AI development tools
+
+Location: Remote Work

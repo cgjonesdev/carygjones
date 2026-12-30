@@ -1,0 +1,24 @@
+{
+  "company": "iSpace, Inc",
+  "client": null,
+  "role": "AI Engineer",
+  "location": "Burbank, California, USA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-27",
+  "updated": "2026-11-27",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to enhance readability and highlight key skills.",
+  "notes": "The role aligns well with Cary's experience in AI, Python, and cloud architecture. Highlight healthcare experience and microservices development.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a21963da739dbb7",
+    "thread_id": "1a21963da739dbb7",
+    "subject": "AI Engineer at iSpace, Inc matches your profile",
+    "sender": "Dice <dice@connect.dice.com>"
+  },
+  "recruiter_email": "dice@connect.dice.com",
+  "recruiter_name": "Dice"
+}

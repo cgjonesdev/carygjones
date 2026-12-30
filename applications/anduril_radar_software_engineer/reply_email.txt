@@ -1,0 +1,23 @@
+Subject: Re: Software Engineer (Radar) — Anduril Industries
+
+Hi Anduril Industries team,
+
+Thank you for reaching out about the Software Engineer (Radar) opportunity with Anduril Industries. I'm very interested and would welcome the chance to move forward.
+
+A quick summary of my fit:
+
+• Hardware-adjacent integration: At Hospira, I verified Symbiq and Plum A+ infusion-pump software, worked with firmware and hardware engineers, supported devices over wired and wireless LANs, used CAN bus, and built recovery tools after firmware upgrade failures. I also wrote a .NET Telnet client to automate host-to-device communication for verification and field support.
+• Interfaces and message sets: I have implemented and tested REST APIs, automated network device configuration at Fidelity, and built ASC X12 EDI order-fulfillment workflows at KeyIngredient. That work required handling messages against systems I did not control, including error cases and downstream correctness.
+• Linux, async work, and automated tests: I have administered production Linux, built asynchronous Python services, and written automated unit and integration tests with Git and CI. At Rackspace and Dell I maintained test frameworks for ticket APIs and server hardware testing.
+• Ownership through validation: I have carried features from implementation through integration and verification, including five formal first-lot-to-stock run-throughs at Hospira. I also use AI-assisted development tools with code review and test coverage standards.
+
+I'm based in Fort Collins, CO, available for Fort Collins, CO / Broomfield, CO (On-site), and the $123,000–$162,000/yr + equity range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

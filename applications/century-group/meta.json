@@ -1,0 +1,22 @@
+{
+  "company": "Century Group",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "Orange County, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-10",
+  "updated": "2026-09-10",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for technical roles.",
+  "notes": "Extensive experience in software engineering and cloud architecture. Proficient in Python and frameworks like FastAPI, Django, and Flask. Strong background in API microservices and cloud infrastructure. Experience in Agile/Scrum methodologies and team leadership.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4463590550/?trackingId=acGwUUIvM7QrpCe5qGVmKg%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4463590550",
+  "source_email": {
+    "message_id": "1a0870db48e57343",
+    "thread_id": "1a0870db48e57343",
+    "subject": "Senior Software Engineer at Century Group",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

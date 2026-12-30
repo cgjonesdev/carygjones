@@ -1,0 +1,44 @@
+Source: Intuit Developer News: October 2026
+
+Intuit App Partner News
+
+Developer Community
+
+Developer Programs
+Net Terms now available for Gold and Platinum Partners. Apply now!
+As a US-based Gold or Platinum Tier partner, you can now apply for Net 30-day payment terms on your monthly Intuit App Partner Program invoices, giving you more flexibility and control over your payment timing.
+
+Apply directly through your Intuit Developer Portal Workspaces under Billing and subscriptions. There's no sales call, no manual paperwork, and no changes to your existing billing setup. A third-party credit assessment is completed as part of the process, and if approved, Net Terms will apply to all future invoices. Pay via credit card, ACH, or wire transfer through our secure payment portal within the approved 30-day window.
+Available to US-based Gold and Platinum partners only. Requires credit approval.
+
+Apply for Net Terms in the Developer Portal
+
+Developer Portal
+Introducing the Intuit Developer Plugin for Claude – Unlock the power of QuickBooks Online APIs
+We're excited to announce the launch of the Intuit Developer Plugin for Claude – your key to unlocking the full potential of QuickBooks Online APIs directly within the Claude environment!
+
+This Plugin for Claude helps developers set up an Intuit API integration from an AI-enabled development environment. It guides users through the onboarding flow for a first QuickBooks API call, including developer authentication, workspace selection, app setup, scope selection, OAuth setup, sandbox setup, API discovery, endpoint details, and first request generation. It is designed for developer onboarding and API setup, not for managing QuickBooks business workflows or production accounting data.
+
+Claude is a trademark of Anthropic, PBC. This integration is developed by Intuit and is not sponsored, endorsed, or affiliated with Anthropic
+Claude is a third-party service provided by Anthropic. Anthropic does not sponsor or endorse this plugin. Features and results may vary. Review and test generated outputs before use.
+
+Build your first QuickBooks API call with Claude
+
+Intuit APIs
+Get started with Sales Order API
+We’re excited to announce the Sales Order API, giving you direct access to create, read, update, and delete sales orders in QuickBooks Online and Intuit Enterprise Suite. This new GraphQL API supports both US and global tax models and works with existing linked transactions like invoices and purchase orders, so you can build end-to-end order-to-cash and order-to-procurement workflows. It’s available to all Silver, Gold, and Platinum tier partners within the Intuit App Partner Program.
+
+Get Started with Sales Orders
+
+Reaching Your Audience
+Developer Programs
+Turn your recommendations into revenue
+You already point clients toward tools that make their work easier. Join the Intuit Product Referrals program, share your link, and collect up to $300 for every qualified customer in your network who subscribes to QuickBooks Online. They get 50% off for three months. No code to write, no cost to join, and payouts go straight to your bank. Terms apply.
+
+Explore how it works
+
+Developer portal | Intuit developer blog | Contact support
+
+Unsubscribe
+Intuit respects your privacy. To learn more, read our Privacy Statement. If you receive a suspicious email, please Report It. Visit Security to find out more.
+© 2026 Intuit Inc., All rights reserved. Trademarks.

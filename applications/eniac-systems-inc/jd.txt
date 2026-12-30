@@ -1,0 +1,56 @@
+Subject: Contract Job for Senior Backend & Platform Engineer in Sunnyvale, CA
+
+Source: N/A
+
+Hello Cary Jones
+
+My name is Sandeep Srivastava and I am a Staffing Specialist at Eniac Systems, Inc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+Job Title - Senior Backend & Platform Engineer
+Location - Sunnyvale, CA
+
+Job Description :
+
+• Develop scalable software solutions across database technologies ( PostgreSQL, MongoDB, etc.)
+
+• Develop automation and services primarily in Python
+
+• Should have good experience in Kubernetes, CI/CD, SRE
+
+• Develop and architect solutions in cloud environments (AWS, AliCloud, etc.) for scalability, reliability, and security
+
+• Contribute to application architecture decisions from design through development
+
+• Develop and optimize search/indexing capabilities using OpenSearch
+
+• Collaborate with Admins, Security, and Platform teams to deliver production-grade software
+
+Required Qualifications
+
+• 6+ years of software development experience in a highly scalable and complex production environment
+
+• Strong knowledge of relational/non-relational databases — PostgreSQL, MongoDB, etc.
+
+• Proficiency in Python (required)
+
+• Hands-on development experience with cloud platforms — AWS, AliCloud (or similar required)
+
+• Demonstrated experience contributing to application architecture
+
+• Experience developing with OpenSearch and deploying on Kubernetes and virtual instances
+
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+Full Name:
+Current Location:
+Hourly rate on C2C/W2:
+Work Authorization:
+Earliest Available date to start:
+Date and times available to interview:
+Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Sandeep Srivastava
+
+sandeep.s@eniacsys.com

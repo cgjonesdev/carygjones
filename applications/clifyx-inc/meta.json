@@ -1,0 +1,24 @@
+{
+  "company": "Clifyx Inc",
+  "client": null,
+  "role": "Full Stack Developer",
+  "location": "RTP, NC (Hybrid Onsite)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-18",
+  "updated": "2026-08-18",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Strong experience in Python and full stack development. No specific mention of React.js in the resume.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0118b2af64f54a",
+    "thread_id": "1a0118b2af64f54a",
+    "subject": "Full Stack Developer || RTP, NC (Hybrid Onsite) || 12+ Months Contract || W2 Contract",
+    "sender": "Alok Shukla_JAN2021 <ajshukla@clifyx.com>"
+  },
+  "recruiter_email": "ajshukla@clifyx.com",
+  "recruiter_name": "Alok"
+}

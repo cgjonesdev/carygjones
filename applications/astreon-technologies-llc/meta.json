@@ -1,0 +1,24 @@
+{
+  "company": "Astreon Technologies LLC",
+  "client": null,
+  "role": "Senior Python Engineer",
+  "location": "New Jersey (Preferred) / Remote (EST Hours)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-28",
+  "updated": "2026-10-28",
+  "salary": "$45\u2013$50/hour on W2",
+  "styling_notes": "The resume design utilizes a clean and professional palette, enhancing readability and highlighting key competencies.",
+  "notes": "Candidate has strong Python and FastAPI experience, with relevant enterprise project history but lacks explicit Kafka experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a17f06ca5484129",
+    "thread_id": "1a17f06ca5484129",
+    "subject": "Re: Hiring: Senior Python Engineers (4 Openings) | W2 Only",
+    "sender": "Neil Banerjee <Neil.b@astreontech.com>"
+  },
+  "recruiter_email": "Neil.b@astreontech.com",
+  "recruiter_name": "Neil"
+}

@@ -1,0 +1,24 @@
+{
+  "company": "Brooksource",
+  "client": null,
+  "role": "Software Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-10",
+  "updated": "2026-11-10",
+  "salary": "$84K-$103K / yr. (est.)",
+  "styling_notes": "The resume design should maintain a clean and professional look, emphasizing technical skills and achievements relevant to the software engineering role.",
+  "notes": "Strong match due to extensive experience in software engineering, cloud architecture, and proficiency in Python and related frameworks.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1c177ede7ebdd4",
+    "thread_id": "1a1c177ede7ebdd4",
+    "subject": "Brooksource is hiring for Software Engineer. 33 more Software Engineer jobs",
+    "sender": "Lensa <jobalert@lensa.com>"
+  },
+  "recruiter_email": "jobalert@lensa.com",
+  "recruiter_name": "Lensa"
+}

@@ -1,0 +1,48 @@
+Source: Email
+
+Subject: Direct Client Hiring for Senior Full Stack Developer for Provo, UT
+
+Hi,
+
+Hope you are doing well.
+
+Please have a look over the job description below and let me know your interest.
+
+Job Title: Full Stack Developer (Python and Node)
+Location: Provo, UT (Onsite Day 1)
+Duration: 12 Months
+
+We are seeking a Senior Full Stack Software Engineer with strong experience in Python and Node.js is a full stack/backend developer who can work on both Python and JavaScript server-side technologies.
+
+Key Skills:
+
+* Python (Django, Flask, FastAPI)
+* Node.js (Express.js, NestJS)
+* REST APIs and Microservices
+* SQL and NoSQL databases (PostgreSQL, MySQL, MongoDB)
+* AWS/Azure/Google Cloud
+* Docker, Kubernetes
+* Git, GitHub
+* CI/CD pipelines
+* Message Queues (Kafka, RabbitMQ)
+* Unit Testing and Automation
+Typical Responsibilities:
+
+* Develop backend applications using Python and Node.js
+* Build and maintain APIs
+* Integrate databases and third-party services
+* Optimize application performance
+* Deploy applications on cloud platforms
+* Collaborate with frontend and DevOps teams
+
+Thanks & Regards,
+Anjali Sharma
+Senior Recruitment Manager
+Fint Solutions Inc
+50 S Main St, Suite 200, Naperville, IL 60540
+Direct: 630-358-4381
+Phone: +1-630-995-9165 EXT (101)
+Mail: anjali.sharma@fintinc.com | Web: www.fintinc.com
+LinkedIn: (1) Anjali Sharma | LinkedIn
+
+DISCLAIMER -The information contained in this email is confidential and intended for the named recipient(s) only. If you are not an intended recipient of this email, you must not copy, distribute or take any further action in reliance on it. You should delete it and notify the sender immediately.

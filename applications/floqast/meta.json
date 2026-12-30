@@ -1,0 +1,22 @@
+{
+  "company": "FloQast",
+  "client": null,
+  "role": "Principal Software Engineer",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-17",
+  "updated": "2026-09-17",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for a senior engineering role.",
+  "notes": "The candidate's experience aligns well with the role's requirements, though specific experience in financial software is not detailed.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4461299839/?trackingId=67qoAbXPwidZjMsG%2Bm8Clw%3D%3D&refId=i%2BStagKWrQCIJ1ZlVyR0cQ%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4461299839",
+  "source_email": {
+    "message_id": "1a0ab08abd08b477",
+    "thread_id": "1a0ab08abd08b477",
+    "subject": "FloQast is hiring a Principal Software Engineer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

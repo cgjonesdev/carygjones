@@ -1,0 +1,129 @@
+Source: Apetan Consulting
+
+Subject: Staff Engineer, Admin (Remote)
+
+Hello Cary Jones
+
+My name is Rupanshu Thakur and I am a Staffing Specialist at Apetan Consulting llc. I am reaching out to you on an exciting job opportunity with one of our clients.
+
+PV: Kforce
+
+Client: GoGuardian
+
+Website: GoGuardian | Engaging Digital Learning for Schools
+
+Position: Staff Engineer, Admin
+
+Location: Remote
+
+Contract 2 Hire
+
+Background check?: Yes
+
+Interview Process/# of Rounds:
+
+Hiring Manager Interview
+Coding round
+Design round
+Final team fit/leadership round
+
+Top 3 Skills:
+
+Backend expertise (Golang)
+
+Strong Golang backend development is core
+This is the primary backend language they’re using
+
+Frontend engineering (React)
+
+Solid experience with React for the UI layer
+Full-stack capability is important
+
+Cloud / AWS ecosystem
+
+Strong experience with AWS infrastructure
+Specifically mentioned:
+
+EC2
+RDS
+
+Overall comfort with standard AWS architecture
+
+Key Skills:
+
+Golang
+
+React
+
+Web Applications
+
+AWS
+
+Why the role is open: Backfill
+
+Staff Software Engineer - Admin
+
+What We Do
+
+At GoGuardian, we’re helping build a future where all learners are ready and inspired to solve the world’s greatest challenges. Our award-winning system of learning solutions is purpose-built for K-12 and trusted by school leaders to promote effective teaching and equitable engagement while helping empower educators to keep students safe.
+
+What It’s Like to Work
+
+We are an outcomes-focused learning company with a steadfast focus on improving learning environments, one classroom at a time. Working with us means joining a remote team of diverse, committed, mission-driven employees who are inspired by our vision, dedicated to our customers, and ready to roll up their sleeves. Guardians put their heads together to solve problems, learn together from experiments that fail, and stand together by their work with full accountability. We balance our diligence with an inclusive culture that invites everyone to bring their whole self to work. Join us and learn why “I love the people here” is one of the most frequent comments we hear from Guardians.
+
+The Role
+
+We’re looking for a Staff Software Engineer to build new and maintain existing products in GoGuardian’s Safety product suite. In this role, you’ll contribute to the full software development lifecycle, from conception, research, definition, scoping, planning, implementation, and testing, to documentation, delivery and maintenance. This position sits on the Admin Team, GoGuardian Admin delivers a single, unified interface for setting filtering policies and reporting across ChromeOS, Windows, and macOS devices. Powerful DNS-protection helps schools comply with CIPA across BYOD, guest networks, and unmanaged devices, all managed from the same dashboard. The ideal candidate is curious, able to manage risk, and driven to deliver quality software.
+
+What You'll Do
+
+Collaborate with a cross-functional team toward feature delivery; Working both independently and in pairs/groups with others of varying skill levels
+Leverage strong problem solving skills to apply existing knowledge and experience to new problems and creative solutions
+Write production-grade code for well-scoped features with the help of code reviewers
+Understand, implement and contribute to GoGuardian’s best practices, including style guides, standards, code reviews, documentation management, and operational workflows
+Being generally available to work during standard working hours and to participate in an on-call rotation for production application support
+Work closely with Product Management to create new features and products.
+Lead the application architecture decision making process.
+Champion AI adoption across engineering by defining best practices and driving effective use of AI in development workflows to improve velocity, quality, and customer impact.
+Continuously experiment with and operationalize AI tools to accelerate innovation, improve productivity, mentor teams on AI usage, and help shape the company’s AI engineering culture and strategy.
+Take part in short and long term planning.
+Build & operate AWS infrastructure
+Monitor and track performance and reliability of our services and software to meet promised SLA
+Mentor other developers to increase the overall performance of the team.
+
+Who You Are
+
+8+ years experience as a software engineer of SaaS applications and or working on customer facing products
+Competency in one or more languages. Experience with Golang, Javascript, React, and MySQL preferred
+Competency with Kafka or other Event Sourcing Systems
+Direct involvement in shipping at least one production application / product
+Experience with monitoring, performance optimization, technical documentation, and unit / integration testing
+Up-to-date knowledge of full stack web development languages, libraries, and technology
+Writes production-grade code for well-scoped features; integrating feedback from code reviewers
+Learns quickly, applies existing knowledge to new challenges and is building proficiency in relevant technical skills
+Confident in making technical decisions and explaining the reasoning behind them
+Have deployed software utilizing AWS, Terriform, Kubernetes, Docker, and/or other similar technology.
+Can drive automation adoption and enhancement in areas such as Test Automation, Github Runners, CI/CD platforms, and other automation platforms
+Can drive change beyond the scope of the team.
+
+Nice to Have
+
+An interest in Machine Learning and AI technology
+
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+Full Name:
+Current Location:
+Hourly rate on C2C/W2:
+Work Authorization:
+Earliest Available date to start:
+Date and times available to interview:
+Two Professional References:(Preferably Supervisory references):
+
+Best Regards,
+
+Rupanshu Thakur
+
+N/A
+
+rupanshu@apetan.com

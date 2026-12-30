@@ -1,0 +1,24 @@
+Source: Lorven Technologies, Inc.
+
+Position: Python Full-Stack Developer – API & Application Integration
+
+Location: Dallas, TX (Hybrid)
+
+Duration: Long term
+
+Job Description:
+
+Bachelor's degree or Master’s Degree in Computer science, or a related field, with minimum 10+ years of experience.
+Strong hands-on experience in Python application development.
+Experience with Python frameworks such as FastAPI, Flask, or Django.
+Frontend-development experience using React, Angular, JavaScript, TypeScript, HTML, and CSS.
+Strong knowledge of REST APIs, JSON, HTTP methods, status codes, and API lifecycle management.
+Experience integrating internal and third-party applications through APIs.
+Knowledge of SQL and relational databases such as PostgreSQL, SQL Server, Oracle, or MySQL.
+Experience with Git, CI/CD pipelines, Docker, and cloud-based application deployments.
+Understanding of API security, authentication, authorization, logging, and performance optimization.
+Experience writing unit, integration, and API tests using PyTest, Postman, or similar tools.
+Strong analytical, troubleshooting, communication, and documentation skills.
+Familiarity with agile development methodologies and version control systems.
+Strong analytical and problem-solving skills, with a proven track record of identifying and resolving complex billing issues.
+Excellent communication and presentation skills, with the ability to explain complex technical concepts to both technical and non-technical audiences.

@@ -1,0 +1,24 @@
+{
+  "company": "Amaze Systems Inc.",
+  "client": null,
+  "role": "Networking - Sr Engineer (Control Plane API)",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-10",
+  "updated": "2026-11-10",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Strong Python experience with Flask and SQLAlchemy. Proficient in cloud services and distributed systems design. Experience with Redis and MySQL. Familiarity with AI tools like GitHub Copilot. Extensive experience in remote work and agile methodologies.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1c0f2e8a2c7f9d",
+    "thread_id": "1a1c0efac60ccc8e",
+    "subject": "Immediate Interview || Networking - Sr Engineer (Control Plane API) || Remote",
+    "sender": "Uttam ASI <uttam@amaze-systems.com>"
+  },
+  "recruiter_email": "uttam@amaze-systems.com",
+  "recruiter_name": "Uttam"
+}

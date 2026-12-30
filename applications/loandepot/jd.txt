@@ -1,0 +1,21 @@
+Source: https://www.adzuna.com/search?loc=157718&d=15&qor=AI+Solutions+Engineer+Lead&adv=1&se=zty4gn2e8RGhTIWoUGSC_Q&nid=126952234&utm_source=alerts&utm_medium=email&utm_content=ai_solutions_engineer_lead_~brea_ca~linkedin7_organic~adp~onetap_variant_shorter_adp~d~rec_false~0~10~3171~sl6_adp_us&utm_campaign=Alerts_11_08_26
+
+Senior Azure Cloud Solutions Engineer
+
+loanDepot - Irvine, CA
+
+Responsibilities:
+- Design and implement scalable cloud solutions on Azure.
+- Collaborate with cross-functional teams to integrate cloud services.
+- Optimize cloud infrastructure for performance and cost efficiency.
+- Ensure security and compliance across cloud environments.
+
+Requirements:
+- Proven experience in cloud architecture and solutions engineering.
+- Expertise in Azure services and tools.
+- Strong programming skills in Python and other languages.
+- Experience with microservices and API development.
+
+Preferred:
+- Certification in Azure Solutions Architect or similar.
+- Familiarity with AWS or GCP is a plus.

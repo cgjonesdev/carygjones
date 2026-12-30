@@ -1,0 +1,34 @@
+Source: Diverse Lynx
+
+Subject: 100% Remote :: Software Engineer (Node.JS/ Python) | Contract
+
+Title : Software Engineer (Node.JS/ Python)
+Remote Role
+Contract
+
+NOTE:
+Need at least 11+ years of experience candidate
+Linkedin ID MUST
+
+Job Description
+Build compliance automation platform /tool to provide a comprehensive view of the compliance posture of the organization.
+Take ownership and participate in all aspects of software development activities Introduce new insights from within or outside Adobe decisions that may improve current reporting tools at Adobe Continuously improve and maintain the Sharepoints, Wiki and other portals Define and implement the goals of the team, delivering solutions that balance the needs of the business and the maintainability of software Fast prototyping of ideas and concepts and researching the industry's latest trends.
+
+Required Qualifications:
+
+A college degree with a focus in Computer Science / Information Technology or equivalent experience
+5+ years of hands-on design/development experience
+Writing reusable, testable, efficient code Hands-on experience in API design and development with (Strong) NodeJS, Python, using frameworks such as ExpressJS, Flask Knowledge of SQL and NoSQL databases such as PostgreSQL| MySQL| & MongoDB Understanding of server-side templating languages such as EJS Strong understanding of modern development patterns: Agile| CI/CD| Kubernetes/Docker| micro-services Understanding of front-end technologies such as HTML| CSS| ReactJS| and Redux Strong social| verbal| and written communication skills and strong planning skills Ability to multi-task and adapt to changing priorities and requirements Ability to address and resolve problems using appropriate tools and techniques
+
+Additional Qualification:
+
+Knowledge of Compliance frameworks (eg, SOC 2, FedRAMP, ISO, PCI, etc) is a plus Cloud SRE Experience is a plus.
+
+Regards,
+Gaurav K Saxena
+Direct : +1 609-436-7852
+300 Alexander Park, Suite 200, Princeton, NJ 08540
+Email ID : Gaurav.saxena@diverselynx.com
+LinkedIn : https://www.linkedin.com/in/gaurav-saxena-300801147/
+
+If you would like to unsubscribe from Diverse Lynx, please click unsubscribe . Lookup Candidate

@@ -1,0 +1,24 @@
+{
+  "company": "Avance Consulting",
+  "client": null,
+  "role": "Software Engineer in Device Testing",
+  "location": "Sunnyvale, California | Austin, Texas",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-24",
+  "updated": "2026-09-24",
+  "salary": null,
+  "styling_notes": "The resume design should maintain a professional and clean layout, emphasizing technical skills and relevant experience to align with the job requirements.",
+  "notes": "Extensive experience in Python and Java programming, strong debugging and log analysis skills across distributed systems, familiarity with AWS and GCP cloud platforms, experience with E2E testing methodologies and system-level validation, background in device automation frameworks and testing.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0cf8e88b829568",
+    "thread_id": "1a0cf8e88b829568",
+    "subject": "Job Opportunity - Software Engineer in Device Testing Position at Sunnyvale, California | Austin, Texas",
+    "sender": "Raghu Kiran Chinthakindi <raghu.k@avanceservices.us>"
+  },
+  "recruiter_email": "raghu.k@avanceservices.us",
+  "recruiter_name": "Raghu"
+}

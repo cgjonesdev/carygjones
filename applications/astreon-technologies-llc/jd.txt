@@ -1,0 +1,53 @@
+Source: Astreon Technologies LLC
+
+Position: Senior Python Engineer
+Location: New Jersey (Preferred) / Remote (EST Hours)
+Work Arrangement: Hybrid preferred (1–2 days onsite weekly) | Fully Remote Available
+Employment Type: W2 Only (No C2C)
+Pay Rate: $45–$50/hour on W2
+Experience: 7+ Years
+Openings: 4
+
+Job Description
+We are seeking 4 experienced Senior Python Engineers to support a large-scale enterprise transformation project. Ideal candidates will have strong expertise in Python development, distributed systems, API development, and database technologies.
+
+Required Skills
+
+* Python: 7+ years of professional development experience.
+
+* Kafka: Hands-on experience with event-driven architectures and distributed messaging.
+
+* FastAPI: Strong experience building and maintaining RESTful APIs.
+
+* SQL/NoSQL: Experience working with relational and non-relational databases.
+
+* Enterprise Projects: Proven experience supporting large-scale business transformation initiatives.
+
+* AWS (Plus): Experience with AWS cloud services is preferred.
+
+Location & Work Requirements
+
+* New Jersey-based candidates preferred.
+
+* Hybrid schedule of 1–2 days onsite per week preferred.
+
+* 100% remote candidates will also be considered.
+
+* Must be available to work during Eastern Time (EST/ET) business hours.
+
+Important
+
+* W2 candidates only — No C2C or 1099.
+
+* Pay: $45–$50/hour on W2.
+
+Interested candidates: Please share your updated resume, current location, availability, and relevant Python/Kafka/FastAPI experience
+
+Thank you,
+Neil Banerjee
+Technical Recruiter
+E: neil.b@astreontech.com
+
+Astreon Technologies LLC
+44679 Endicott Drive, Suite 300
+Ashburn, VA 20147

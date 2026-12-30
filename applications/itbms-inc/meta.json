@@ -1,0 +1,24 @@
+{
+  "company": "ITBMS Inc.",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-05",
+  "updated": "2026-10-05",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean aesthetic, emphasizing key skills and accomplishments relevant to the role.",
+  "notes": "The role aligns well with Cary's extensive experience in Python development and microservices architecture. The resume should highlight cloud infrastructure and containerization skills.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1081aeac9d779a",
+    "thread_id": "1a1081aeac9d779a",
+    "subject": "Your IntelliSearch Alert: Python Developer at ITBMS Inc..",
+    "sender": "Dice <dice@connect.dice.com>"
+  },
+  "recruiter_email": "dice@connect.dice.com",
+  "recruiter_name": "Dice"
+}

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Cary Jones — AI Software Engineer</title>
+    <style>
+      :root {
+        --text: #1e293b;
+        --muted: #475569;
+        --accent: #c8102e;
+        --rule: #e2e8f0;
+        --tint: #fff5f6;
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+
+      body {
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.42;
+        color: var(--text);
+        background: #fff;
+      }
+
+      main {
+        max-width: 8.5in;
+        margin: 0 auto;
+        padding: 0.5in 0.6in;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 1rem;
+        padding-bottom: 0.65rem;
+        border-bottom: 2.5px solid var(--accent);
+      }
+
+      .fullname {
+        font-size: 1.75rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--accent);
+      }
+
+      .title {
+        margin-top: 0.25rem;
+        font-size: 0.94rem;
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      .contact {
+        margin-top: 0.55rem;
+        font-size: 0.78rem;
+        color: var(--muted);
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.15rem 1rem;
+      }
+
+      a { color: inherit; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+
+      h1 {
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--accent);
+        margin: 0.95rem 0 0.45rem;
+        padding-bottom: 0.18rem;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      section > p,
+      section > ul {
+        margin-bottom: 0.4rem;
+      }
+
+      section p { text-align: justify; }
+
+      ul { margin-left: 1.05rem; }
+      li { margin-bottom: 0.28rem; }
+
+      section#skills ul {
+        list-style: none;
+        margin-left: 0;
+      }
+
+      section#skills li {
+        padding-left: 0.65rem;
+        border-left: 2.5px solid var(--accent);
+        margin-bottom: 0.38rem;
+      }
+
+      dl {
+        margin-bottom: 0.65rem;
+        padding-bottom: 0.55rem;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      section dl:last-child { border-bottom: none; }
+
+      dt { margin-bottom: 0.1rem; }
+
+      dt u {
+        font-size: 0.92rem;
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--text);
+      }
+
+      dt:not(:has(u)) {
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+
+      dd { margin-left: 0; }
+      dd ul { margin-top: 0.25rem; }
+
+      .education-note {
+        margin: 0.45rem 0 0.65rem;
+        padding: 0.45rem 0.6rem;
+        background: var(--tint);
+        border-left: 3px solid var(--accent);
+        font-size: 0.86rem;
+        color: var(--muted);
+        text-align: left;
+      }
+
+      b { font-weight: 700; }
+
+      @media print {
+        main { padding: 0.4in 0.5in; }
+        body { font-size: 9.5pt; }
+        h1 { margin-top: 0.8rem; }
+        dl { break-inside: avoid; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="fullname">Cary Jones</p>
+        <p class="title">AI Software Engineer | LLM Integration, Workflow Automation &amp; Python Systems</p>
+        <div class="contact">
+          <span>Fort Collins, CO</span>
+          <span><a href="tel:+1.626.272.2567">(626) 272-2567</a></span>
+          <span><a href="mailto:cgjonesdev@gmail.com">cgjonesdev@gmail.com</a></span>
+          <span><a href="https://www.linkedin.com/in/cary-g-jones/">linkedin.com/in/cary-g-jones</a></span>
+          <span><a href="https://github.com/cgjonesdev">github.com/cgjonesdev</a></span>
+          <span><a href="https://cgjonesdev.github.io/carygjones/">cgjonesdev.github.io/carygjones</a></span>
+        </div>
+      </header>
+
+      <section id="summary">
+        <h1>Summary</h1>
+        <p><b>Software engineer and U.S. Marine Corps veteran</b> based in <b>Fort Collins, CO</b>, with 15+ years of professional development and recent work integrating <b>LLM APIs, retrieval, and AI coding tools</b> into existing client systems. Builds pragmatic Python services, data pipelines, and workflow automations that improve productivity without rebuilding core infrastructure. Experienced coordinating remote and international engineering work, training teammates on new tools, and shipping incremental improvements on predictable schedules.</p>
+      </section>
+
+      <section id="skills">
+        <h1>Core Competencies</h1>
+        <ul>
+          <li><b>Applied AI Integration:</b> LLM API integration (OpenAI, Anthropic), Retrieval-Augmented Generation (RAG), vector databases (Pinecone, ChromaDB), LangChain, document classification pipelines, AI coding tools (Cursor, Claude Code, GitHub Copilot, ChatGPT Enterprise)</li>
+          <li><b>Data Preparation &amp; Pipelines:</b> Python ETL, SQL, PostgreSQL, Redis, data cleaning and classification, query optimization, API ingestion from external systems</li>
+          <li><b>Languages &amp; Delivery:</b> Python (FastAPI, Django, Sanic, Flask, asyncio), JavaScript, Go, Bash; Docker, AWS, GCP; Git, CI/CD, pytest</li>
+          <li><b>Enablement &amp; Collaboration:</b> Scrum Master facilitation, engineer training and documentation, cross-functional work with healthcare, enterprise, and international teams, incremental enhancement of existing systems</li>
+        </ul>
+      </section>
+
+      <section id="accomplishments">
+        <h1>Selected Results</h1>
+        <ul>
+          <li>Integrated LLMs and vector search into client data pipelines, automating document classification and cutting manual data entry time by <b>60%</b>.</li>
+          <li>Rolled out AI-assisted development practices (Cursor, Claude, Copilot) across client teams, reducing bug-fix resolution time by <b>40%</b>.</li>
+          <li>Engineered event-driven ETL pipelines handling over <b>2.5M daily transactions</b> with <b>99.95% data processing accuracy</b>.</li>
+          <li>Integrated AI coding tools into core engineering workflows, increasing feature delivery speed by <b>35%</b> and expanding automated test coverage from <b>65% to 92%</b>.</li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <h1>Professional Experience</h1>
+
+        <dl>
+          <dt><u>Principal Software Engineering Consultant / Technical Lead</u></dt>
+          <dt>Jan 2023 – Present | CGJSoftware, Inc. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Integrated LLMs and vector search (OpenAI API, LangChain) into client data pipelines for healthcare, e-commerce, and data teams, automating document classification and cutting manual data entry time by <b>60%</b>.</li>
+              <li>Deployed commercial AI coding tools into existing engineering workflows and review cycles, reducing bug-fix resolution time by <b>40%</b>.</li>
+              <li>Delivered containerized Python microservices on AWS and Docker, and provided cloud modernization and compliance reviews for remote enterprise clients.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Senior Software Engineer</u></dt>
+          <dt>May 2023 – July 2023 | CVS, Inc. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Analyzed a legacy monolith and documented domain boundaries to support incremental backend modernization without a ground-up rewrite.</li>
+              <li>Built a Python validation harness to confirm domain isolation without regressing critical business logic.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Senior Software Engineer</u></dt>
+          <dt>October 2021 – November 2022 | Disney Corporation, Inc. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Engineered backend modules for enterprise financial and reporting systems processing over <b>$10M+ in daily transaction metrics</b>.</li>
+              <li>Co-architected an automated accounting costing system that cut end-of-month reconciliation from <b>8 hours to 45 minutes</b>.</li>
+              <li>Built Python database interfaces and Java unit tests that maintained <b>100% data integrity</b> during migration.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Python Software Developer and System Architect</u></dt>
+          <dt>July 2019 – October 2021 | CGJSoftware, Inc. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Delivered cloud software and API architectures for mid-to-large business clients as primary architect and developer.</li>
+              <li>Optimized AWS Redshift reporting queries, improving data warehouse query performance by <b>38%</b>.</li>
+              <li>Created routing diagrams, sequence charts, and site maps to help engineering teams complete complex application flows.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>API Developer, System Architect, DevOps Engineer, and Scrum Master</u></dt>
+          <dt>January 2018 – July 2019 | Alan Health &amp; Science Corp. (Remote)</dt>
+          <dd>
+            <ul>
+              <li>Architected secure Python REST APIs for HIPAA-compliant healthcare platforms servicing over <b>500k active user profiles</b>.</li>
+              <li>Led a cross-functional offshore team as Scrum Master, conducting reviews and coordinating work across time zones.</li>
+              <li>Authored Git and process documentation and trained junior engineers, reducing merge-conflict incidents by <b>70%</b>.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>API Developer, Web Developer, and System Architect</u></dt>
+          <dt>July 2016 – January 2018 | CT-REI, Inc., Austin, TX</dt>
+          <dd>
+            <ul>
+              <li>Built real estate evaluation applications and Python scrapers that ingested appraisal-district records and automated offer calculations.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Software Developer in Test / Python Programmer / QA Engineer</u></dt>
+          <dt>2015 – 2016 | Rackspace, Dell, and Headway-Services, Austin, TX</dt>
+          <dd>
+            <ul>
+              <li>Built and maintained automated test frameworks in Python for RESTful ticketing APIs, server hardware testing, and desktop applications.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Software Developer and Scrum Master</u></dt>
+          <dt>April 2014 – August 2015 | KeyIngredient, Austin, TX</dt>
+          <dd>
+            <ul>
+              <li>Guided Scrum teams, implemented e-commerce API endpoints, and automated ASC X12 EDI order-fulfillment workflows, cutting manual processing time by <b>90%</b>.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Python API Developer</u></dt>
+          <dt>August 2013 – April 2014 | Fidelity Investments, Irving, TX</dt>
+          <dd>
+            <ul>
+              <li>Built Django REST APIs that automated network device configuration and mentored junior developers on API design and Agile estimation.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Quality Assurance &amp; Network Integration Engineer</u></dt>
+          <dt>February 2005 – December 2009 | Hospira, Inc., San Diego, CA</dt>
+          <dd>
+            <ul>
+              <li>Verified hospital infusion-pump software in regulated workflows and collaborated with firmware and hardware engineers to resolve integration issues.</li>
+            </ul>
+          </dd>
+        </dl>
+
+        <dl>
+          <dt><u>Field Wireman &amp; Communications Specialist</u></dt>
+          <dt>September 1995 – September 1999 | United States Marine Corps, San Diego, CA &amp; Overseas</dt>
+          <dd>
+            <ul>
+              <li>Configured and deployed tactical field telecommunications networks with <b>100% mission communication uptime</b>. Honorably Discharged.</li>
+            </ul>
+          </dd>
+        </dl>
+      </section>
+
+      <section id="education">
+        <h1>Education</h1>
+        <dl>
+          <dt><u>Associate of Science, Computer and Electronics Engineering Technology</u></dt>
+          <dt>2010 – 2013 | ITT Technical Institute, San Diego, CA — GPA 3.67</dt>
+        </dl>
+      </section>
+    </main>
+  </body>
+</html>

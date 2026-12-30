@@ -1,0 +1,33 @@
+Source: LinkedIn
+
+Senior Automation Engineer
+Amtec Staffing
+Monrovia, CA
+
+This company is actively hiring
+
+Apply with resume & profile
+
+$110K-$150K / year
+
+Actively recruiting
+
+View job: https://www.linkedin.com/comm/jobs/view/4455443274/?trackingId=bQJpY9rGtTqV4XCe%2BPuQJw%3D%3D&refId=s%2BoHZz51L9DwrOir6Uh6ng%3D%3D
+
+Job Description:
+
+- Lead the automation strategy and execution for software systems.
+- Collaborate with cross-functional teams to enhance automation frameworks.
+- Develop and maintain automated test scripts.
+- Integrate automation solutions into CI/CD pipelines.
+- Analyze test results and report on quality metrics.
+- Ensure software quality through automated testing.
+
+Qualifications:
+
+- Proven experience in software engineering and automation.
+- Strong knowledge of cloud architecture and microservices.
+- Experience with API development and integration.
+- Familiarity with automation tools and frameworks.
+- Strong problem-solving and analytical skills.
+- Excellent communication and collaboration abilities.

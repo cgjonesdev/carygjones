@@ -1,0 +1,24 @@
+Source: https://www.linkedin.com/comm/jobs/view/4443477528/?trackingId=RSzW%2Bc4JJ%2B8a%2BO6oq88big%3D%3D&refId=07VGjgB%2BDwbtcBsweZGKaQ%3D%3D
+
+Software Engineer III
+ENC - ElDorado National California Inc.
+Riverside, CA
+
+Join a manufacturing leader with over 50 years of experience. We are seeking a Software Engineer III to design, develop, and maintain software solutions that drive our manufacturing processes. The ideal candidate will have a strong background in software engineering, particularly with cloud platforms and microservices architecture.
+
+Responsibilities:
+- Design, develop, and maintain scalable software solutions.
+- Collaborate with cross-functional teams to integrate new technologies.
+- Optimize and enhance existing software systems to improve efficiency.
+- Ensure software solutions meet quality and security standards.
+
+Requirements:
+- Bachelor’s degree in Computer Science or related field.
+- 5+ years of software engineering experience.
+- Proficiency in Python and cloud platforms (AWS, GCP).
+- Experience with microservices architecture and API development.
+- Strong problem-solving skills and attention to detail.
+
+Preferred:
+- Experience in manufacturing software solutions.
+- Knowledge of embedded systems and hardware integration.

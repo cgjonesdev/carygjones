@@ -1,0 +1,187 @@
+Subject: Job Opportunity - Software Engineer in Device Testing Position at Sunnyvale, California | Austin, Texas
+
+Job Opportunity - Software Engineer in Device Testing Position at
+Sunnyvale, California | Austin, Texas
+
+Hi Cary Jones,
+
+I hope this message finds you well.
+
+I came across your profile and was impressed by your background and
+experience. We are currently hiring for the position of Software Engineer
+in Device Testing, and based on your skill set, I believe you could be a
+great fit for this opportunity.
+
+Here are a few quick details about the role:
+
+Job Title: Software Engineer in Device Testing
+
+Location: Sunnyvale, California | Austin, Texas
+
+Job Type: Contract
+
+Job Description
+
+Role Description
+
+We are seeking an E2E Test Engineer with 8–10 years of experience to
+execute system-level testing across devices, backend services, data
+pipelines, browser UI, and supporting systems.
+Key Responsibilities
+
+-
+
+Execute E2E testing across devices, backend services, data pipelines,
+browser UI, and supporting systems.
+-
+
+Validate unreleased device features and server-side platform changes.
+-
+
+Develop, maintain, and execute manual test scenarios.
+-
+
+Investigate failures and perform root cause triage across devices,
+backend services, and data pipelines.
+-
+
+Analyze logs and system telemetry to identify issue sources.
+-
+
+Provide actionable defect reports with clear reproduction steps and
+supporting diagnostics.
+-
+
+Support cross-system workflow validation involving devices, backend
+services, and data pipelines.
+-
+
+Work with test frameworks and tools written in Python, JavaScript, and
+device automation frameworks such as XCUI.
+-
+
+Independently triage issues and identify probable failure points before
+escalating to internal engineering teams.
+
+Technical Requirements
+
+-
+
+Programming and automation experience with Python and Java.
+-
+
+Experience with device automation frameworks including XCUI.
+-
+
+Strong debugging and log analysis skills across distributed systems.
+-
+
+Understanding of backend services and system integrations.
+-
+
+Experience validating workflows involving devices, backend services, and
+data pipelines.
+-
+
+Good understanding of database connectivity, data access, data sources,
+and SQL.
+-
+
+Familiarity with containerization and cloud platforms such as AWS or GCP.
+-
+
+Familiarity with data pipeline technologies such as Kafka and Spark.
+-
+
+Ability to work with internal test frameworks and automation
+infrastructure.
+-
+
+Familiarity with E2E testing methodologies and system-level validation.
+-
+
+Ability to independently triage issues.
+
+Disclosure
+
+-
+
+Internal UI SDK
+
+Skills
+
+-
+
+Python
+-
+
+Java
+-
+
+JavaScript
+-
+
+XCUI
+-
+
+E2E Testing
+-
+
+AWS / GCP
+-
+
+Kafka
+-
+
+Spark
+-
+
+SQL
+-
+
+Containerization
+
+Experience
+
+-
+
+8–10 years
+
+If this aligns with your current interests or you'd like to know more, I’d
+be happy to connect and discuss further. Feel free to share your updated
+resume or let me know a convenient time to talk.
+
+Looking forward to hearing from you.
+
+Regards,
+
+*Raghukiran Chinthakindi*
+*(Raghu)*
+US IT Recruiter
+*raghu.k@avanceservices.us *
++1 203 902 9194 Ext : 6343
+
+*Make Higher Net Pay* as a Contractor. Switch Your *Employer* to
+PamGro. *Calculate
+Now*
+
+*Refer your Contractor Friend* for *employment* to Pamgro, Split £200
+equally. *Refer Now*
+
+We take data privacy seriously. To know more about your rights and how we
+process data please visit our Data Privacy Policy
+. To update,
+unsubscribe or remove your data please click here
+
+.
+
+Avance Consulting |1170 Rt 22 | Bridgewater Suite#301 | New Jersey 08807|
+
+*Disclaimer:*This e-mail communication and any attachments to it are
+confidential and privileged to Avance Consulting and are strictly intended
+only for the personal and confidential use of the designated recipient(s)
+named above. If you are not the intended recipient of this message, you are
+hereby notified that any review, dissemination, distribution or copying of
+this message is strictly prohibited and may be unlawful. Please notify the
+sender immediately and destroy all copies of this message along with all
+attachments there to.

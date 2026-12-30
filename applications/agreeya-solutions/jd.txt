@@ -1,0 +1,74 @@
+Subject: Python Full Stack Developer/Fremont, CA/Face To Face Interview
+
+Hello Cary,
+
+Hope you are doing well!
+
+My name is Riju Jha from AgreeYa Solutions and I have found your profile from one of the Job portals and I believe you are a potential fit for one of our exciting career opportunities with AgreeYa. AgreeYa is a 26+ year young CA headquartered, systems integrator with 2,200+ professionals working across 30+ states. If you are available in the market or open for a change, and want to discuss further, please give me a call at (916) 358-7131 at your earliest convenience. I look forward to hearing from you.
+
+Job Title: Python Full Stack Developer
+Location: Fremont, CA(5 Days)
+Interview: Face To Face
+Experience: 5-10 years
+
+Job Summary
+
+We are looking for a skilled Full Stack Developer with strong experience in Python for backend development and React.js for frontend development. The ideal candidate will be responsible for designing, developing, testing, and maintaining scalable web applications while working closely with product managers, UI/UX designers, and other engineering teams.
+
+Key Responsibilities
+
+Develop and maintain scalable web applications using Python on the backend and React.js on the frontend.
+Build and maintain RESTful APIs and backend services using Python frameworks such as FastAPI, Flask, or Django.
+Develop responsive and reusable UI components using React, JavaScript/TypeScript, HTML, and CSS.
+Integrate frontend applications with backend APIs and third-party services.
+Design and work with relational and/or NoSQL databases such as PostgreSQL, MySQL, MongoDB, etc.
+Write clean, maintainable, reusable, and production-quality code.
+Perform unit testing, integration testing, debugging, and troubleshooting.
+Collaborate with cross-functional teams to understand requirements and deliver technical solutions.
+Participate in code reviews and follow software engineering best practices.
+Work with Git-based version control and CI/CD processes.
+Identify performance, scalability, and security improvements across the application.
+Troubleshoot production issues and provide ongoing application support.
+
+Required Skills
+
+Strong hands-on experience with Python backend development.
+Strong experience with React.js and modern frontend development.
+Proficiency in JavaScript/TypeScript, HTML5, and CSS3.
+Experience developing REST APIs and microservices.
+Experience with Python frameworks such as FastAPI, Flask, or Django.
+Strong understanding of React components, hooks, state management, and frontend architecture.
+Experience with SQL databases and database design.
+Good understanding of Git, CI/CD, Agile/Scrum, and software development lifecycle.
+Strong understanding of application security, performance, and scalability.
+
+Preferred Skills
+
+Experience with AWS, Azure, or GCP.
+Experience with Docker and Kubernetes.
+Knowledge of Redis, Kafka, or other messaging technologies.
+Experience with automated testing frameworks.
+Exposure to microservices and cloud-native architectures.
+Experience with GenAI/AI integrations or LLM-based applications is a plus.
+
+Education
+Bachelor's degree in Computer Science, Engineering, Information Technology, or a related field preferred.
+
+About AgreeYa:
+AgreeYa is a global systems integrator delivering a competitive advantage for its customers through software, solutions, and services. Established in 1999, AgreeYa is headquartered in Folsom, California, with a global footprint and a team of more than 1,800+ professionals across offices. AgreeYa works with 550+ organizations ranging from Fortune 100 firms to small and large businesses across industries such as Telecom, Banking, Financial Services & Insurance, Healthcare, Utility & Energy, Technology, Public Sector, Pharma & Biotech, Retail, Client, and others. Please visit us at www.agreeya.com for more information.
+
+For more information, visit www.agreeya.com
+
+Sincerely yours,
+
+Riju Jha
+(916) 358-7131 Direct
+riju.jha@agreeya.com
+
+AgreeYa Solutions Inc
+605 Coolidge Drive, Folsom, CA 95630
+www.agreeya.com
+
+Note: Please allow me to reiterate that I chose to contact you either because your resume had been posted to one of the internet job sites to which we subscribe, or you had previously submitted your resume to AgreeYa.I assumed that you are either looking for a new employment opportunity, or you are interested in investigating the current job market.
+If you are not currently seeking employment, or if you would prefer I contact you at some later date, please indicate your date of availability so that I may honor your request. In any event, I respectfully recommend you continue to avail yourself to the employment options and job market information we provide with our e-mail notices.
+If you would like to unsubscribe from AgreeYa Solutions Inc, please click unsubscribe .

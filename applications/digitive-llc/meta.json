@@ -1,0 +1,24 @@
+{
+  "company": "Digitive LLC",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Warren, NJ",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-28",
+  "updated": "2026-08-28",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean look, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Cary has strong experience with Python web application development and modern frameworks like Flask, FastAPI, and Django, aligning well with the job requirements. However, there is no specific experience with Databricks, Azure, Power BI, or GIS-related functionality mentioned.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0451cd79e8a62d",
+    "thread_id": "1a0451cd79e8a62d",
+    "subject": "Python Developer at Warren, NJ - Hybrid | W2 Only",
+    "sender": "Kanhaiya K <Kanhaiya@godigitive.com>"
+  },
+  "recruiter_email": "Kanhaiya@godigitive.com",
+  "recruiter_name": "Kanhaiya"
+}

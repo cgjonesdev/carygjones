@@ -1,0 +1,80 @@
+Source: ITBrainiac Inc.
+
+Subject: immediately Full Stack Engineer onsite
+
+Hello,
+
+I hope you’re doing well. I wanted to share a new opportunity that might interest you:
+
+W2/1099/C2C – Only
+USC/GC/H1B – Only
+
+Full Stack Engineer
+Denver, CO or St. Louis, MO
+6 Months Contract
+
+Summary:
+We are looking for a Full Stack Engineer with 5+ years of experience in React, TypeScript, Python, and strong hands-on Google Cloud Platform (GCP) experience. The ideal candidate should have experience building or extending data pipeline/workflow execution engines, including DAG execution, scheduling, retries, and state management. Strong data engineering, database, cloud infrastructure, security, and AI-assisted development experience is essential.
+
+Responsibilities:
+• Design, develop, and maintain full-stack applications using React, TypeScript, and Python.
+• Build or extend data pipeline and workflow execution engines, including DAG execution, scheduling, retries, and state management.
+• Design and implement plugin-based architectures and tool registries.
+• Develop and optimize data processing solutions using Pandas, Polars, or similar frameworks.
+• Write and optimize SQL queries across PostgreSQL, Snowflake, and Amazon Redshift.
+• Work with large datasets and ensure performance and scalability.
+• Develop and deploy cloud-native applications using GCP services.
+• Implement CI/CD pipelines and manage application promotion across Development, UAT, and Production environments.
+• Provision and manage cloud infrastructure using Terraform.
+• Implement governance and security controls, including RBAC, workflow versioning, and audit logging.
+• Ensure safe execution of user-authored SQL, Python scripts, formulas, and macros.
+• Leverage AI-assisted coding tools in daily development activities.
+• Review, test, validate, and secure AI-generated code while maintaining ownership of code quality and production readiness.
+
+Required Skills:
+• 5+ years of Full Stack Development experience.
+• Strong hands-on experience with React and TypeScript.
+• Strong Python backend development experience.
+• Extensive hands-on experience with Google Cloud Platform (GCP).
+• Experience building or extending data pipeline or workflow execution engines.
+• Strong understanding of DAG execution, workflow scheduling, retries, and state management.
+• Experience with plugin architecture or tool-registry design.
+• Strong data processing experience with Pandas, Polars, or similar frameworks.
+• Strong SQL skills and experience with PostgreSQL, Snowflake, and Amazon Redshift.
+• Experience handling large datasets and optimizing query/data processing performance.
+• Hands-on experience with GCP services:
+  • Cloud Run or Google Kubernetes Engine (GKE).
+  • Cloud SQL or AlloyDB.
+  • Pub/Sub.
+  • Google Cloud Storage (GCS).
+  • IAM.
+  • Secret Manager.
+• Experience with Terraform and Infrastructure as Code.
+• Experience implementing CI/CD pipelines and UAT/Production promotion workflows.
+• Knowledge of RBAC, workflow versioning, and audit logging.
+• Experience implementing secure execution of user-authored SQL, Python, formulas, and macros.
+• Daily hands-on experience with AI coding tools such as Claude Code, Kiro, GitHub Copilot, Cursor, or similar.
+• Ability to demonstrate practical AI-assisted development workflows.
+• Strong ownership of AI-generated code, including testing, code reviews, quality assurance, and security validation.
+
+Nice-to-Have Skills:
+• Additional experience with cloud-native and distributed application architectures.
+• Experience with enterprise workflow orchestration platforms.
+• Experience implementing secure sandboxing and execution environments.
+• Experience building scalable, event-driven data platforms.
+
+Thanks!
+Harshitha Edupuganti
+IT Recruiter
+ITBrainiac Inc.
+116 Village Blvd, Princeton
+Forrestal Village, Suite 200
+Princeton - New Jersey 08540
+harshitha@itbtalent.com
+www.itbrainiac.com
+CPUC, NCMSDC – MBE
+Notice: This email contains confidential or proprietary information which may be legally privileged. It is intended only for the named recipient (s). If an addressing or transmission error has misdirected the email, please notify the author by replying to this message.
+
+Disclaimer: This is not meant to be an unsolicited email, So If you want to be removed, please reply with REMOVE in the Subject & I will promptly remove upon receipt
+ITBrainiac
+US IT Recruitment

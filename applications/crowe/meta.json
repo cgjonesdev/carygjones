@@ -1,0 +1,22 @@
+{
+  "company": "Crowe",
+  "client": null,
+  "role": "AI Technical Lead",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-11",
+  "updated": "2026-11-11",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing key skills and experiences relevant to AI and cloud architecture.",
+  "notes": "Specific experience with Crowe's proprietary tools or platforms not mentioned. No explicit mention of experience in financial services or consulting domains.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4481292523/?trackingId=rdzqdnSCbVzPXaP8rbfuXg%3D%3D&refId=8q4iNIvOcFAWKrQkhQAv2A%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4481292523",
+  "source_email": {
+    "message_id": "1a1c6467132af845",
+    "thread_id": "1a1c6467132af845",
+    "subject": "AI Technical Lead at Crowe",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

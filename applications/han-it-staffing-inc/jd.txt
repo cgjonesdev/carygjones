@@ -1,0 +1,44 @@
+Source: http://hanstaffing.com
+
+Subject: Urgent Hiring | Python Developer/AI Agent Engineer | San Francisco, CA (Hybrid) | Contract
+
+Greetings,
+
+This is Rishabh from HAN IT Staffing Inc. Our records show that you are an experienced IT professional. Your experience is relevant to one of my current openings.
+
+NO GC C2C
+
+Job Title: Python Developer/AI Agent Engineer
+Location: San Francisco, CA (Hybrid)
+Duration: Contract
+Role Overview
+
+Looking for a strong backend engineer to build AI-powered agents, system-to-system integrations, and maintain MCP connectors. The ideal candidate will have strong Python and backend engineering experience, with exposure to distributed systems and AI development.
+
+Mandatory Skills
+
+Strong Python development experience
+Strong backend systems engineering experience
+Strong SQL and database querying skills
+Experience troubleshooting performance issues and optimizing backend/database operations
+Experience with APIs, integrations, and distributed systems
+Hands-on experience with AI development/coding tools such as Codex, Claude, or GitHub Copilot
+Ability to work onsite at the San Francisco office 3 days per week
+
+Nice-to-Have Skills
+
+Temporal or other workflow orchestration platforms
+AI Agent development / Agent SDK
+MCP / MCP connectors
+Microservices and asynchronous processing
+React / full-stack development
+Cloud platforms and distributed architectures
+
+Regards,
+Rishabh Pandey
+IT Recruiter
+HAN IT Staffing Inc.
+100 Wood Ave South, Suite 102
+Iselin, NJ 08830
+http://hanstaffing.com
+(O) 609-619-6632 If you would like to unsubscribe from Han IT Staffing, please click unsubscribe .

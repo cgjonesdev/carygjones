@@ -1,0 +1,77 @@
+Source: Edge Global LLC
+
+Subject: Full Time || Full-stack developer  Python || Sunnyvale, CA
+
+Hello Cary Jones
+
+Hi,
+
+We have a job opportunity for Full-stack developer  Python
+
+Role : Full-stack developer  Python
+
+Location : Sunnyvale, CA
+
+Type : Full Time
+
+Job Description
+
+Must Have Technical/Functional Skills
+
+Digital : Python; FastAPI; Django; flask; Pytest; system design, Digital : Python; FastAPI; Django; flask; Pytest; system design
+
+Roles & Responsibilities
+
+We are seeking a talented and motivated Python Backend Developer to design, build, and maintain our high-performance cloud applications. In this role, you will focus on building robust server-side logic, developing secure APIs, and managing data persistence layers. You will collaborate closely with frontend engineers, product managers, and DevOps teams to deliver scalable microservices that power our core business platforms.
+
+Key Responsibilities
+
+ System Design: Architect and scale distributed backend systems that handle high traffic, concurrency, and data throughput.
+
+ API Development: Design, develop, and maintain high-throughput, secure RESTful APIs and microservices.
+
+ Database Management: Optimize database schemas, write complex SQL queries, and manage data persistence using ORM frameworks.
+
+ Security & Auth: Implement and maintain robust security protocols for authentication and authorization.
+
+ Testing Automation: Write comprehensive unit, integration, and regression test suites to ensure high code quality.
+
+ CI/CD & Cloud: Package applications into containers and assist in deploying services to cloud infrastructure.
+
+ Performance Tuning: Troubleshoot, debug, and optimize application performance, memory leaks, and query bottlenecks.
+
+Generic Managerial Skills/Required Skills
+
+Required Skills & Qualifications
+
+ System Design: Proven experience with distributed systems design, load balancing, caching strategies, and system scalability.
+
+ Data Structures & Algorithms: Strong foundational knowledge of data structures (trees, graphs, hash maps) and algorithms to write highly efficient code.
+
+ Core Python: Deep knowledge of Python 3.10+, handling async programming (asyncio), and memory management.  Python Ecosystem: Hands-on experience with modern web frameworks like FastAPI, Django, or Flask.
+
+Databases: Strong proficiency in relational databases (SQLserver, PostgreSQL, MySQL) and ORM/ODM tools (SQLAlchemy, Django ORM).
+
+ API Design: Proven experience designing clean RESTful web services and integrating with third-party systems.
+
+ Build & Test Tools: Daily experience using dependency managers like Poetry or Pipenv, alongside testing tools like Pytest and unittest
+
+.  Version Control: Mastery of Git for branching, merging, and pull requests.
+
+Thanks & Regards
+
+Naresh Singh
+
+Technical Recruiter
+
+Office: +1 7034883777
+
+Email : naresh@edgeglobal.net
+
+Edge Global LLC  An E-Verify Company
+
+1604 Spring Hill Road, Suite 221, Vienna, VA 22182
+
+www.edgeglobal.net
+
+Disclaimer:: We respect your online privacy. If you would like to be removed from our mailing list please reply with "Remove" in the subject and we will comply immediately. We apologize for any inconvenience caused. Please let us know if you have more than one domain. The material in this e-mail is intended only for the use of the individual to whom it is addressed and may contain information that is confidential, privileged, and exempt from disclosure under applicable law. If you are not the intended recipient, be advised that the unauthorized use, disclosure, copying, distribution, or the taking of any action in reliance on this information is strictly prohibited. We are an equal opportunity employer with a diverse workforce.

@@ -1,0 +1,5 @@
+Source: https://haystack.cv
+
+Senior Software Engineer (Java/Python) - Citi
+
+Citi is seeking a Senior Software Engineer with expertise in Java and Python to join their team in New York, United States. The role involves developing scalable applications and microservices, focusing on financial services and regulated environments. The ideal candidate will have a strong background in cloud infrastructure (AWS, GCP) and DevOps practices. The salary range for this position is USD 121,200 - 181,800/yr.

@@ -1,0 +1,22 @@
+{
+  "company": "ACL Digital",
+  "client": null,
+  "role": "AI Architect",
+  "location": "Pune, Chennai, Bangalore",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-02",
+  "updated": "2026-11-02",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to highlight technical skills and achievements effectively.",
+  "notes": "Over 15 years of experience in software engineering and AI integration. Expertise in cloud architecture (AWS, GCP) and microservices. Strong background in AI and machine learning technologies.",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "7520686494022459394",
+  "source_email": {
+    "message_id": "1a19a806344383ec",
+    "thread_id": "1a19a806344383ec",
+    "subject": "ACL Digital Head of Data & AI recently posted",
+    "sender": "LinkedIn <updates-noreply@linkedin.com>"
+  }
+}

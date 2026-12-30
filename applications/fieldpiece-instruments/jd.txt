@@ -1,0 +1,23 @@
+Source: https://www.linkedin.com/comm/jobs/view/4472418176/?trackingId=wW2c%2BrgUxIUidrzs4TNN0Q%3D%3D&refId=e%2BZ13GdBRqIydWcd%2BPxr6w%3D%3D
+
+Sr. AI Engineer
+Fieldpiece Instruments
+Orange, CA
+
+This company is actively hiring
+
+Fieldpiece Instruments is seeking a Sr. AI Engineer to join our team in Orange, CA. The ideal candidate will have a strong background in AI and machine learning integration, with extensive experience in Python and cloud architecture (AWS, GCP). You will be responsible for developing scalable microservices and APIs, and working on AI-augmented enterprise solutions. Experience in healthcare and regulated environments is a plus.
+
+Responsibilities:
+- Design and implement AI solutions for our products
+- Develop and maintain scalable microservices and APIs
+- Collaborate with cross-functional teams to integrate AI capabilities
+- Ensure compliance with industry standards and regulations
+
+Qualifications:
+- Extensive experience in AI and machine learning integration
+- Strong background in Python and cloud architecture (AWS, GCP)
+- Proven track record in developing scalable microservices and APIs
+- Experience in healthcare and regulated environments preferred
+
+Apply now to join our innovative team and help drive the future of AI in our industry.

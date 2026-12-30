@@ -1,0 +1,24 @@
+{
+  "company": "CollateralIQ",
+  "client": null,
+  "role": "Senior Python Fullstack Developer",
+  "location": "Remote",
+  "match_score": 90,
+  "status": "ready",
+  "created": "2026-09-18",
+  "updated": "2026-09-18",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "15+ years of experience in software engineering, strong expertise in Python and backend development, experience with cloud-native services on AWS, proven track record in building production APIs and distributed systems.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0b0765bea06323",
+    "thread_id": "1a0ac54ce6f188b6",
+    "subject": "Re: Senior Python Fullstack Developer || Remote",
+    "sender": "Cary Jones <cgjonesdev@gmail.com>"
+  },
+  "recruiter_email": "cgjonesdev@gmail.com",
+  "recruiter_name": "Cary"
+}

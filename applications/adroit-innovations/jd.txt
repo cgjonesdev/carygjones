@@ -1,0 +1,55 @@
+Subject: Hiring for : AWS Senior DevOps Engineer at 100% Remote
+
+Hello
+Hope you are doing well I'm Navaneeth from adroit Innovations , please find the below job description & let me know your interest by sharing your resume.
+
+Job Title: AWS Senior DevOps Engineer
+Location: Remote Priority: High
+Work Authorization: U.S. Citizen - Born
+Position Type: Contract
+
+Primary Skills: DevOps, Kubernetes Secondary Skills: SAP BTP
+Job Description
+We are looking for a highly detail-oriented Senior DevOps Platform Engineer with expert-level Kubernetes experience to support the operations of a mission-critical cloud service built on Kubernetes.
+This engineer will bridge service operations, platform engineering, and service ownership, with a focus on secure, scalable, highly available cloud services in a regulated environment.
+Experience with SAP Business Technology Platform (BTP) is beneficial but is not required. BTP responsibilities and expertise will be applied on a best-effort basis as business and platform needs require.
+Responsibilities
+Service Operations - Engineer for a Mission-Critical Cloud Service
+
+* Provide operational support for a mission-critical cloud service operating within applicable FedRAMP-authorized environments.
+* Serve as a senior technical resource for the availability, performance, security, and compliance of the assigned service and its supporting Kubernetes-based platform components.
+* Design, operate, troubleshoot, secure, and scale Kubernetes clusters and platform capabilities that support the service.
+* Maintain working knowledge of the service architecture, supporting environments, Kubernetes clusters, namespaces, workloads, ingress, networking, storage, identity integrations, and operational dependencies.
+* Follow and help improve operational standards, configuration baselines, change-control procedures, and governance policies aligned with federal security requirements.
+* Act as an escalation resource for complex service and platform incidents, performing root-cause analysis, coordinating remediation, and supporting corrective-action implementation.
+* Support SAP BTP services and configurations, when applicable, on a best-effort basis in coordination with relevant service owners and SAP support teams.
+Minimum Qualifications
+
+* Bachelor's degree in Computer Science, Information Technology, Engineering, or equivalent practical experience.
+* 5+ years of hands-on experience operating and supporting production Kubernetes environments.
+* Demonstrated expert-level experience with Kubernetes administration, troubleshooting, security, scaling, upgrades, and workload operations.
+* Experience managing highly available, scalable, enterprise-grade cloud or platform services.
+* Experience with Concourse CI/CD, including pipeline development, maintenance, troubleshooting, and automation of build, test, and deployment workflows.
+* Demonstrated experience operating within a FedRAMP-authorized or equivalent federally secured cloud environment.
+* Experience managing platform security posture, including identity management, access controls, vulnerability remediation, and compliance documentation.
+* Experience with ITSM and enterprise change-management processes.
+* Proven track record of service ownership, including SLA accountability, incident response, root-cause analysis, and problem management.
+* Experience with cloud networking concepts, including API routing, ingress, load balancing, service endpoints, DNS, encryption in transit, and secure cloud connectivity.
+Preferred Qualifications
+
+* Experience supporting SAP Business Technology Platform (BTP), including Cloud Foundry, subaccounts, entitlements, identity configuration, or SAP-managed cloud services. This is preferred only and not a required qualification.
+* Experience with Amazon EKS, Gardener Kubernetes, or comparable enterprise Kubernetes platforms.
+* Kubernetes certifications, such as Certified Kubernetes Administrator (CKA), Certified Kubernetes Security Specialist (CKS), or equivalent.
+* Experience with GitOps, Helm, Terraform, Ansible, Argo CD, or comparable infrastructure automation and deployment tooling.
+* Prior formal experience in a service owner, platform lead, Site Reliability Engineering, or comparable senior technical role.
+* Experience working in regulated or national-security environments with strict compliance obligations.
+* Systematic problem-solving approach with a strong sense of ownership, accountability, and continuous improvement.
+
+Best Regards,
+Navaneeth
+Lead - Recruitment
+[cid:image001.png@01DD77C6.9B0A0CE0]
+E: navaneeth@adroitinnovative.com
+M: (469) 888-6079
+A: 9300 John Hickman Pkwy, Frisco, TX 75035, USA
+www.adroitinnovative.com

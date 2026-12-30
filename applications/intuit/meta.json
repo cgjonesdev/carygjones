@@ -1,0 +1,23 @@
+{
+  "company": "Intuit",
+  "client": null,
+  "role": "Developer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-25",
+  "updated": "2026-11-25",
+  "salary": null,
+  "styling_notes": "The resume should maintain a clean and professional look, emphasizing technical skills and relevant experience in API development and cloud services.",
+  "notes": "Extensive experience in API development and microservices architecture, strong background in cloud infrastructure (AWS, GCP), proven track record in integrating AI and machine learning solutions.",
+  "apply_url": null,
+  "apply_method": "Intuit Developer Portal",
+  "source_email": {
+    "message_id": "1a20e4ced34412e1",
+    "thread_id": "1a20e4ced34412e1",
+    "subject": "Intuit Developer News: November 2026",
+    "sender": "Intuit Developer Group <IntuitPartners@dp.intuit.com>"
+  },
+  "recruiter_email": "IntuitPartners@dp.intuit.com",
+  "recruiter_name": "Intuit"
+}

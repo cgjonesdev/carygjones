@@ -1,0 +1,22 @@
+{
+  "company": "Fuse Energy",
+  "client": null,
+  "role": "Senior/Lead Backend Engineer",
+  "location": "United States (Remote)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-24",
+  "updated": "2026-11-24",
+  "salary": null,
+  "styling_notes": "The resume design aligns with a modern tech aesthetic, emphasizing clarity and professionalism.",
+  "notes": "Extensive experience in backend development with Python frameworks (FastAPI, Django) and strong cloud infrastructure knowledge (AWS, GCP).",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4458500797/?trackingId=yJ%2FIHuBPJhaEz9Ef3grMmQ%3D%3D&refId=BRCHtt0NZR7wZVSo3WwJ3A%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4458500797",
+  "source_email": {
+    "message_id": "1a1d5911f638ca9f",
+    "thread_id": "1a1d5911f638ca9f",
+    "subject": "Fuse Energy is hiring for a Remote role",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

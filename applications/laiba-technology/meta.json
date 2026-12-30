@@ -1,0 +1,24 @@
+{
+  "company": "Laiba Technology",
+  "client": null,
+  "role": "Security Automation Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-02",
+  "updated": "2026-11-02",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and professional palette, emphasizing clarity and readability, suitable for technical roles.",
+  "notes": "The candidate has strong Python skills and experience in automation, but lacks specific security automation experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a18dc76b5df88a4",
+    "thread_id": "1a18dc76b5df88a4",
+    "subject": "Urgent Hiring \u2013 Security Automation Engineer | Remote",
+    "sender": "Lucy <Lucy@laibatechnology.com>"
+  },
+  "recruiter_email": "Lucy@laibatechnology.com",
+  "recruiter_name": "Lucy"
+}

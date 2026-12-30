@@ -1,0 +1,24 @@
+{
+  "company": "Cerebra Consulting",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Irving, TX (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-04",
+  "updated": "2026-09-04",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "The role requires strong Python skills, experience with REST APIs, microservices, and event-driven architectures. Familiarity with AI technologies is a plus.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a06cb687ba13791",
+    "thread_id": "1a06cb687ba13791",
+    "subject": "IMMEDIATE INTEVIEW FOR PYTHON DEVELOPER \u2013 HYBRID",
+    "sender": "Satish Pochampalli <satish.pochampally@cerebra-consulting.com>"
+  },
+  "recruiter_email": "satish.pochampally@cerebra-consulting.com",
+  "recruiter_name": "Satish"
+}

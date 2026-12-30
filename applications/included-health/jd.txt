@@ -1,0 +1,27 @@
+Source: https://www.linkedin.com/comm/jobs/view/4305253048/?trackingId=D8eWiR%2FdRNu5DInE%2BACDFA%3D%3D&refId=h8JMak6LQW%2BO%2Fzu1iCd2ug%3D%3D
+
+Senior Software Engineer, Backend
+Included Health
+United States
+
+At Included Health, we're building technology to transform the healthcare experience for millions of people. Our mission is to make healthcare more accessible, affordable, and effective. We are seeking a Senior Software Engineer, Backend to join our dynamic team. This role will focus on designing and implementing scalable backend services that power our healthcare platform.
+
+Responsibilities:
+- Design, develop, and maintain backend services and APIs to support our healthcare platform.
+- Collaborate with cross-functional teams to define, design, and ship new features.
+- Ensure the performance, quality, and responsiveness of applications.
+- Identify and correct bottlenecks and fix bugs.
+- Help maintain code quality, organization, and automation.
+
+Qualifications:
+- Proven experience in backend development with a strong focus on scalable services.
+- Proficiency in Python and experience with frameworks like FastAPI or Django.
+- Experience with cloud platforms such as AWS or GCP.
+- Familiarity with healthcare technology and compliance standards is a plus.
+- Strong problem-solving skills and ability to work in a team environment.
+
+Preferred:
+- Experience with microservices architecture.
+- Knowledge of database systems like PostgreSQL or MongoDB.
+
+This is a remote position open to candidates in the United States.

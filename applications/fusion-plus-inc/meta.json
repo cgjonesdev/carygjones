@@ -1,0 +1,24 @@
+{
+  "company": "Fusion Plus Inc.",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "Glendale OR Santa Monica, CA (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-04",
+  "updated": "2026-11-04",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Strong proficiency in Python and experience with web frameworks like FastAPI and Django. Extensive experience with AWS services, including EC2 and S3. Proficient in building full-stack applications with React. Experience with CI/CD practices and containerization using Docker. Strong background in data storytelling and communication.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a18d484dc2fd90c",
+    "thread_id": "1a18d484dc2fd90c",
+    "subject": "***Software Engineer - Onsite in CA***  - Direct W2 - Employment",
+    "sender": "Peter Sandros <peter@fusionplusinc.com>"
+  },
+  "recruiter_email": "peter@fusionplusinc.com",
+  "recruiter_name": "Peter"
+}

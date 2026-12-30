@@ -1,0 +1,24 @@
+{
+  "company": "Exarca Inc.",
+  "client": null,
+  "role": "Cloud Operations Engineer",
+  "location": "Greenwood Village, CO",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-13",
+  "updated": "2026-11-13",
+  "salary": null,
+  "styling_notes": "The resume design should maintain a professional and clean look, emphasizing technical skills and relevant experience in cloud operations.",
+  "notes": "Strong hands-on AWS experience in production environments; Deep Kubernetes operational experience (EKS preferred); Proven ability to perform fault isolation across distributed systems; Experience with GitLab pipelines and security groups; No specific mention of Datadog or Splunk experience; Limited experience with WAF configurations and network security.",
+  "apply_url": null,
+  "apply_method": "Email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a163d5a6db0e097",
+    "thread_id": "1a163d5a6db0e097",
+    "subject": "Cloud Operations Engineer: Hybrid in Greenwood Village, CO (4 days onsite) (Relocation allowed)",
+    "sender": "Dice Recruiter <sy8-zga-ser@user.dice.com>"
+  },
+  "recruiter_email": "sy8-zga-ser@user.dice.com",
+  "recruiter_name": "Dice"
+}

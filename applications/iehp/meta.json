@@ -1,0 +1,22 @@
+{
+  "company": "IEHP",
+  "client": null,
+  "role": "Developer III",
+  "location": "Rancho Cucamonga, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-14",
+  "updated": "2026-09-14",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and modern palette to enhance readability and professionalism.",
+  "notes": "Extensive experience in software development and cloud architecture. Proficient in Python and frameworks like FastAPI and Django. Experience in healthcare domain and HIPAA compliance. Strong background in microservices and API development.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4371807207/?trackingId=62jxpzvL5Z0GaInfHoyvbQ%3D%3D&refId=JQCp%2FPYqpoMqNqxMXA8cxg%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4371807207",
+  "source_email": {
+    "message_id": "1a09c036ed6fdd50",
+    "thread_id": "1a09c036ed6fdd50",
+    "subject": "IEHP is hiring a Developer III",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "company": "Close",
+  "client": null,
+  "role": "Senior Software Engineer \u2013 Backend",
+  "location": "United States (Remote)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-25",
+  "updated": "2026-11-25",
+  "salary": null,
+  "styling_notes": "The resume design should maintain a clean and professional look, emphasizing technical skills and achievements relevant to backend development.",
+  "notes": "Extensive experience in backend development with Python frameworks (FastAPI, Django), strong background in cloud infrastructure (AWS, GCP), proven track record in microservices architecture and API design, experience with AI integration and modern development tools.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4318540747/?trackingId=K9ixZcrmft1zV4%2BGKfzoFQ%3D%3D&refId=7pXI6ycc894wHjEE3tlVJg%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4318540747",
+  "source_email": {
+    "message_id": "1a15f1d61d52cbd3",
+    "thread_id": "1a15f1d61d52cbd3",
+    "subject": "Close is hiring for a Remote role",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

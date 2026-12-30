@@ -1,0 +1,24 @@
+{
+  "company": "Arkhya Tech Inc.",
+  "client": null,
+  "role": "Python API Developer",
+  "location": "Charlotte, NC",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-25",
+  "updated": "2026-08-25",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean layout, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Strong match in Python and API development, cloud-native architectures, and CI/CD pipelines. No specific Unity platform experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a035b02df86f457",
+    "thread_id": "1a035b02df86f457",
+    "subject": "Hybrid - Python API Developer",
+    "sender": "Saiteja Tirupathi <saiteja@arkhyatech.com>"
+  },
+  "recruiter_email": "saiteja@arkhyatech.com",
+  "recruiter_name": "Saiteja"
+}

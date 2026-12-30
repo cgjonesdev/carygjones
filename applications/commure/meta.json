@@ -7,18 +7,18 @@
   "status": "ready",
   "created": "2026-10-07",
   "updated": "2026-10-07",
-  "salary": "$200K–$250K",
-  "styling_notes": "Clinical navy and a single warm copper rule — healthcare platform, high-stakes, not consumer-app bright. Python/FastAPI and HIPAA reliability lead the page.",
-  "notes": "On-site Los Angeles (Santa Monica). Python/FastAPI/Flask/K8s match is strong. Go is listed on the base resume but not a production bullet — do not overclaim. Staff scope (cross-team strategy) is a step up from senior/consultant lead. Company apply link was not returned by LinkedIn fetch; apply from the job page.",
-  "apply_url": "https://www.linkedin.com/jobs/view/4448557217/",
-  "easy_apply": false,
+  "salary": "$200K\u2013$250K",
+  "styling_notes": "Clinical navy and a single warm copper rule \u2014 healthcare platform, high-stakes, not consumer-app bright. Python/FastAPI and HIPAA reliability lead the page.",
+  "notes": "On-site Los Angeles (Santa Monica). Python/FastAPI/Flask/K8s match is strong. Go is listed on the base resume but not a production bullet \u2014 do not overclaim. Staff scope (cross-team strategy) is a step up from senior/consultant lead. Company apply link was not returned by LinkedIn fetch; apply from the job page.",
   "apply_method": "linkedin_external",
   "linkedin_job_id": "4448557217",
-  "linkedin_thread_id": null,
   "source_email": {
     "message_id": "1a1179c132dd3cf6",
     "thread_id": "1a1179c132dd3cf6",
     "subject": "Staff Backend Engineer at Commure",
     "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
-  }
+  },
+  "apply_url": "https://www.linkedin.com/jobs/view/4448557217/",
+  "easy_apply": false,
+  "linkedin_thread_id": null
 }

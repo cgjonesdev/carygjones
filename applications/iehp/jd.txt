@@ -1,0 +1,22 @@
+Source: https://www.linkedin.com/comm/jobs/view/4371807207/
+
+IEHP is hiring a Developer III
+
+Position: Developer III
+Location: Rancho Cucamonga, CA
+
+Responsibilities:
+- Design, develop, and maintain software applications and systems.
+- Collaborate with cross-functional teams to define, design, and ship new features.
+- Ensure the performance, quality, and responsiveness of applications.
+- Identify and correct bottlenecks and fix bugs.
+- Help maintain code quality, organization, and automation.
+
+Qualifications:
+- Proven experience in software development and cloud architecture.
+- Proficiency in Python and frameworks like FastAPI and Django.
+- Experience in the healthcare domain and understanding of HIPAA compliance.
+- Strong background in microservices and API development.
+- Ability to work in a fast-paced environment and manage multiple priorities.
+
+IEHP offers a collaborative and innovative environment where you can contribute to the development of impactful healthcare solutions.

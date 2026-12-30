@@ -1,0 +1,53 @@
+Source: Apetan Consulting LLC
+
+Senior Security Automation Engineer (Python / DevSecOps)
+
+Location : Remote
+
+Client : Cisco
+
+JOB DESCRIPTION:
+
+Role will be for Cisco Security & Trust Organization (STO) / Information Security engineering functions with capabilities spanning security automation, DevSecOps, compliance platforms, secure API integrations, and scalable trust engineering / automation solutions using Python, cloud-native technologies, and secure software development practices.
+
+The ideal candidate will possess strong software engineering fundamentals combined with expertise in secure coding, API integrations, automation frameworks, cloud-native technologies, and security platform development.
+
+Key Responsibilities
+
+Security Automation & Trust Engineering
+
+Design and develop scalable security automation solutions using Python and modern software engineering practices.
+
+Build internal trust and compliance platforms for audit management, evidence collection, certification tracking, and security governance.
+
+Automate workflows supporting regulatory/security compliance initiatives.
+
+Develop orchestration pipelines for vulnerability management, risk assessment, and remediation tracking.
+
+Secure Application Development
+
+Build and maintain secure web applications and APIs using Django, Django REST Framework, React, JavaScript, and TypeScript.
+
+Design secure RESTful APIs for internal security services, governance platforms, and enterprise integrations.
+
+Implement authentication, authorization, encryption, logging, and secure coding best practices aligned with OWASP standards.
+
+Support CI/CD and DevSecOps initiatives with automated testing, security scanning, and policy-as-code implementations.
+
+Required Qualifications
+
+Strong proficiency in Python software development.
+
+Experience with Django and Django REST Framework.
+
+Working knowledge of JavaScript, TypeScript, and React.
+
+Experience designing and consuming REST APIs and external system integrations.
+
+Understanding of SQL, relational databases, and schema design principles.
+
+Familiarity with Docker, Git, CI/CD pipelines, and automated testing frameworks.
+
+Knowledge of secure coding standards and application security best practices.
+
+Strong analytical, troubleshooting, and problem-solving skills.

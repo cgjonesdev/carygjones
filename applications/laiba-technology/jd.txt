@@ -1,0 +1,37 @@
+Source: Laiba Technology
+
+We are hiring for an experienced Security Automation Engineer for a remote opportunity.
+
+Position Details:
+
+Position: Security Automation Engineer
+
+Location: Remote
+
+Job Summary:
+
+We are looking for a Security Automation Engineer with strong Python programming skills and experience in security automation, remediation scripting, and security operations automation. The candidate will be responsible for automating security processes, improving remediation efficiency, and supporting cloud security operations.
+
+Must-Have Skills:
+
+Strong Python programming and scripting.
+
+Security automation.
+
+Automated remediation scripting.
+
+Security operations automation.
+
+Experience automating security workflows and processes.
+
+Key Responsibilities:
+
+Develop Python scripts to automate security operations.
+
+Build automated solutions for security findings and remediation.
+
+Automate repetitive security tasks and workflows.
+
+Improve efficiency in security incident response and remediation.
+
+Collaborate with cloud security and DevSecOps teams.

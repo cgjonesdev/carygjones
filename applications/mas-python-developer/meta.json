@@ -1,0 +1,24 @@
+{
+  "company": "Unknown",
+  "client": null,
+  "role": "MAS Python Developer",
+  "location": "Remote Work",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-10",
+  "updated": "2026-09-10",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and achievements relevant to the role.",
+  "notes": "Specific mention of MAS or ESOM experience not found in the resume. No explicit experience listed in the job description for the specific domain or industry.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a088673ddc771e4",
+    "thread_id": "1a088673ddc771e4",
+    "subject": "MAS Python Developer (VA ESOM)",
+    "sender": "iHireTechnology <jobseekers@email.ihire.com>"
+  },
+  "recruiter_email": "jobseekers@email.ihire.com",
+  "recruiter_name": "iHireTechnology"
+}

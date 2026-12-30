@@ -1,0 +1,99 @@
+Subject: Urgent hiring for DevOps Engineer | Austin, TX (Hybrid)
+
+Hi Cary,
+
+My name is Esha, and I’m an Associate Recruiter with eTeam Inc. I came across your profile through a job board where your resume is publicly available, or from a prior application you submitted to eTeam, and your background appears to align well with an active role we’re supporting.
+
+I wanted to share the key details upfront so you can quickly decide if this is worth a conversation.
+
+Role overview:
+
+Job Title: DevOps Engineer
+Location: Austin, TX (Hybrid)
+Pay Range: $50.00/Hour - $57.14/Hour
+Employment Type: Contract
+Duration: 06 months
+Start Timeline: ASAP
+
+Job Description:
+Job Title: DevOps Engineer - Applications Deployments
+Work location: Austin, TX 78759 (Hybrid - Mon/Wed/Thursday onsite)
+Contract duration: 6 months
+Shift: 9:00 AM to 4:00 PM CST
+
+Job Description:
+As a DevOps Engineer, Applications Deployments for the Identity and Biometric Solutions team, you will be part of the team delivering tailor-made solutions to state and local government agencies to issue official documents such as Driver’s Licenses and Identification Cards.
+
+The role will require strong technical skills, and the successful candidate will be responsible for deploying and integrating applications and systems utilizing technologies including AWS, application servers, containers, Kubernetes, Databases, and securing the communication.
+
+The role will require the ability to troubleshoot integration issues, analyze problems on your own, and work collaboratively in a group environment.
+
+The successful candidate will have a strong understanding of AWS environment, and be comfortable with automation, writing Infrastructure as Code (IaC) using tools such as Terraform, GitLab, PowerShell, and Python.
+
+Key Areas of Responsibility:
+Manage multiple projects and work closely with the technical leader and the project team to meet the strict deadlines and expected level of quality.
+Document and analyze current processes for improvement; as well as recommend and create automated processes to drive consistency.
+Responsible for creating and maintaining scripts and automation for configuration and deployment. This will be a highly important aspect of the position.
+Setup, configure, and integrate different environments - Test, User Acceptance Testing (UAT) and Production by working alongside a team of architects and software engineers.
+Collaborate with software developers to perform product customization and configure the systems to satisfy customer’s needs, and coordinate with IT, DBA, and other teams during system deployment.
+Document the design specifications, installation procedures, and other system related information.
+Set up and configure the systems in Windows and/or Linux environment.
+Report progress against deadlines as requested by management.
+Provide system knowledge transfer and training to technical support team.
+Participate in Level 3 support for our deployed solutions.
+
+Qualifications:
+5 years working in Cloud Architecture and implementation including Infrastructure as Code using Terraform
+Building and developing scalable CICD strategies using tools like Gitlab
+3 years of hands-on experience with Kubernetes administration (EKS)
+Ability to analyze and troubleshoot complex software and infrastructure issues
+Capable of multi-tasking and addressing several topics concurrently
+Proven willingness to adapt to new technologies
+Excellent Team player with proven ability to accomplish goals through collaboration
+Ability to operate effectively and autonomously across multiple teams in situations of ambiguity, leveraging problem-solving skills and a willingness to learn with only high-level direction
+Prior experience of clearly communicating technical information and concepts to different audiences in a variety of formats
+
+Preferred Qualifications:
+Experience in Software validation, integration, and data migrations
+Hands-on experience with scripting languages such as Python or Linux Shell
+Ability and expertise in writing and executing SQL statements
+Application and infrastructure monitoring using Datadog
+Project management skills
+
+Travel:
+Rarely travel to the customer site and interact with our customers during project implementation when needed.
+If this opportunity aligns with your experience and career goals, please share the following details so we can proceed with the next steps:
+
+Updated Resume
+Current Location:
+Work Authorization Status:
+Relevant Experience:
+
+AWS
+Terraform / Infrastructure as Code (IaC)
+Kubernetes / EKS
+GitLab CI/CD
+Python / PowerShell / Shell Scripting
+5 . Availability for a quick call today
+
+Looking forward to hearing from you!
+
+Best regards,
+
+Esha Billore
+Associate Recruiter
+
+eTeam Inc.
+503 765 8589 | ebillore@eteaminc.com
+
+285 Davidson Avenue Suite 406, Somerset, NJ, Somerset
+
+You are receiving this message because your profile was publicly available on a job board or you previously engaged with eTeam Inc. We contact professionals based on legitimate hiring interest.
+
+We respect your privacy and handle personal data in accordance with applicable privacy laws.
+
+Privacy Policy: [[Privacy Policy Link]]
+Unsubscribe from future emails: [[Unsubscribe Link]]
+
+eTeam is an Equal Opportunity Employer.
+You have received this message because either you have contacted our Company to express interest in employment, or you have posted your Resume in an area accessible to recruiters or HR professionals, which implies an interest in being contacted regarding employment opportunities. If you no longer wish to receive any emails from our Company, you can withdraw your consent at any time by clicking unsubscribe .

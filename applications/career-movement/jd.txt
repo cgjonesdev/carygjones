@@ -1,0 +1,21 @@
+Source: https://www.linkedin.com/comm/jobs/view/4476948125/?trackingId=5BEB8sd0r9FuBD8eLwX0dA%3D%3D&refId=Ik7tTjfRwWg06dmVvy7QUg%3D%3D
+
+Career Movement is hiring a Lead AI Engineer
+
+Your job alert for Senior Software Engineer in Los Angeles
+Lead AI Engineer
+Career Movement
+Los Angeles Metropolitan Area
+
+Responsibilities:
+- Lead the development and deployment of AI solutions.
+- Collaborate with cross-functional teams to integrate AI capabilities into existing systems.
+- Drive the adoption of AI best practices and tools.
+- Mentor and guide junior engineers in AI methodologies.
+
+Qualifications:
+- Extensive experience in AI and machine learning integration.
+- Strong background in Python and cloud architecture (AWS, GCP).
+- Proven leadership and experience as a Scrum Master.
+- Experience with microservices and API development.
+- Familiarity with AI frameworks and tools is a plus.

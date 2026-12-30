@@ -1,0 +1,11 @@
+Source: LinkedIn
+
+Senior Software Engineer, Data Engineering
+Anduril Industries
+Santa Ana, CA
+
+This company is actively hiring
+
+Anduril Industries is a defense technology company that is seeking a Senior Software Engineer for their Data Engineering team. The role involves developing scalable data pipelines and integrating data systems to support various defense technology solutions. Proficiency in Python, data engineering practices, and experience with microservices and API development are essential. The role requires strong skills in AI and machine learning integration, though specific experience in defense technology is preferred.
+
+View job: https://www.linkedin.com/comm/jobs/view/4446139482/?trackingId=pQShtPINu3RFDdUTV2C4Mg%3D%3D&refId=tX%2Fbb%2FutyqFasevtNlmcmQ%3D%3D

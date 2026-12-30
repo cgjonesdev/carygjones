@@ -1,0 +1,24 @@
+{
+  "company": "Datafactz",
+  "client": null,
+  "role": "Full-Stack Development Lead \u2013 Django/Python",
+  "location": "Northville, MI",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-11",
+  "updated": "2026-09-11",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize leadership and technical skills, using a clean layout to highlight experience in full-stack development.",
+  "notes": "Tailor the resume to highlight Python/Django expertise, leadership in full-stack development, and AWS experience. Address gaps by mentioning any relevant Azure experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a090b373d0a661a",
+    "thread_id": "1a090b373d0a661a",
+    "subject": "Opportunity with Direct Client -   Full-Stack Development Lead \u2013 Django/Python - Northville, MI \u2013 On-site",
+    "sender": "Durga Sadaraboina <durga.s@rsrit.com>"
+  },
+  "recruiter_email": "durga.s@rsrit.com",
+  "recruiter_name": "Durga"
+}

@@ -1,0 +1,32 @@
+Source: https://www.linkedin.com/comm/jobs/view/4469365430/?trackingId=VmVrY00trye6uNSDAXdCjA%3D%3D&refId=Xv1rUnzy05iozJh8pTux7w%3D%3D
+
+AAA Auto Club Enterprises is hiring a Sr. Software Engineer - CloudOps
+
+Your job alert for Senior Software Engineer in Los Angeles
+Sr. Software Engineer - CloudOps
+AAA Auto Club Enterprises
+Los Angeles, CA
+
+This company is actively hiring
+
+About ClubLabs
+ClubLabs is the digital arm of AAA Auto Club Enterprises, focused on delivering innovative digital solutions that enhance the member experience. As a Sr. Software Engineer - CloudOps, you will be responsible for designing, implementing, and maintaining cloud infrastructure that supports our digital products and services. You will work closely with cross-functional teams to ensure our cloud solutions are scalable, reliable, and secure.
+
+Key Responsibilities:
+- Design and implement cloud infrastructure solutions that support our digital products and services.
+- Collaborate with cross-functional teams to ensure cloud solutions are scalable, reliable, and secure.
+- Develop and maintain CI/CD pipelines to automate the deployment of cloud infrastructure.
+- Monitor and optimize cloud infrastructure performance and cost.
+- Ensure compliance with security and regulatory requirements.
+
+Qualifications:
+- Extensive experience in cloud infrastructure and DevOps practices.
+- Strong background in Python and microservices architecture.
+- Proven ability to lead cross-functional teams and manage projects.
+- Experience with CI/CD tools and cloud platforms (AWS, GCP, Azure).
+- Strong problem-solving skills and attention to detail.
+- Excellent communication and collaboration skills.
+
+Preferred Qualifications:
+- Experience with CloudOps tools and practices.
+- Experience in the automotive or insurance domain.

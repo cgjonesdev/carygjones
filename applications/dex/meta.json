@@ -1,0 +1,22 @@
+{
+  "company": "Dex",
+  "client": null,
+  "role": "Founding Software Engineer",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-27",
+  "updated": "2026-11-27",
+  "salary": "$200k",
+  "styling_notes": "The resume design utilizes a clean and modern palette that emphasizes readability and professionalism, aligning with the tech industry's standards.",
+  "notes": "Specific mention of founding or startup experience not highlighted. No explicit mention of technologies or practices related to the specific needs of Dex.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4480957887/?trackingId=fGG9drng8jTAmpFsJzn6cw%3D%3D&refId=0qHfXnfQH7%2BLfAc8EzNAGA%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4480957887",
+  "source_email": {
+    "message_id": "1a1556863f4270f5",
+    "thread_id": "1a1556863f4270f5",
+    "subject": "Founding Software Engineer (up to $200k) at Dex",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

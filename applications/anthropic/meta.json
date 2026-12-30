@@ -1,0 +1,22 @@
+{
+  "company": "Anthropic",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-10",
+  "updated": "2026-11-10",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to emphasize technical skills and achievements, aligning with the innovative nature of the AI industry.",
+  "notes": "Extensive experience in AI and cloud architecture with proficiency in Python and frameworks like FastAPI and Django. Strong background in microservices and API development, with experience in LLM integration and AI tools. No specific mention of experience with Claude models or Anthropic's specific technologies.",
+  "apply_url": null,
+  "apply_method": null,
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1c25b257bb5d33",
+    "thread_id": "1a1c25b257bb5d33",
+    "subject": "Anthropic unveils new models",
+    "sender": "LinkedIn News <editors-noreply@linkedin.com>"
+  }
+}

@@ -1,0 +1,40 @@
+Source: Diverse Team LLC
+
+Position : Full Stack With React Developer
+
+100% Remote
+
+Must have SKills : React, MongoDB, Healthcare of Pharma exp
+
+Strong experience working with backend development, specifically Golang (nice to have not required)
+
+Complex data models and large datasets (NoSQL experience, e.g.,MongoDB, preferred)
+
+Tech skills required
+
+Mongodb
+Object Orientated Programming - Golang (nice to have not required)
+React
+Backend Development
+
+Skills:
+
+Strong proficiency in backend development with object-oriented or modern languages (Golang strongly preferred)
+Experience building modern frontend applications using frameworks such as Angular or React
+Proven experience designing systems for scalability, reliability, and fault tolerance
+Strong experience working with complex data models and large datasets (NoSQL experience, e.g.,MongoDB, preferred)
+Solid understanding of cloud-native architecture and distributed system design patterns
+Hands-on experience with AWS (or comparable cloud platforms)
+Proficiency with modern development tools, CI/CD pipelines, and version control systems
+
+Education: BS or MS in Computer Science or related field, or equivalent practical experience
+
+Thanks & Regards
+
+Shivam Singh | Technical Recruiter | Diverse Team LLC |
+
+Email: shivam@diverseteam.com | Linkedln
+
+Office Address: 330 Washington St, Hoboken, NJ 07030, United States
+
+Web link: www.diverseteam.com

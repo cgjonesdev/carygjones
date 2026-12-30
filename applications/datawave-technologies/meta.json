@@ -1,0 +1,24 @@
+{
+  "company": "Datawave Technologies",
+  "client": null,
+  "role": "DevOps Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-26",
+  "updated": "2026-08-26",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize technical skills and project experience relevant to DevOps, highlighting cloud and infrastructure expertise.",
+  "notes": "The candidate has strong coding ability in Python, extensive experience with CI/CD tools like GitHub Actions and GitLab CI, proficiency in Docker and Kubernetes, advanced Linux skills, and experience with Infrastructure as Code using Terraform.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a039d0f0ebf1b3c",
+    "thread_id": "1a039d0f0ebf1b3c",
+    "subject": "DevOps Engineer at  (Remote) Position..",
+    "sender": "Arun <arun@datawavetechnologies.com>"
+  },
+  "recruiter_email": "arun@datawavetechnologies.com",
+  "recruiter_name": "Arun"
+}

@@ -1,0 +1,22 @@
+{
+  "company": "First American",
+  "client": null,
+  "role": "Full Stack Senior Software Engineer",
+  "location": "Santa Ana, CA (Remote)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-24",
+  "updated": "2026-08-24",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for a senior engineering role.",
+  "notes": "Specific mention of front-end technologies (e.g., React, Angular) not detailed in the resume.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4447588870/?trackingId=pzK7XfY9Cv%2BRFDg25YMjFw%3D%3D&refId=ux%2BgypFYSl1WvhLJHQjFPA%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4447588870",
+  "source_email": {
+    "message_id": "1a02fdddd724a0ce",
+    "thread_id": "1a02fdddd724a0ce",
+    "subject": "Full Stack Senior Software Engineer (Remote in CA) at First American",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "company": "Element",
+  "client": null,
+  "role": "Python Developer Contractor",
+  "location": "Hybrid onsite 3x a week in either Hopkins, MN or Owings Mills, MD",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-25",
+  "updated": "2026-09-25",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and professional palette that emphasizes clarity and readability, suitable for technical roles.",
+  "notes": "Cary has extensive Python experience and expertise in frameworks like Django, Flask, and FastAPI. While there is no specific experience with Salesforce-integrated applications, Cary's skills in microservices, REST APIs, and cloud platforms align well with the role.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0b506fb85e8512",
+    "thread_id": "1a0b506fb85e8512",
+    "subject": "Python Developer Contractor :: Hybrid onsite 3x a week",
+    "sender": "Kuldeep Sharma <kuldeepsharma@intone.com>"
+  },
+  "recruiter_email": "kuldeepsharma@intone.com",
+  "recruiter_name": "Kuldeep"
+}

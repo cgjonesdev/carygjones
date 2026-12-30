@@ -1,0 +1,24 @@
+{
+  "company": "GoGuardian",
+  "client": null,
+  "role": "Staff Engineer, Admin",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-03",
+  "updated": "2026-09-03",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean aesthetic, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Extensive experience in backend development with Python, which can be transferable to Golang. Strong cloud experience with AWS, including EC2 and RDS. Experience in full-stack development, including frontend technologies like React. No direct experience with Golang, which is a must-have skill for this role. Limited experience with Kafka or other Event Sourcing Systems, which is preferred.",
+  "apply_url": null,
+  "apply_method": "Email Rupanshu Thakur at rupanshu@apetan.com",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0638857ef0cc2c",
+    "thread_id": "1a0638857ef0cc2c",
+    "subject": "Staff Engineer, Admin (Remote)",
+    "sender": "Rupanshu Thakur <rupanshu@apetan.com>"
+  },
+  "recruiter_email": "rupanshu@apetan.com",
+  "recruiter_name": "Rupanshu"
+}

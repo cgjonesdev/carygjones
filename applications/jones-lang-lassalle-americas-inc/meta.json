@@ -1,0 +1,22 @@
+{
+  "company": "Jones Lang LaSalle Americas, Inc.",
+  "client": null,
+  "role": "AI Solutions Engineer Lead",
+  "location": "Anaheim, California, 92802",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-01",
+  "updated": "2026-09-01",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and achievements, making it easy for recruiters to scan for relevant information.",
+  "notes": "Candidate has extensive experience in AI and cloud infrastructure but lacks specific experience in real estate.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a05a7a3b8f19614",
+    "thread_id": "1a05a7a3b8f19614",
+    "subject": "*US AMR-Jones Lang LaSalle Americas, Inc. is hiring and more new AI OR ...",
+    "sender": "Amy at Adzuna <no-reply@adzuna.com>"
+  }
+}

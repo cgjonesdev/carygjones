@@ -1,0 +1,24 @@
+{
+  "company": "Arista Networks",
+  "client": null,
+  "role": "Full Stack Engineer (Manufacturing Test Infrastructure Engineer)",
+  "location": "Santa Clara, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-18",
+  "updated": "2026-11-18",
+  "salary": "$45/hour w2",
+  "styling_notes": "The resume design should maintain a professional and clean layout, emphasizing technical skills and relevant experience for the manufacturing test infrastructure role.",
+  "notes": "Strong match on Python, SQL, Linux, and troubleshooting skills. Needs to emphasize full stack development and automation experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1ef16191e0f5b5",
+    "thread_id": "1a1ef16191e0f5b5",
+    "subject": "Full Stack Engineer (Manufacturing Test Infrastructure Engineer) || Santa Clara, CA",
+    "sender": "Saurabh Gupta <saurabh.g@saxonglobal.com>"
+  },
+  "recruiter_email": "saurabh.g@saxonglobal.com",
+  "recruiter_name": "Saurabh"
+}

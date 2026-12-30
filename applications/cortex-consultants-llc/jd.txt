@@ -1,0 +1,56 @@
+Source: Cortex Consultants, LLC
+
+Full Stack Developer - CA
+
+Hello,
+
+Cortex has an exciting opportunity with one of our clients that matches your skill set. If you are available and interested, please contact me at your earliest convenience. This opportunity will move quick, so please reply immediately.
+
+Job Description:
+
+Full Stack Developer
+
+Cupertino, CA
+
+Long term contract
+
+Role Summary:
+We are looking for a skilled Full Stack Developer with experience in building and maintaining scalable web applications. The candidate should be comfortable working on both front-end and back-end technologies, databases, caching, and deployment pipelines.
+
+Key Skills:
+
+Back-End: Python (FastAPI, Flask, Django), REST/GraphQL APIs, Async & Task Queues (Celery, RQ)
+Front-End: JavaScript (ES6+), React/Next.js, Responsive Design, HTML5, CSS3
+Database: PostgreSQL (schema design, queries, migrations, optimization)
+Caching: Redis (caching, pub/sub, background tasks)
+CI/CD & DevOps: Git, Jenkins, Docker & Docker Compose, Kubernetes, Automated Build & Deployment Pipelines
+GenAI
+Familiarity with cloud platforms (AWS, GCP, Azure)
+Understanding of unit testing and best coding practices
+Experience working in Agile/Scrum environments
+
+Responsibilities:
+
+Develop and maintain responsive web applications.
+Build and maintain back-end services and APIs.
+Optimize database queries and schema design.
+Implement caching and background task processing.
+Collaborate on CI/CD pipelines and deployment processes.
+Ensure application performance, scalability, and code quality.
+
+If you are not interested in this position, but have a friend or colleague that may be interested, please refer them to us. We provide $500 referral bonus for successful hires!
+
+Sincere Warm Regards,
+
+Canada | USA
+
+Rasitha Begum
+
+Senior Technical Recruiter
+
+Cortex Consultants, LLC
+Direct: 862 246 6781
+
+rasitha.j@cortexconsultants.com
+www.cortexconsultants.com
+181, New Rd, Parsippany, NJ 07054

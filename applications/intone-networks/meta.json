@@ -1,0 +1,24 @@
+{
+  "company": "Intone Networks",
+  "client": null,
+  "role": "Software Quality Tooling & Dashboarding Engineer",
+  "location": "Remote (United States)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-24",
+  "updated": "2026-11-24",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize technical skills and project accomplishments relevant to software quality and automation.",
+  "notes": "Cary's experience with Python, data processing using pandas, and building internal tools aligns well with the job requirements. However, there is no specific mention of C/C++ tooling or safety-critical standards experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a20966f2469455f",
+    "thread_id": "1a20966f2469455f",
+    "subject": "Career Opportunity \u2013 Software Quality Tooling & Dashboarding Engineer (AD/ADAS Product Integrity) \u2013 Remote",
+    "sender": "Shammi Alam <shammi.alam@intone.com>"
+  },
+  "recruiter_email": "shammi.alam@intone.com",
+  "recruiter_name": "Shammi"
+}

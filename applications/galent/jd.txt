@@ -1,0 +1,46 @@
+Source: Galent
+
+Subject: Exciting Opportunity for Python Developer : Job Location: Chandler, AZ 85248- Onsite Mode
+
+Hello,
+
+This is Sai Rahm Koricherla from Galent. We have an immediate opportunity with one of our clients. Please find the job description below, and if you are interested, please forward your resume to Koricherla.sairahm@galent.com .
+
+Job Title: Python Developer
+Job Location: Chandler, AZ 85248- Onsite Mode
+Job Type: Contract
+Job Description:
+Must Have Skills
+Python
+React
+Fast API
+
+Nice to have skills
+Oracle
+PLSQL
+
+Detailed Job Description
+Technical Skills
+React JavaScript TypeScript HTMLCSS Python Fast API REST APIs Docker Kubernetes. PostgreSQL
+Git CICD Automated Testing API Security Logging Monitoring Cloud Native Development Strong Handson full stack software development experience.
+Strong experience with React and modern frontend development using JavaScript and or TypeScript.
+Strong experience developing backend applications and APIs using Python, preferably FastAPI.
+Experience designing and consuming RESTful APIs and working with JSONbased service integrations.
+Experience with Docker, Kubernetes, and cloudnative application deployment.
+Experience with databases PostgreSQL preferred and SQL, including database design, and integration with backend APIs.
+Understanding of authentication authorization, API security, error handling, logging, and application observability.
+Experience with automated testing, debugging, Gitbased development workflows, and CICD practices.
+Ability to work across frontend and backend codebases and take ownership of features end to end.
+
+Minimum years of experience
+5-8 years
+
+Top 3 responsibilities you would expect the Subcon to shoulder and execute
+Development
+Testing
+Support
+
+Thanks & Regards,
+Sai Rahm Koricherla | Executive Recruiter
+Koricherla.sairahm@galent.com | Direct:+1 732-503-8968
+Galent (Formerly Diamond Pick Inc.) | https://galent.com/

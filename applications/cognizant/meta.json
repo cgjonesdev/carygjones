@@ -1,0 +1,24 @@
+{
+  "company": "Cognizant",
+  "client": null,
+  "role": "Python Software Engineer",
+  "location": "Remote (With 80% Travel)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-05",
+  "updated": "2026-11-05",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing readability and organization, suitable for technical roles.",
+  "notes": "The candidate has extensive experience with Python and related frameworks, cloud services, and microservices. However, there is no specific mention of Kedro or Databricks experience. The candidate does not have a formal degree listed in computer science or related fields.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1a8870a06db29c",
+    "thread_id": "1a1a8870a06db29c",
+    "subject": "Python Software Engineer | Remote (With 80% Travel) | cognizant |",
+    "sender": "Rohit Sharma <rohit.sharma@apetan.com>"
+  },
+  "recruiter_email": "rohit.sharma@apetan.com",
+  "recruiter_name": "Rohit"
+}

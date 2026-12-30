@@ -1,0 +1,34 @@
+Source: Datafactz
+
+Subject: Opportunity with Direct Client - Full-Stack Development Lead – Django/Python - Northville, MI – On-site
+
+Hello,
+Greetings from Datafactz!!
+I hope you are doing great. Please find the below job description, and if you're interested in this position. Please share your updated resume at durga.sadaraboina@datafactz.com / call me at 248-270-3830. Role: Azure DevOps / Cloud Platform Engineer
+Full-Stack Development Lead – Django/Python
+Location: Northville, MI – On-site
+Employment Type: Full-time
+Experience: 10+ years
+
+We are looking for a highly experienced Full-Stack Development Lead to join our team full-time in Northville, MI. This is a hands-on technical leadership role for someone who can architect and build enterprise applications while leading development teams and owning end-to-end project delivery. The ideal candidate must have strong, recent Python/Django development experience and a proven background designing, developing, and deploying scalable web applications. The role requires a combination of hands-on engineering, solution architecture, team leadership, project delivery, and excellent client/stakeholder communication skills.
+
+Must Have:
+
+10+ years of software development experience with proven experience as a Technical Lead, Full-Stack Lead, or Application Development Lead.
+Strong, recent, hands-on Python and Django development experience – Django is mandatory.
+Strong understanding of Django architecture, Django REST Framework (DRF), REST APIs, authentication/authorization, ORM, and application security.
+Proven ability to lead and mentor development teams while remaining hands-on with architecture, coding, code reviews, troubleshooting, and technical decision-making.
+Experience owning end-to-end application delivery — requirements, architecture, technical planning, development, testing, deployment, production support, and release management.
+Strong experience with solution/system architecture, database design, SQL, API design, integration patterns, performance optimization, and scalable application design.
+Experience deploying and supporting enterprise applications in AWS and/or Azure, including applications serving thousands of users; AWS experience is strongly preferred.
+Excellent communication, stakeholder management, project management, and delivery ownership skills; must be comfortable working directly with clients/business teams and coordinating multiple development workstreams.
+
+Nice to Have: React/modern JavaScript front-end development, FastAPI, GenAI/AI-enabled application development, LLM/API integrations, RAG or AI agents, PostgreSQL/SQL Server, Docker/Kubernetes, CI/CD, microservices, AWS serverless/container services, Azure application services, and experience modernizing or architecting cloud-native enterprise applications.
+
+Work Arrangement: This is a full-time, on-site position in Northville, Michigan. Candidates must be able to work from the Northville office regularly.
+
+Thanks & Regards
+Durga S / Sr IT Recruiter
+Durga.sadaraboina@datafactz.com | www.datafactz.com
+(w): 248-270-3830
+Suite 285, 2260 Haggerty Rd, Northville, MI 48167

@@ -1,0 +1,20 @@
+Source: https://www.linkedin.com/comm/jobs/view/4458041164/?trackingId=zOMpe0rlG7Bb09h4kNpaxA%3D%3D&refId=1vi3hVq3vgQqU3y3NXzNhw%3D%3D
+
+Harbor Freight Tools is hiring a Sr. Software Engineer - Remote
+
+The Senior Software Engineer designs, develops, and maintains software applications. The ideal candidate will have a strong background in software engineering, particularly in developing API microservices and cloud infrastructure. Proficiency in Python and frameworks such as FastAPI and Django is highly desirable. Experience with remote work and collaboration in cross-functional teams is essential.
+
+Responsibilities:
+- Design and develop scalable software solutions.
+- Collaborate with cross-functional teams to define, design, and ship new features.
+- Maintain code quality, organization, and automation.
+- Ensure the performance, quality, and responsiveness of applications.
+
+Qualifications:
+- Bachelor's degree in Computer Science or related field.
+- 5+ years of experience in software engineering.
+- Proficiency in Python, FastAPI, and Django.
+- Experience with cloud platforms such as AWS or GCP.
+- Strong understanding of RESTful APIs and microservices architecture.
+- Excellent problem-solving skills and attention to detail.
+- Strong communication skills and ability to work in a team-oriented environment.

@@ -1,0 +1,22 @@
+{
+  "company": "Freeform",
+  "client": null,
+  "role": "Principal Software Engineer",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-21",
+  "updated": "2026-09-21",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to highlight technical skills and achievements, ensuring clarity and professionalism.",
+  "notes": "Over 15 years of experience in software engineering with expertise in API microservices and cloud architecture. Proven leadership as a Scrum Master and technical lead. Strong background in Python frameworks like FastAPI and Django.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4415121506/?trackingId=oeRL27Sc7ZR1ug5JiKRoXw%3D%3D&refId=s6qUe3b4uj9BUrQWmDZufw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4415121506",
+  "source_email": {
+    "message_id": "1a0bfa21099092ec",
+    "thread_id": "1a0bfa21099092ec",
+    "subject": "Freeform is hiring a Principal Software Engineer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

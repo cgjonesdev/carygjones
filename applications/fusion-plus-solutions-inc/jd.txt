@@ -1,0 +1,105 @@
+Source: Fusion Plus Solutions Inc
+
+Subject: ***Senior Full Stack Engineer (React + Python + Streamlit) - Hybrid in Glendale/Santa Monica, CA*** - Direct W2 Employment
+
+Hi,
+
+I hope you’re doing well
+
+If you’re interested please let me know?
+
+NOTE: Employment Type - Direct W2 Employment
+
+Please note – They will be Ropes/Glider video technical assessment prior to the submission. Please let us know only if you are willing to take it. So we can take it forward
+
+Title: Senior Software Engineer
+Openings: 2
+Sub spots : unlimited
+Location(s) Glendale OR Santa Monica (Hybrid, 4 days onsite; 1 day remote)
+Duration: 1.5 yrs - 10/29/2026 to 4/29/2028
+
+Job Description:
+Market Title: Full Stack Engineer
+SUMMARY
+The Direct to Consumer Data & Analytics organization is seeking a Sr. Software Engineer who will be an exceptional addition to our Data Science - Segmentation team. As a Sr. Software Engineer, you will bridge the gap between complex data science models and actionable product interfaces. This role would focus on Engineering, spanning front-end and back-end development of full-stack applications that streamline strategic decision support, content portfolio management, merchandising, acquisition & licensing, release strategy optimization, and churn & subscriber health. The right person for this role has exceptional app development skills, thrives in a fast-paced environment, loves problem-solving, is a strong communicator, and is passionate about television and film. We are searching for someone who gains personal satisfaction from utilizing data to drive business decisions and is eager to learn.
+
+WHAT YOU’LL DO
+Build, enhance, and maintain access-managed, stakeholder-facing applications for data-driven content strategy investment and other business use cases, with hands-on front-end work in React and JavaScript to extend and refine our Streamlit apps.
+Design, develop, and maintain scalable backend services, APIs, and data pipelines on AWS and Databricks that power stakeholder-facing applications and analytical workflows.
+Work with Data Scientists to productionalize and scale machine learning algorithms, ensuring seamless integration and high-performance execution to inform global content investment and business strategy.
+Streamline and maintain a robust data ingestion pipeline to process large-scale, high-dimensionality data.
+Develop secure, reliable, and maintainable backend services with automated testing, monitoring, and CI/CD practices.
+Join stakeholder calls to understand use cases and workflows, then prototype APIs and UIs that close the gap between our models and the applications stakeholders use.
+Support complex projects, workstreams, and new initiatives & capabilities. This includes scoping out the breadth & depth of a project, helping manage the time & resources available, adapting plans to meet evolving needs and operational challenges, and representing the product with business partners and executive leadership.
+Effectively communicate actionable results through compelling data storytelling across the organization.
+
+WHAT TO BRING
+Bachelor’s degree in Computer Science, Engineering, or a related quantitative field.
+5+ years of software engineering experience building modern web-based, full-stack applications with a focus on usability, performance, and maintainability.
+Strong proficiency in React (or other similar frameworks), with experience owning access-controlled, production apps end-to-end, including building, responsive, data-driven interfaces.
+Experience developing backend services and APIs using TypeScript or Python web frameworks (e.g., FastAPI, Flask, Django), with a track record of designing modular, reusable APIs.
+Experience querying and working with cloud-hosted relational databases using SQL.
+Proven experience deploying and maintaining backend applications on AWS (e.g., EC2, ECS, S3) using CI workflows (e.g., GitHub Actions, GitLab CI, Jenkins) and containerization/orchestration tools (e.g., Docker, Kubernetes)
+Demonstrated ability to work independently and apply creativity in solving open-ended problems.
+Outstanding data storytelling skills through verbal, written, and visual communication.
+
+NICE-TO-HAVES
+Master of Science degree in Data Science, Engineering, Mathematics, Statistics, Operations Research, Computer Science, Applied Economics, or a related quantitative field.
+Familiarity with developing or customizing Streamlit applications (e.g., custom components).
+Familiarity engineering, deploying, and maintaining data solutions using technologies like Databricks and S3
+Familiarity with data exploration and data visualization tools such as Looker, Tableau, or JupyterLab/Notebook.
+A passion for media and entertainment.
+
+Job Title : Full Stack Engineer (2 Openings)
+
+Intake Date: 10/29/2027
+Tell me what this person will be doing day to day? What does a typical day look like?
+Hiring Manager explained that her team primarily works in machine learning, statistical modeling, AI/LLM models, Python, and related data-science capabilities. The team is packaging outputs from those models into applications that stakeholders can use, creating the need for dedicated web-development expertise.
+
+The intent is for the contractors to:
+
+help establish the team's web-development capability;
+help build the initial application;
+improve the front-end and back-end implementation
+
+Based on the job description, tell me what the top 5 must have skills needed for this role?
+
+Python and SQL experience
+React/Typescript experience
+Understanding of ML to work with the underlying data and models
+Python/Streamlit experience
+
+What are the nice-to-have skill sets needed?
+
+TypeScript should accompany React as a preferred skill
+Media & Entertainment experience
+
+What is the interview process?
+2-4 rounds
+
+Additional Information
+Required Education: Bachelor’s degree in Computer Science, Engineering, or a related quantitative field.
+
+Should you be interested, please send me a copy of your resume in word format along with the following details ASAP.
+
+Full Name:
+Current Location:
+Hourly rate on W2:
+Work Authorization:
+Earliest Available date to start:
+Date and times available to interview:
+Two Professional References:(Preferably Supervisory references):
+
+Divya.P
+
+Business Development Executive
+
+Fusion Plus Solutions Inc
+
+Ph: 848-850-1024
+
+Email: divya.p@fusionplusinc.com
+
+https://www.fusionplusinc.com/
+
+Disclaimer: We respect your online privacy. If you would like to be removed from our mailing list please reply with "Remove" in the subject and we will comply immediately. We apologize for any inconvenience caused. Please let us know if you have more than one domain. The material in this e-mail is intended only for the use of the individual to whom it is addressed and may contain information that is confidential, privileged, and exempt from disclosure under applicable law. If you are not the intended recipient, be advised that the unauthorized use, disclosure, copying, distribution, or the taking of any action in reliance on this information is strictly prohibited. We are an equal opportunity employer with a diverse workforce.

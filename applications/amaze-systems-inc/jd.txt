@@ -1,0 +1,26 @@
+Source: Amaze Systems Inc.
+
+Title: Networking - Sr Engineer (Control Plane API)
+Location: Remote
+Contract: 12+ months
+
+Job Description:
+
+- Good fundamental understanding of using Cloud Services: Identity & Access Management, Observability, Virtual Private Cloud, IPAM and Billing
+- Fluent knowledge about the fundamentals of internet technology: TCP/IP, both flavours (IPv4/DHCP / IPv6,DHCPv6), DNS/rDNS, HTTP, BGP, ICMP.
+- Python / Flask / SqlAlchemy / MySQL / Redis / Celery stack experience.
+- Comfort in either working with or quickly learning about Grafana / Loki / Victoria Metrics, Salt, OTEL.
+- Have solid skills in designing, implementing, testing and troubleshooting distributed systems.
+- Be comfortable with working on numerous workstreams as required
+- Positive view on using AI (Copilot, Claude, Gemini) as a means to help supplement SDLC to ensure higher quality software shipped on schedule.
+
+Job Responsibilities:
+
+- Can work productively in an unfamiliar codebase with partial documentation, and asks good questions instead of waiting for perfect specs.
+- Comfortable with shifting scope: can re-plan quickly when priorities change without losing momentum or morale.
+- Communicates progress, blockers and risks early and in writing (async status updates, clear PR descriptions, decision notes).
+- Up-to-date source of truth documentation, consistent README, well documented tickets and PR descriptions are required for this role.
+
+Education:
+
+- Bachelor's or Master’s degree in Computer Science, Computer or Electrical Engineering, Mathematics, or a related field.

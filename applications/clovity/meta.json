@@ -1,0 +1,24 @@
+{
+  "company": "Clovity",
+  "client": null,
+  "role": "Senior Python Fullstack Developer",
+  "location": "Hartford, CT / Jersey City, NJ / Plano, TX / Austin, TX",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-06",
+  "updated": "2026-10-06",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and accomplishments effectively.",
+  "notes": "The role requires experience with Neo4j and React, which are not explicitly mentioned in the resume. However, Cary's extensive experience with Python, cloud platforms, and AI integration aligns well with the job requirements.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a10d74cbf640e46",
+    "thread_id": "1a10d74cbf640e46",
+    "subject": "Excellent Opportunity || Senior Python Fullstack Developer (Enterprise AI Platform) at Hartford, CT/ Jersey, NJ/ Plano, TX/ Austin, TX || W2",
+    "sender": "Anil Kumar <anilk@clovity.com>"
+  },
+  "recruiter_email": "anilk@clovity.com",
+  "recruiter_name": "Anil"
+}

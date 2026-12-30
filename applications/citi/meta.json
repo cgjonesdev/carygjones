@@ -1,0 +1,24 @@
+{
+  "company": "Citi",
+  "client": null,
+  "role": "Senior Software Engineer (Java/Python)",
+  "location": "New York, United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-30",
+  "updated": "2026-09-30",
+  "salary": "USD 121,200 - 181,800/yr",
+  "styling_notes": "The resume design should emphasize technical skills and relevant experience in financial services, using a clean and professional layout.",
+  "notes": "Focus on Python and Java expertise, cloud infrastructure, and financial services experience.",
+  "apply_url": "https://haystack.cv/go?j=59b014e5-7569-4109-8b15-64ffa96f063a&s=searches-email&sub=7260a8f9-0dc6-4c60-b170-a9e7f965c844&u=https%3A%2F%2Fclick.appcast.io%2Ft%2FHKMz5Rk9n5kzVQtKHjeELREJ_OK1HVS57c0ByJ35TuCjZLMJjLyFPWaAeSXkX64y&t=Senior%20Software%20Engineer%20(Java%2FPython)%20-%20Citi&c=Citi",
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0f1b29aca1da5a",
+    "thread_id": "1a0f1b29aca1da5a",
+    "subject": "Citi is hiring - USD 142,320 - 213,480/yr",
+    "sender": "Haystack Jobs <alerts@alerts.haystack.cv>"
+  },
+  "recruiter_email": "alerts@alerts.haystack.cv",
+  "recruiter_name": "Haystack"
+}
