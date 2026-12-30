@@ -1,0 +1,27 @@
+Source: LinkedIn
+
+Full Stack Senior Software Engineer (Remote in CA)
+First American
+Santa Ana, CA
+
+This company is actively hiring
+
+Join a team that puts its People First! As a Full Stack Senior Software Engineer, you will be responsible for designing, developing, and maintaining scalable software solutions. You will work with cross-functional teams to deliver high-quality products and ensure the seamless integration of applications across the stack. The ideal candidate will have extensive experience in full-stack development, proficiency in Python and frameworks like FastAPI and Django, and a strong background in cloud services and microservices architecture. Experience with Agile methodologies and cross-functional team collaboration is essential.
+
+Responsibilities:
+- Design and develop scalable software solutions
+- Collaborate with cross-functional teams to deliver high-quality products
+- Ensure seamless integration of applications across the stack
+- Maintain and improve existing software applications
+- Participate in Agile ceremonies and contribute to continuous improvement initiatives
+
+Qualifications:
+- Extensive experience in software engineering with a focus on full-stack development
+- Proficient in Python and frameworks like FastAPI and Django
+- Strong background in cloud services (AWS, GCP) and microservices architecture
+- Experience with Agile methodologies and cross-functional team collaboration
+- Familiarity with front-end technologies such as React or Angular is a plus
+
+Apply here: https://www.linkedin.com/comm/jobs/view/4447588870/?trackingId=pzK7XfY9Cv%2BRFDg25YMjFw%3D%3D&refId=ux%2BgypFYSl1WvhLJHQjFPA%3D%3D
+
+Salary: $118K-$154K / year

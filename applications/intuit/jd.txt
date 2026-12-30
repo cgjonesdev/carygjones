@@ -1,0 +1,262 @@
+Subject: Intuit Developer News: November 2026
+
+"Intuit QuickBooks logo" View on web
+
+NOVEMBER 2026
+Intuit App Partner News
+
+"Team meeting around a table"
+
+Developer Community
+
+"Two colleagues reviewing details at a laptop"
+
+Developer Programs
+Intuit Developer Terms of Service update
+On November 12, 2026 we updated the Intuit Developer Terms of Service to better protect Intuit customer data. The updated Terms of Service prohibit using Intuit customer data to train, fine-tune, improve, or develop AI or machine learning models. This applies whether the model is yours or a third party’s, and whether or not the data is anonymized. The terms also set new data handling obligations for developers who access customer data. In addition, you must now access customer data through your own registered app rather than a customer’s own login credentials or tokens.
+
+This applies to all developers with access to QuickBooks Online APIs, with no exceptions for existing integrations, and takes effect on a forward-looking basis. Continued use of QuickBooks Online APIs constitutes acceptance.
+
+Review the updated terms and FAQs in the Developer Portal
+
+Developer Programs
+Net Terms available for Gold and Platinum partners.
+Apply now!
+As a US-based Gold or Platinum Tier partner, you can apply for Net 30-day payment terms on your monthly Intuit App Partner Program invoices, giving you more flexibility and control over your payment timing.
+
+Apply directly through your Intuit Developer Portal Workspaces under Billing and subscriptions. There's no sales call, no manual paperwork, and no changes to your existing billing setup. A third-party credit assessment is completed as part of the process, and if approved, Net Terms will apply to all future invoices. Pay via credit card, ACH, or wire transfer through our secure payment portal within the approved 30-day window.
+Available to US-based Gold and Platinum partners only.
+Requires credit approval.
+
+"Advisor and client reviewing a laptop together"
+
+Apply for Net Terms in the Developer Portal
+
+Reaching Your Audience
+"Two colleagues exploring apps on a laptop"
+
+Developer Forums
+The Black Friday sale is live
+Your clients are already shopping for deals this time of year. Join the Intuit Product Referrals program, share your link, and earn up to $300 for every qualified customer who subscribes to QuickBooks Online. For a limited time, they get 70% off QuickBooks Online for three months, applied automatically. The Black Friday sale ends November 29, so there's never been a better time to share.
+Limited time only. Terms and conditions apply.
+
+Start earning now
+
+QuickBooks App Store
+See the newest apps in the QuickBooks App Store
+There are 47 new reasons to love the QuickBooks App Store! Each new app added to our global marketplace extends the capabilities of QuickBooks for small and mid-market businesses. This quarter’s additions span everything from AI-powered AP/AR automation and construction job costing to sales tax compliance, POS checkout, and manufacturing inventory.
+
+Learn more
+
+Start earning now
+
+Learn more
+
+Developer Tools
+
+"Developer working at a desktop monitor"
+
+Developer Portal
+Build the whole workflow faster, not one endpoint at a time
+The Solution Center is live on the Intuit Developer Portal. Ten solution accelerators walk you through complete QuickBooks Online workflows — receivables, payables, expenses, sales tax, and more. Each solution accelerator gives you a guided path, ready-to-use code samples, and sandbox testing. They follow Intuit platform best practices throughout the build to help you accelerate your development.
+
+Learn more
+
+Developer portal | Intuit developer blog | Contact support
+
+Unsubscribe
+Intuit respects your privacy. To learn more, read our Privacy Statement . If you receive a suspicious email, please Report it . Visit Security to find out more.
+
+© 2026 Intuit Inc., All rights reserved. Trademarks .
+
+"Intuit, TurboTax, Credit Karma, QuickBooks, Mailchimp"
+
+96
+
+Intuit QuickBooks | Developer Newsletter November 2026
+
+/* Linked Styles */
+body {
+padding: 0 !important;
+margin: 0 !important;
+display: block !important;
+min-width: 100% !important;
+width: 100% !important;
+background: #F0F4F6;
+-webkit-text-size-adjust: none;
+}
+a {
+color: #236CFF;
+text-decoration: underline;
+}
+p {
+padding: 0 !important;
+margin: 0 !important
+}
+img {
+-ms-interpolation-mode: bicubic;
+}
+.mcnPreviewText {
+display: none !important;
+}
+
+/* Mobile styles */
+.mobile-shell {
+width: 100% !important;
+min-width: 100% !important;
+}
+.container {
+padding: 10px 10px 10px 10px !important;
+}
+.td {
+width: 100% !important;
+min-width: 100% !important;
+}
+.p40 {
+padding: 20px !important;
+}
+.p40-10 {
+padding: 20px 10px !important;
+}
+.p40-20 {
+padding: 0px 20px 20px 20px !important;
+}
+.p30-15 {
+padding: 30px 15px !important;
+}
+.m-left {
+text-align: left !important;
+}
+.m-center {
+text-align: center !important;
+}
+
+/* FIX: all fluid images stretch full width */
+.fluid-img img {
+width: 100% !important;
+max-width: 100% !important;
+height: auto !important;
+display: block !important;
+}
+
+/* Stack columns vertically */
+td.column,
+td.column-top,
+td.column-dir,
+td.column-dir-top {
+display: block !important;
+width: 100% !important;
+text-align: left !important;
+padding-left: 0 !important;
+padding-right: 0 !important;
+}
+th.column,
+th.column-top,
+th.column-dir,
+th.column-dir-top {
+display: block !important;
+width: 100% !important;
+text-align: left !important;
+padding-left: 0 !important;
+padding-right: 0 !important;
+}
+/* Hide spacer columns */
+td.column-empty,
+th.column-empty {
+display: none !important;
+width: 0 !important;
+height: 0 !important;
+font-size: 0 !important;
+line-height: 0 !important;
+}
+/* Reaching Your Audience cards */
+/* Adjust button text */
+.btn td {
+display: block !important;
+text-align: center !important;
+}
+
+/* Section 1 images (article-lg-1, article-lg-3) */
+.sec1-img img {
+width: 100% !important;
+max-width: 100% !important;
+height: auto !important;
+display: block !important;
+}
+/* Section 1 text block */
+.sec1-text {
+display: block !important;
+width: 100% !important;
+padding-left: 0 !important;
+padding-right: 0 !important;
+}
+
+/* Space between a stacked image and the eyebrow below it */
+td.m-img-gap {
+padding-bottom: 20px !important;
+}
+
+.mobile-hide,
+.m-hide {
+display: none !important;
+width: 0 !important;
+height: 0 !important;
+overflow: hidden !important;
+max-height: 0 !important;
+line-height: 0 !important;
+}
+}
+
+@font-face { font-family:'Tally'; src:url('fonts/INTUIT_FONT_Tally-Regular.otf') format('opentype'), url('fonts/INTUIT_FONT_Tally-Regular.ttf') format('truetype'); font-weight:400; font-style:normal; }
+@font-face { font-family:'Tally Display'; src:url('fonts/INTUIT_FONT_TallyDisplay-Medium.otf') format('opentype'), url('fonts/INTUIT_FONT_TallyDisplay-Medium.ttf') format('truetype'); font-weight:400; font-style:normal; }
+
+The latest platform news and updates for QuickBooks developers
+
+View on web
+
+NOVEMBER 2026
+Intuit App Partner News
+
+Developer Community
+
+Developer Programs
+
+Intuit Developer Terms of Service update
+
+On November 12, 2026 we updated the Intuit Developer Terms of Service to better protect Intuit customer data. The updated Terms of Service prohibit using Intuit customer data to train, fine-tune, improve, or develop AI or machine learning models. This applies whether the model is yours or a third party’s, and whether or not the data is anonymized. The terms also set new data handling obligations for developers who access customer data. In addition, you must now access customer data through your own registered app rather than a customer’s own login credentials or tokens.
+
+This applies to all developers with access to QuickBooks Online APIs, with no exceptions for existing integrations, and takes effect on a forward-looking basis. Continued use of QuickBooks Online APIs constitutes acceptance.
+
+Review the updated terms and FAQs in the Developer Portal
+
+Developer Programs
+
+Net Terms available for Gold and Platinum partners. Apply now!
+
+As a US-based Gold or Platinum Tier partner, you can apply for Net 30-day payment terms on your monthly Intuit App Partner Program invoices, giving you more flexibility and control over your payment timing.
+
+Apply directly through your Intuit Developer Portal Workspaces under Billing and subscriptions. There's no sales call, no manual paperwork, and no changes to your existing billing setup. A third-party credit assessment is completed as part of the process, and if approved, Net Terms will apply to all future invoices. Pay via credit card, ACH, or wire transfer through our secure payment portal within the approved 30-day window.
+
+Available to US-based Gold and Platinum partners only. Requires credit approval.
+
+Apply for Net Terms in the Developer Portal
+
+Reaching Your Audience Developer Forums The Black Friday sale is live Your clients are already shopping for deals this time of year. Join the Intuit Product Referrals program, share your link, and earn up to $300 for every qualified customer who subscribes to QuickBooks Online. For a limited time, they get 70% off QuickBooks Online for three months, applied automatically. The Black Friday sale ends November 29, so there's never been a better time to share. Limited time only. Terms and conditions apply. Start earning now QuickBooks App Store See the newest apps in the QuickBooks App Store There are 47 new reasons to love the QuickBooks App Store! Each new app added to our global marketplace extends the capabilities of QuickBooks for small and mid-market businesses. This quarter’s additions span everything from AI-powered AP/AR automation and construction job costing to sales tax compliance, POS checkout, and manufacturing inventory. Learn more Start earning now Learn more
+
+Developer Tools
+
+Developer Portal
+
+Build the whole workflow faster, not one endpoint at a time
+
+The Solution Center is live on the Intuit Developer Portal. Ten solution accelerators walk you through complete QuickBooks Online workflows — receivables, payables, expenses, sales tax, and more. Each solution accelerator gives you a guided path, ready-to-use code samples, and sandbox testing. They follow Intuit platform best practices throughout the build to help you accelerate your development.
+
+Learn more
+
+Developer portal | Intuit developer blog | Contact support
+
+Unsubscribe
+
+Intuit respects your privacy. To learn more, read our Privacy Statement .
+If you receive a suspicious email, please Report it . Visit Security to find out more.
+© 2026 Intuit Inc., All rights reserved. Trademarks .

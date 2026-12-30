@@ -1,0 +1,22 @@
+{
+  "company": "Included Health",
+  "client": null,
+  "role": "Senior Software Engineer, Backend",
+  "location": "United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-07",
+  "updated": "2026-09-07",
+  "salary": null,
+  "styling_notes": "The resume design utilizes a clean and professional palette to highlight technical skills and accomplishments effectively.",
+  "notes": "Extensive experience in backend development and cloud architecture, proficient in Python and frameworks like FastAPI and Django, strong background in healthcare technology and compliance.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4305253048/?trackingId=D8eWiR%2FdRNu5DInE%2BACDFA%3D%3D&refId=h8JMak6LQW%2BO%2Fzu1iCd2ug%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4305253048",
+  "source_email": {
+    "message_id": "1a07af7fc8100afc",
+    "thread_id": "1a07af7fc8100afc",
+    "subject": "New jobs similar to Senior Backend Engineer at Instrumentl",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

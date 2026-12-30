@@ -1,0 +1,21 @@
+Source: https://www.linkedin.com/comm/jobs/view/4442182789/?trackingId=qZcgQVTtg3zkRViRnS2zRQ%3D%3D&refId=YacIboY8fJ5%2BZfuMZxRlcw%3D%3D
+
+Lab37 Staff Software Engineer: Who We Are
+Lab37 Robotics, is a technology company focused on developing innovative solutions in robotics and AI. We are seeking a Staff Software Engineer to lead our engineering team in Los Angeles, CA. The ideal candidate will have extensive experience in software engineering, particularly in AI and cloud architecture, and will be responsible for designing, developing, and deploying scalable software solutions. Experience in robotics or gaming is a plus.
+
+Responsibilities:
+- Lead and mentor a team of software engineers
+- Design and implement scalable software systems
+- Collaborate with cross-functional teams to define, design, and ship new features
+- Ensure the performance, quality, and responsiveness of applications
+- Identify and correct bottlenecks and fix bugs
+- Help maintain code quality, organization, and automation
+
+Qualifications:
+- Bachelor's degree in Computer Science or related field
+- 10+ years of software engineering experience
+- Proficient in Python and frameworks such as FastAPI, Django, and Flask
+- Strong experience with microservices architecture and cloud infrastructure (AWS, GCP)
+- Experience with AI and machine learning technologies
+- Excellent leadership and communication skills
+- Experience in robotics or gaming is a plus

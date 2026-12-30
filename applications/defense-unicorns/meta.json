@@ -1,0 +1,24 @@
+{
+  "company": "Defense Unicorns",
+  "client": null,
+  "role": "Software Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-12",
+  "updated": "2026-11-12",
+  "salary": "$123k\u2013$166k",
+  "styling_notes": "The resume design utilizes a clean and professional palette, emphasizing clarity and readability to highlight technical skills and accomplishments.",
+  "notes": "The role involves moving the US military from legacy systems to cloud-native platforms using UDS and Zarf. Cary's experience in cloud-native platforms, microservices, and regulated environments aligns well, though there is no direct experience with UDS, Zarf, or military projects.",
+  "apply_url": "https://hackajob.com/sso/candidate/17132ff0a150d5b5947a2d8c2d6069e5cce69e8f?redirect_to=https%3A%2F%2Fuser.hackajob.com%2F%3Futm_source%3Descalation_flow%26utm_medium%3Demail%26utm_campaign%3Ddu_otm%26utm_content%3Demail",
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a16645bfaefe63f",
+    "thread_id": "1a16645bfaefe63f",
+    "subject": "You've matched with a role at Defense Unicorns",
+    "sender": "Phil Kell <phil@hackajob.com>"
+  },
+  "recruiter_email": "phil@hackajob.com",
+  "recruiter_name": "Phil"
+}

@@ -1,0 +1,24 @@
+{
+  "company": "IMCS Group Inc.",
+  "client": null,
+  "role": "Software Development Engineer",
+  "location": "Redmond, Washington",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-02",
+  "updated": "2026-10-02",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Cary has strong proficiency in Python and Java, extensive experience with Linux-based development environments, and hands-on experience with shell scripting, which aligns well with the job requirements. However, there is no specific experience mentioned with embedded systems development, C++ or Rust programming languages, or OTA update systems.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0f8c4cb746153b",
+    "thread_id": "1a0f8c4cb746153b",
+    "subject": "Software Development Engineer - Redmond, Washington",
+    "sender": "Vipul Kumar <xvv-od8-3qy@user.dice.com>"
+  },
+  "recruiter_email": "xvv-od8-3qy@user.dice.com",
+  "recruiter_name": "Vipul"
+}

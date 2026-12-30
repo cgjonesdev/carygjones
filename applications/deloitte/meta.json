@@ -1,0 +1,22 @@
+{
+  "company": "Deloitte",
+  "client": null,
+  "role": "Software Engineering Consultant",
+  "location": "United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-18",
+  "updated": "2026-11-18",
+  "salary": "$175K/yr+",
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for consulting roles.",
+  "notes": "Extensive experience in software engineering and consulting. Strong background in cloud architecture and microservices. Proven leadership and team collaboration skills. Specific experience with Deloitte's consulting methodologies not mentioned. No direct mention of experience in specific industries Deloitte serves.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/search/?keywords=Software+Engineering+Consultant&geoId=90000049&f_C=1038",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1ec0a69eff4193",
+    "thread_id": "1a1ec0a69eff4193",
+    "subject": "Software Engineering Consultant insights: $175K/yr+ salary at 123 job openings",
+    "sender": "LinkedIn <messages-noreply@linkedin.com>"
+  }
+}

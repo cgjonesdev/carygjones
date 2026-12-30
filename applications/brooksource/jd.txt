@@ -1,0 +1,25 @@
+Source: Brooksource
+
+Software Engineer
+
+$84K-$103K / yr. (est.)
+
+Full-Time • Remote • Remarkable Professional Growth • Positive Culture & Values
+
+Brooksource is hiring for a Software Engineer. The position offers a competitive salary range and the opportunity for professional growth in a positive work culture. The role is fully remote, allowing for flexibility and work-life balance. Ideal candidates will have a strong background in software engineering, particularly in developing and maintaining cloud-based applications. Experience with Agile methodologies and a collaborative approach to working with teams is essential.
+
+Key Responsibilities:
+- Develop, test, and maintain software applications and systems
+- Collaborate with cross-functional teams to define, design, and ship new features
+- Ensure the performance, quality, and responsiveness of applications
+- Identify and correct bottlenecks and fix bugs
+- Help maintain code quality, organization, and automation
+
+Qualifications:
+- Proven experience as a Software Engineer
+- Strong knowledge of cloud infrastructure and API microservices
+- Proficiency in Python and frameworks such as FastAPI, Django, and Flask
+- Experience with Agile methodologies and Scrum leadership
+- Excellent problem-solving skills and attention to detail
+
+This role provides a unique opportunity to work in a dynamic environment with a focus on innovation and continuous improvement.

@@ -1,0 +1,15 @@
+Subject: Re: Developer III Position Application
+
+Dear Hiring Manager,
+
+I hope this message finds you well. I am writing to express my interest in the Developer III position at IEHP in Rancho Cucamonga, CA, as advertised. With over 15 years of experience in software development, particularly in cloud architecture and the healthcare domain, I am eager to bring my expertise to your team.
+
+I have a proven track record of developing scalable microservices and HIPAA-compliant applications using Python, FastAPI, and Django. I am confident that my skills in API development and cloud technologies will be a valuable asset to IEHP.
+
+Thank you for considering my application. I look forward to the opportunity to discuss how I can contribute to your team.
+
+Best regards,
+
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com

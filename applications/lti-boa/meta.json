@@ -1,0 +1,24 @@
+{
+  "company": "LTI \u2013 BOA",
+  "client": null,
+  "role": "Senior Python Developer",
+  "location": "Dallas, TX",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-17",
+  "updated": "2026-11-17",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and experience effectively.",
+  "notes": "Cary has over 15 years of experience, which exceeds the requirement. The resume should emphasize Python, Django, Flask, FastAPI, REST API, SQL, and cloud deployment skills.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1e5a0b278a28bb",
+    "thread_id": "1a1e5a0b278a28bb",
+    "subject": "Job Hiring PYTHON DEVELOPER on Dallas, TX",
+    "sender": "Deepak Chaudhary <deepak.chaudhary@okayainc.com>"
+  },
+  "recruiter_email": "deepak.chaudhary@okayainc.com",
+  "recruiter_name": "Deepak"
+}

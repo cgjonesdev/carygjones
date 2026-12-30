@@ -1,0 +1,24 @@
+{
+  "company": "iTech US, Inc.",
+  "client": null,
+  "role": "Senior Python Web Developer",
+  "location": "Warren, NJ - Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-16",
+  "updated": "2026-09-16",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing key skills and experiences relevant to the role.",
+  "notes": "Cary has strong experience with Python web application development and frameworks like Flask, FastAPI, and Django, which aligns well with the job requirements. However, there is no specific mention of experience with Databricks or Azure, which are preferred qualifications.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a086eb6ca27e0c6",
+    "thread_id": "1a086eb6ca27e0c6",
+    "subject": "Only W2---Senior Python Web Developer :: Remote",
+    "sender": "Pradeep Kumar <pradeep.k@itech-us.com>"
+  },
+  "recruiter_email": "pradeep.k@itech-us.com",
+  "recruiter_name": "Pradeep"
+}

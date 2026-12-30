@@ -1,0 +1,39 @@
+Source: SearchPros Staffing
+
+Position: System Engineer
+Location: Valencia, CA
+Pay: $78.75/Hour
+REQ #: 19738-1
+Overview:
+
+Onsite- Valencia, CA
+Job Purpose
+Develops software systems, applications, firmware, and/or provides software systems testing and validation in support of R&D and/or Manufacturing Process Engineering. Responsible for analyzing, designing, programming, debugging, and modification of local, network/internet-related computer programs for commercial or end user applications (i.e. materials management, financial management, HRIS, or desktop applications products). May interface with users to define system requirements and/or necessary modifications. Responsible for developing, applying and maintaining quality standards for software products.
+
+Key Responsibilities
+1. Designs, develops, debugs, modifies, tests software programs by using current programming languages, methodologies and technologies.
+2. Documents software development and/or test development by writing documents, reports, memos, change requests. Methods used are determined by approved procedures and standards.
+3. Tracks software development effort by creating and maintaining records in the approved tracking management tool.
+4. Analyzes, evaluates, verifies requirements, software and systems by using software engineering practices.
+5. Investigates, researches, selects software designs, operating systems and/or practices.
+6. Continuously improves process and work methodologies by interfacing with peers/cross-functional groups and analyzing activities to improve workflow and work processes.
+
+Quality Systems Duties and Responsibilities:
+Build Quality into all aspects of their work by maintaining compliance to all quality requirements.
+
+Required Skills/Experience/Education:
+5 - 8 Years with BS, 3 - 6 Years with MS, 0 - 3 Years with PhD
+*Bachelors/Masters degree in electrical engineering or computer science
+*Expertise in Python,
+*System and SW testing experience,
+*1+ years of leadership experience in running project,
+*FDA/complaint documentation understanding,
+*BLE and Wi-Fi testing experience,
+*Experience with Statistical Analysis
+*Experience with cross functional collaboration.
+
+Preferred qualification:
+*Medical Device experience Highly Preferred
+
+Ability to pass Background, Drug Screen and if applicable Medical (i.e. Vision, Hearing, or Physical) if Required by Client.
+Medical, dental, vision, ancillary coverage and 401k benefits are available.

@@ -1,0 +1,24 @@
+{
+  "company": "Lawrence Livermore National Lab",
+  "client": null,
+  "role": "Senior Cloud Engineer",
+  "location": "Livermore, CA (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-17",
+  "updated": "2026-11-17",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize cloud engineering skills and experience in regulated environments, using a clean and professional palette.",
+  "notes": "Cary Jones does not currently have the required security clearance.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1e6065483819fe",
+    "thread_id": "1a1e6065483819fe",
+    "subject": "Job Senior Cloud Engineer is shared with you",
+    "sender": "Dice Recruiter <15q-k68-2ba@user.dice.com>"
+  },
+  "recruiter_email": "15q-k68-2ba@user.dice.com",
+  "recruiter_name": "Dice"
+}

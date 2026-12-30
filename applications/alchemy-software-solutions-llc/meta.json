@@ -1,0 +1,23 @@
+{
+  "company": "Alchemy Software Solutions LLC",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-23",
+  "updated": "2026-11-23",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing key skills and experiences relevant to the Python Developer role.",
+  "notes": "The role aligns well with Cary's extensive experience in Python development and cloud infrastructure, but lacks specific mention of proprietary technologies.",
+  "apply_url": null,
+  "apply_method": "Email",
+  "source_email": {
+    "message_id": "1a1faacbe1c6c06a",
+    "thread_id": "1a1faacbe1c6c06a",
+    "subject": "Python Developer at Alchemy Software Solutions LLC matches your profile",
+    "sender": "Dice <dice@connect.dice.com>"
+  },
+  "recruiter_email": "dice@connect.dice.com",
+  "recruiter_name": "Dice"
+}

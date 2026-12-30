@@ -1,0 +1,37 @@
+Source: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/AI-Software-Engineer_R028267?source=DirectEmployers
+
+Company: Broadcom
+Role: AI Software Engineer
+Job ID: R028267
+Location: USA-Colorado-Fort Collins-4380 Ziegler Road; USA-TX-Austin - River Place B6
+Time type: Full time
+Compensation: USD 109,700.00 to USD 175,500.00 base + discretionary annual bonus + equity
+
+Job Description:
+Broadcom is seeking an experienced AI Software Engineer to integrate commercial AI tools and agents into an existing design flow.
+
+- Monitor and Maintain AI Systems: Ensure AI systems are running smoothly and efficiently.
+- Integrate AI into Workflows: Embed AI tools into daily operations across the organization to deliver measurable value.
+- Coordinate AI Agents: Coordinate multiple AI agents within higher-level systems to achieve overarching process control.
+- Optimize Performance: Analyze key performance indicators, adjust parameters in real-time, and optimize resource usage.
+
+You will join a worldwide R&D team dedicated to getting products to market. This role is key to dramatically improving design productivity across the organization.
+
+Responsibilities:
+- Quickly analyze existing VLSI design systems, test and manufacturing data, and methodologies to identify opportunities for AI integration and productivity improvement.
+- Develop and deploy commercial AI tools to enhance productivity within established design flows.
+- Design and implement enhancements based on user feedback without requiring ground-up rebuilds of existing infrastructure.
+- Evaluate and compare commercial AI solutions to select the best-fit technology for specific design flow challenges.
+- Select, clean, and preprocess data fed into commercial AI tools to ensure optimum output quality.
+- Create and refine AI agents to improve the Quality of Results (QoR) from AI-generated outputs.
+- Deploy AI agents to resolve common tool errors, minimizing human intervention and downtime.
+- Develop intelligent chatbots to enable engineers to quickly access critical information and knowledge needed to complete their tasks.
+- Conduct training for end-users on AI-enhanced flows and establish best practices for maximizing productivity gains.
+- Demonstrate proficiency in integrating external tools for use with Large Language Model (LLM) agents and Model Context Protocol (MCP).
+
+Qualifications:
+- Education: Bachelor’s degree in Computer Science, Applied Mathematics, or a related technical field
+- Experience: 8+ years of professional experience in AI/ML system development and deployment
+- Mindset: Proven ability to create pragmatic solutions that enable predictable schedules.
+- Collaboration: Strong self-management and organizational skills, with a proven ability to cooperate and communicate effectively across a world-wide, multi-time zone team, including internal colleagues and external vendors
+- Lean Approach: A clear understanding and application of the principle that "perfect is the enemy of good" in development and deployment cycles

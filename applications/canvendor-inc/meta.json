@@ -1,0 +1,24 @@
+{
+  "company": "Canvendor Inc.",
+  "client": null,
+  "role": "Python Full-Stack Engineer",
+  "location": "Remote in US",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-30",
+  "updated": "2026-09-30",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Candidate has extensive experience in Python, API design, cloud technologies, and containerization, but lacks specific experience with modern JavaScript frameworks and health-tech systems.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0eeb71d70cc1e6",
+    "thread_id": "1a0eeb71d70cc1e6",
+    "subject": "Python Full-Stack Engineer :: Remote",
+    "sender": "Sana <sana@canvendor.com>"
+  },
+  "recruiter_email": "sana@canvendor.com",
+  "recruiter_name": "Sana"
+}

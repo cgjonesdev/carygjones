@@ -1,0 +1,23 @@
+Subject: Re: AI Software Engineer — Broadcom
+
+Hi Broadcom team,
+
+Thank you for reaching out about the AI Software Engineer opportunity with Broadcom. I'm very interested and would welcome the chance to move forward.
+
+A quick summary of my fit:
+
+• LLM and retrieval integration: At CGJSoftware I integrated OpenAI APIs, LangChain, and vector search into client data pipelines, automating document classification and cutting manual data entry time by 60%.
+• Commercial AI tools in existing workflows: I introduced Cursor, Claude, and GitHub Copilot into client engineering workflows and review cycles, reducing bug-fix resolution time by 40%, and expanded automated test coverage from 65% to 92% in a related tooling rollout.
+• Data preparation and incremental delivery: I have built Python ETL pipelines with high processing accuracy, cleaned and classified inbound data, and modernized legacy systems in place. I work from user feedback and ship usable improvements on a predictable schedule.
+• Collaboration and enablement: As a Scrum Master I have coordinated offshore and remote teams, written process documentation, and trained engineers on new tools and practices.
+
+I'm based in Fort Collins, CO, available for Fort Collins, CO / Austin, TX (On-site), and the $109,700–$175,500/yr + bonus + equity range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

@@ -1,0 +1,24 @@
+{
+  "company": "Lorven Technologies, Inc.",
+  "client": null,
+  "role": "Python Full-Stack Developer \u2013 API & Application Integration",
+  "location": "Dallas, TX (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-17",
+  "updated": "2026-09-17",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette that highlights key skills and experiences effectively.",
+  "notes": "Cary's backend skills align well with the role, although there is no specific experience with frontend frameworks like React or Angular.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a06318b8ece9e0d",
+    "thread_id": "1a06318b8ece9e0d",
+    "subject": "Immediate Opening!!!! Python Full-Stack Developer \u2013 API & Application Integration - Dallas, TX (Hybrid)",
+    "sender": "Sathees S <sathees@lorventech.com>"
+  },
+  "recruiter_email": "sathees@lorventech.com",
+  "recruiter_name": "Sathees"
+}

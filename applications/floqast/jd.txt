@@ -1,0 +1,26 @@
+Source: LinkedIn
+
+Principal Software Engineer
+FloQast
+Los Angeles, CA
+
+At FloQast, we aren't just building tools; we are creating solutions that revolutionize the accounting industry. Our Principal Software Engineers are key contributors to our success, driving innovation and leading technical projects. We are seeking a seasoned engineer with a passion for building scalable, high-performance systems and a deep understanding of cloud architecture and microservices.
+
+Responsibilities:
+- Design, develop, and maintain robust, scalable, and high-performance systems.
+- Lead technical projects from inception through delivery, ensuring alignment with business objectives.
+- Collaborate with cross-functional teams to define and deliver technical solutions.
+- Mentor and guide junior engineers, fostering a culture of continuous learning and improvement.
+- Ensure code quality and maintainability through code reviews and best practices.
+
+Requirements:
+- 10+ years of software engineering experience, with a focus on backend development.
+- Expertise in Python and frameworks such as FastAPI, Django, and Flask.
+- Strong experience with cloud platforms (AWS, GCP) and microservices architecture.
+- Proven leadership skills and experience as a technical lead or in a similar role.
+- Excellent problem-solving skills and attention to detail.
+
+Preferred:
+- Experience in the financial software or accounting domains.
+- Familiarity with FloQast's tech stack and tools.
+- Strong communication skills and ability to work collaboratively in a team environment.

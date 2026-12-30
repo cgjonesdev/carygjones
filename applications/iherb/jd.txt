@@ -1,0 +1,20 @@
+Source: LinkedIn
+
+Sr. Software Engineer II - AI
+iHerb
+United States
+
+Job Description:
+- Develop and maintain scalable AI solutions and infrastructure.
+- Collaborate with cross-functional teams to integrate AI capabilities into existing systems.
+- Utilize Python and frameworks such as FastAPI and Django to build microservices.
+- Implement machine learning models and algorithms to enhance product offerings.
+- Ensure robust API development and integration with cloud services.
+
+Qualifications:
+- Extensive experience in AI and cloud architecture.
+- Proficient in Python and related frameworks (FastAPI, Django).
+- Strong background in microservices and API development.
+- Experience in remote work and cross-functional team collaboration.
+
+Apply: https://www.linkedin.com/comm/jobs/view/4440060804/?trackingId=SpxWxms1UWFJQKEqMCQupA%3D%3D&refId=qQwXQ0lMQfGCNxZphFzvoQ%3D%3D

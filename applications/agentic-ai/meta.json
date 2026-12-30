@@ -1,0 +1,24 @@
+{
+  "company": "Agentic AI",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Remote Work",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-18",
+  "updated": "2026-08-18",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing key competencies and achievements relevant to the role.",
+  "notes": "Specific mention of Agentic AI's technology stack not detailed in resume.",
+  "apply_url": null,
+  "apply_method": "Not specified",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a010e24ec8051a4",
+    "thread_id": "1a010e24ec8051a4",
+    "subject": "Python Developer",
+    "sender": "iHireTechnology <jobseekers@email.ihire.com>"
+  },
+  "recruiter_email": "jobseekers@email.ihire.com",
+  "recruiter_name": "iHireTechnology"
+}

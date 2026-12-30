@@ -1,0 +1,24 @@
+{
+  "company": "HealthEdge",
+  "client": null,
+  "role": "DevOps Engineer",
+  "location": "Remote (EST/CST)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-15",
+  "updated": "2026-09-15",
+  "salary": "$70/hr w2 MAX",
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and experience relevant to the DevOps role.",
+  "notes": "Cary has strong experience with AWS services and CI/CD pipelines, but lacks an active AWS certification and experience with Terraform or CloudFormation.",
+  "apply_url": null,
+  "apply_method": "Email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0a05beeb749a6a",
+    "thread_id": "1a0a05beeb749a6a",
+    "subject": "DevOps Engineer ( W2 ONLY)",
+    "sender": "Aman Mehta <aman.mehta@cognowiz.com>"
+  },
+  "recruiter_email": "aman.mehta@cognowiz.com",
+  "recruiter_name": "Aman"
+}

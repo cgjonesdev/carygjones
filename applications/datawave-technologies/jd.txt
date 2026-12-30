@@ -1,0 +1,27 @@
+Source: Datawave Technologies
+
+Job Title: DevOps Engineer
+
+Location: Remote
+
+Duration: 3-6 Months
+
+TAX TERMS: ONLY W2
+
+Skills: Kubernetes, Terraform, CI/CD, Python, Linux
+
+Job Description:
+
+3+ years of professional experience in DevOps, SRE, Platform, or Infrastructure engineering
+
+Strong coding ability in Python, Go, Bash, or TypeScript (this role needs real code, not scripts alone)
+
+Practical depth in CI/CD (GitHub Actions, GitLab CI, Jenkins), Docker, Kubernetes, and at least one cloud (AWS, GCP, Azure)
+
+Infrastructure as Code experience (Terraform, Ansible, Pulumi, or CloudFormation)
+
+Advanced Linux and Git
+
+Professional English, written and spoken
+
+Availability of at least 20 hours per week

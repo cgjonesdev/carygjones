@@ -1,0 +1,22 @@
+{
+  "company": "LUNA Innovations",
+  "client": null,
+  "role": "Software Engineer",
+  "location": "Chino, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-03",
+  "updated": "2026-11-03",
+  "salary": "$128K-$165K / year",
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing clarity and readability, suitable for technical roles.",
+  "notes": "Cary has extensive experience in software engineering with a strong background in Python and cloud architecture. Proven ability to design and implement scalable microservices and APIs. However, lacks specific experience with embedded systems or OS lifecycle development.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4484576543/?trackingId=F1cETdqfov6Pdhlun14tzA%3D%3D&refId=%2Fcc79FJ%2FA4edAe5JSLGIAw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4484576543",
+  "source_email": {
+    "message_id": "1a18da07e2dfd436",
+    "thread_id": "1a18da07e2dfd436",
+    "subject": "You may be a fit for LUNA Innovations\u2019 Software Engineer role",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

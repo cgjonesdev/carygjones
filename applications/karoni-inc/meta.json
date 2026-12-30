@@ -1,0 +1,24 @@
+{
+  "company": "Karoni Inc",
+  "client": null,
+  "role": "GCP DevOps Engineer",
+  "location": "Agoura Hills, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-13",
+  "updated": "2026-11-13",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize cloud architecture and DevOps skills, using a clean and modern layout to highlight technical competencies.",
+  "notes": "Deep GCP architecture experience, especially with landing zones, IAM, and security baselines. Strong Terraform and infrastructure-as-code skills. Experience with cloud architecture and system design decisions.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1651a37b567b63",
+    "thread_id": "1a1651a37b567b63",
+    "subject": "GCP DevOps Engineer -  CA-California/Agoura Hills",
+    "sender": "Prabhat Kushwaha <prabhat.kushwaha@karoni-inc.com>"
+  },
+  "recruiter_email": "prabhat.kushwaha@karoni-inc.com",
+  "recruiter_name": "Prabhat"
+}

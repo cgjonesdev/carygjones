@@ -1,0 +1,21 @@
+Source: https://www.linkedin.com/comm/jobs/view/4415121506/?trackingId=oeRL27Sc7ZR1ug5JiKRoXw%3D%3D&refId=s6qUe3b4uj9BUrQWmDZufw%3D%3D
+
+Principal Software Engineer
+Freeform
+Los Angeles, CA
+
+Freeform is seeking a Principal Software Engineer to join our team in Los Angeles. The ideal candidate will have extensive experience in software engineering, particularly in developing API microservices and cloud architecture. As a leader, you will guide cross-functional teams and ensure the delivery of high-quality software solutions. Experience in the entertainment industry and familiarity with Freeform's technology stack is a plus.
+
+Responsibilities:
+- Lead the design and implementation of scalable software solutions
+- Collaborate with cross-functional teams to define, design, and ship new features
+- Maintain high standards of software quality within the team by establishing good practices and habits
+- Identify and encourage areas for growth and improvement within the team
+
+Qualifications:
+- 15+ years of experience in software engineering
+- Expertise in API microservices and cloud architecture
+- Proven leadership experience as a Scrum Master or technical lead
+- Strong background in Python frameworks like FastAPI and Django
+- Experience in the entertainment industry is a plus
+- Familiarity with Freeform's technology stack is a plus

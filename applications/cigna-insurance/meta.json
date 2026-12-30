@@ -1,0 +1,24 @@
+{
+  "company": "Cigna Insurance",
+  "client": null,
+  "role": "Software Engineering Senior Developer or Advisor",
+  "location": "100% Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-17",
+  "updated": "2026-09-17",
+  "salary": "$55-60 per hour on W2 or $70 per hour on C2C",
+  "styling_notes": "The resume design should maintain a professional and clean layout, emphasizing technical skills and experience relevant to backend development and cloud architecture.",
+  "notes": "Strong backend development skills, experience with cloud-native architecture, and proficiency in modern development tools make Cary a strong candidate. Limited experience with MongoDB and frontend frameworks.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0ab898933210ce",
+    "thread_id": "1a0ab336b467a71e",
+    "subject": "Software Engineering Senior Developer or Advisor------100% Remote----12+months",
+    "sender": "Dice Recruiter <zon-rc6-8ts@user.dice.com>"
+  },
+  "recruiter_email": "zon-rc6-8ts@user.dice.com",
+  "recruiter_name": "Dice"
+}

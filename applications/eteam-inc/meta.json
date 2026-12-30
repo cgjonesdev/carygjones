@@ -1,0 +1,24 @@
+{
+  "company": "eTeam Inc.",
+  "client": null,
+  "role": "DevOps Engineer",
+  "location": "Austin, TX (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-23",
+  "updated": "2026-11-23",
+  "salary": "$50.00/Hour - $57.14/Hour",
+  "styling_notes": "The resume design should emphasize technical skills and project experience, using a clean layout to highlight relevant competencies for the DevOps role.",
+  "notes": "Focus on AWS, Terraform, Kubernetes, GitLab, and scripting skills. Highlight experience in cloud architecture and automation.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1e5148e0bceab8",
+    "thread_id": "1a1e5148e0bceab8",
+    "subject": "Urgent hiring for DevOps Engineer | Austin, TX (Hybrid)",
+    "sender": "Esha Billore <ebillore@eteaminc.com>"
+  },
+  "recruiter_email": "ebillore@eteaminc.com",
+  "recruiter_name": "Esha"
+}

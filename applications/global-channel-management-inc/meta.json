@@ -1,0 +1,24 @@
+{
+  "company": "Global Channel Management, Inc",
+  "client": null,
+  "role": "Remote Application Developer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-26",
+  "updated": "2026-08-26",
+  "salary": "$76K-$93K / yr. (est.)",
+  "styling_notes": "The resume uses a clean and professional design with a focus on readability and clarity, suitable for technical roles.",
+  "notes": "The job description lacks specific technologies or frameworks, but the candidate's experience in cloud infrastructure and API microservices aligns well with the role.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a025443ffee27c5",
+    "thread_id": "1a025443ffee27c5",
+    "subject": "Remote Application Developer \u2014 $76K-$93K / yr. (est.)",
+    "sender": "Lensa <jobalert@lensa.com>"
+  },
+  "recruiter_email": "jobalert@lensa.com",
+  "recruiter_name": "Lensa"
+}

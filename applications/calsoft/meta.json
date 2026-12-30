@@ -1,0 +1,22 @@
+{
+  "company": "Calsoft",
+  "client": null,
+  "role": "Senior Backend Engineer",
+  "location": "Irvine, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-05",
+  "updated": "2026-10-05",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing key skills and experiences relevant to backend engineering roles.",
+  "notes": "Extensive experience with Python, Django, and FastAPI. Strong background in REST APIs and microservices architecture. Proven track record in cloud-native and distributed systems.",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a10c05c81ee6fec",
+    "thread_id": "1a10c05c81ee6fec",
+    "subject": "I want to connect",
+    "sender": "Prayag Wade <invitations@linkedin.com>"
+  }
+}

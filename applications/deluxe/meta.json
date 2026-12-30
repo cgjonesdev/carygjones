@@ -1,0 +1,22 @@
+{
+  "company": "Deluxe",
+  "client": null,
+  "role": "Principal Software Engineer",
+  "location": "Burbank, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-11",
+  "updated": "2026-09-11",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and accomplishments effectively.",
+  "notes": "Strong alignment with the role's requirements in terms of experience and skills, but lacks specific mention of Deluxe's technology stack or tools.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4455973392/?trackingId=nrRcRAkWvNEtHvjlxhH8cg%3D%3D&refId=bJEH5KakGGNK8zB%2BI3Omfw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4455973392",
+  "source_email": {
+    "message_id": "1a08c2b9a323fd4a",
+    "thread_id": "1a08c2b9a323fd4a",
+    "subject": "Principal Software Engineer at Deluxe",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

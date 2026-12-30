@@ -1,0 +1,21 @@
+Source: Adzuna
+
+Principal, Agentic AI Engineer
+
+Ingram Micro - Irvine, California, Orange County, CA
+
+Responsibilities:
+- Lead the development and implementation of AI solutions to enhance business processes.
+- Collaborate with cross-functional teams to integrate AI technologies into existing systems.
+- Oversee the deployment of AI models and ensure their performance and scalability.
+- Provide technical leadership and mentorship to junior engineers.
+- Stay up-to-date with the latest advancements in AI and machine learning.
+
+Qualifications:
+- Extensive experience in AI and cloud architecture.
+- Strong background in Python and microservices.
+- Proven leadership as a Scrum Master and technical lead.
+- Excellent communication and collaboration skills.
+- Experience with deploying AI models in production environments.
+
+Apply here: [Link not provided]

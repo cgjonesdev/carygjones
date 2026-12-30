@@ -1,0 +1,24 @@
+{
+  "company": "InterSources Inc.",
+  "client": null,
+  "role": "Python Software Engineer",
+  "location": "Wilmington, DE/ NYC, NY",
+  "match_score": 92,
+  "status": "ready",
+  "created": "2026-09-16",
+  "updated": "2026-09-16",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional layout, emphasizing key skills and experiences relevant to the role.",
+  "notes": "Strong match for Python development, API and microservice architecture, cloud technologies, and modern software engineering practices.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a086fdf8725c3b9",
+    "thread_id": "1a086fdf8725c3b9",
+    "subject": "Python Software Engineer at Wilmington, DE/ NYC, NY",
+    "sender": "Dharmendra Tiwari <dharmendra@intersourcesinc.com>"
+  },
+  "recruiter_email": "dharmendra@intersourcesinc.com",
+  "recruiter_name": "Dharmendra"
+}

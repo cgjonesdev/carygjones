@@ -1,0 +1,24 @@
+{
+  "company": "JSM Consulting",
+  "client": null,
+  "role": "AI Software Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-01",
+  "updated": "2026-09-01",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to highlight technical skills and achievements, ensuring clarity and professionalism.",
+  "notes": "No specific experience mentioned with TypeScript. Limited information on experience with evaluating AI models.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a048e3f9154d097",
+    "thread_id": "1a048e3f9154d097",
+    "subject": "AI Software Engineer - Remote",
+    "sender": "Sahithya Mogalapu <Sahithya@jsmconsulting.com>"
+  },
+  "recruiter_email": "Sahithya@jsmconsulting.com",
+  "recruiter_name": "Sahithya"
+}

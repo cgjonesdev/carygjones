@@ -1,0 +1,7 @@
+Source: LinkedIn
+
+Sr AI/Agentic Engineer
+Lendistry
+Tustin, CA
+
+Lendistry is seeking a Sr AI/Agentic Engineer to join our team in Tustin, CA. The ideal candidate will have extensive experience in AI and cloud architecture, proficiency in Python and microservices development, and a strong background in integrating AI tools and frameworks. Responsibilities include designing and implementing AI-driven solutions, collaborating with cross-functional teams, and ensuring the scalability and reliability of AI systems. Experience with Agentic systems is a plus.

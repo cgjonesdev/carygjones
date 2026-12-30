@@ -1,0 +1,24 @@
+{
+  "company": "Learn Beyond Consulting LLC",
+  "client": null,
+  "role": "Python Full Stack Developer",
+  "location": "Los Angeles, California, USA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-13",
+  "updated": "2026-11-13",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean aesthetic, emphasizing clarity and readability, suitable for technical roles.",
+  "notes": "Strong alignment with backend and cloud infrastructure skills; need to highlight any front-end experience if available.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1d1d79884e66ed",
+    "thread_id": "1a1d1d79884e66ed",
+    "subject": "Python Full stack Developer at Learn Beyond Consulting LLC matches your profile",
+    "sender": "Dice <dice@connect.dice.com>"
+  },
+  "recruiter_email": "dice@connect.dice.com",
+  "recruiter_name": "Dice"
+}

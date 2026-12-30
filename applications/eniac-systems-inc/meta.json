@@ -1,0 +1,24 @@
+{
+  "company": "Eniac Systems, Inc.",
+  "client": null,
+  "role": "Senior Backend & Platform Engineer",
+  "location": "Sunnyvale, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-11",
+  "updated": "2026-09-11",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing technical skills and accomplishments relevant to backend engineering roles.",
+  "notes": "Candidate has strong experience in Python, AWS, PostgreSQL, MongoDB, Kubernetes, and CI/CD, but lacks specific experience with OpenSearch and AliCloud.",
+  "apply_url": null,
+  "apply_method": "Email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a090b9133688644",
+    "thread_id": "1a090b9133688644",
+    "subject": "Contract Job for Senior Backend & Platform Engineer in Sunnyvale, CA",
+    "sender": "Sandeep Srivastava <sandeep.s@eniacsys.com>"
+  },
+  "recruiter_email": "sandeep.s@eniacsys.com",
+  "recruiter_name": "Sandeep"
+}

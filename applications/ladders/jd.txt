@@ -1,0 +1,19 @@
+Source: https://www.linkedin.com/comm/jobs/view/4488507795/?trackingId=IMdOUQnvRwOCYQkhNbWH3w%3D%3D&refId=jCoANGDLSVKT5VHrrJZcow%3D%3D
+
+Staff Software Engineer- AI Platform
+Ladders
+United States
+
+Responsibilities:
+- Lead the design and implementation of AI-driven platforms and solutions.
+- Collaborate with cross-functional teams to integrate AI capabilities into existing systems.
+- Optimize and scale AI algorithms for performance and reliability.
+- Mentor and guide junior engineers in AI and software development best practices.
+- Stay updated with the latest advancements in AI and machine learning technologies.
+
+Qualifications:
+- Extensive experience in software development with a focus on AI and machine learning.
+- Strong proficiency in Python and AI frameworks such as TensorFlow or PyTorch.
+- Experience with cloud platforms (AWS, GCP, Azure) and microservices architecture.
+- Proven track record of leading engineering projects from concept to production.
+- Excellent problem-solving skills and ability to work in a fast-paced environment.

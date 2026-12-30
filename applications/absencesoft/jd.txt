@@ -1,0 +1,26 @@
+Source: LinkedIn
+
+Software Engineer III
+AbsenceSoft
+United States (Remote)
+
+Responsibilities:
+- Develop and maintain scalable software solutions.
+- Collaborate with cross-functional teams to define, design, and ship new features.
+- Ensure the performance, quality, and responsiveness of applications.
+- Identify and correct bottlenecks and fix bugs.
+- Help maintain code quality, organization, and automation.
+
+Qualifications:
+- Proven software development experience.
+- Strong knowledge of software engineering principles.
+- Proficient in Python and related frameworks.
+- Experience with cloud services and microservices architecture.
+- Excellent problem-solving skills and attention to detail.
+- Ability to work in a remote team environment.
+
+Preferred:
+- Experience with AbsenceSoft's domain or similar HR software solutions.
+- Familiarity with Agile methodologies and tools.
+
+Apply: https://www.linkedin.com/comm/jobs/view/4463563549/?trackingId=g5nRXut0SfYgCK7q9c%2FQ8A%3D%3D&refId=cTGbl9V4V%2BXf736kOPsfcQ%3D%3D

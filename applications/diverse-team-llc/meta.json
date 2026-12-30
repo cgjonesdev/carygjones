@@ -1,0 +1,24 @@
+{
+  "company": "Diverse Team LLC",
+  "client": null,
+  "role": "Full Stack With React Developer",
+  "location": "100% Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-21",
+  "updated": "2026-08-21",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing key skills and experiences relevant to the job description.",
+  "notes": "Strong experience in backend development with Python, which aligns with the requirement for backend development skills. Proficient in modern frontend frameworks, specifically React, which is a must-have for the role. Experience with complex data models and large datasets, particularly with NoSQL databases like MongoDB.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0200104184962a",
+    "thread_id": "1a0200104184962a",
+    "subject": "Full Stack With React Developer :: 100% Remote",
+    "sender": "Shivam Singh <shivam@diverseteam.com>"
+  },
+  "recruiter_email": "shivam@diverseteam.com",
+  "recruiter_name": "Shivam"
+}

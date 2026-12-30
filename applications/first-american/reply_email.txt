@@ -1,0 +1,18 @@
+Subject: Re: Full Stack Senior Software Engineer Application
+
+Dear Hiring Manager,
+
+I hope this message finds you well. I am writing to follow up on my application for the Full Stack Senior Software Engineer position at First American. I am very enthusiastic about the opportunity to join your team and contribute to your innovative projects.
+
+With my extensive experience in full-stack development, particularly with Python, FastAPI, and Django, I am confident in my ability to deliver high-quality software solutions that meet your needs. I am also well-versed in cloud services and microservices architecture, which I understand are key components of the role.
+
+I look forward to the possibility of discussing my application further. Please let me know if there is any additional information I can provide.
+
+Thank you for considering my application.
+
+Best regards,
+
+Cary Jones
+Email: cgjonesdev@gmail.com
+Phone: (626) 272-2567
+LinkedIn: linkedin.com/in/cary-g-jones

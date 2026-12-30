@@ -1,0 +1,7 @@
+Source: Dice
+
+Subject: Remote_W2_REMOTE_Platform Engineer/SRE DevOps Engineer
+
+Position: Platform Engineer / SRE-DevOps Engineer (Redshift) Location: REMOTE Duration: 6 Months
+
+Strong hands-on experience administering and supporting Amazon Redshift. Experience working with AWS services such as S3, IAM, CloudWatch, Glue, Lambda, and Secrets Manager. Strong knowledge of SQL, data warehousing concepts, and database performance tuning. Experience building CI/CD pipelines using Jenkins, GitHub Actions, GitLab CI, AWS CodePipeline, or similar tools. Experience with infrastructure-as-code tools such as Terraform or AWS CloudFormation. Proficiency with Python, Bash, PowerShell, or another scripting language. Understanding of Redshift architecture, workload management, concurrency scaling, and data distribution. Experience with monitoring, alerting, logging, and production incident management. Familiarity with Git-based version control and Agile development practices. Strong troubleshooting, communication, and cross-functional collaboration skills.

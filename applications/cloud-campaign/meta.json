@@ -1,0 +1,22 @@
+{
+  "company": "Cloud Campaign",
+  "client": null,
+  "role": "Staff Engineer",
+  "location": "United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-09",
+  "updated": "2026-11-09",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to highlight technical skills and accomplishments effectively.",
+  "notes": "Extensive experience in cloud architecture and microservices. Strong background in Python and related frameworks. Proven leadership as a Scrum Master and technical lead.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4468808388/?trackingId=%2B7GA1WjxSiSlxvwS7d%2F2fQ%3D%3D&refId=36N6zLSyQAK0n%2Fs%2F1OUy1w%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4468808388",
+  "source_email": {
+    "message_id": "1a1b7413907a0fa4",
+    "thread_id": "1a1b7413907a0fa4",
+    "subject": "New jobs similar to Staff Software Engineer at Circle",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

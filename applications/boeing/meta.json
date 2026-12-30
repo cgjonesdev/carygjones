@@ -1,0 +1,22 @@
+{
+  "company": "Boeing",
+  "client": null,
+  "role": "Software Systems Engineer (Experienced/Senior)",
+  "location": "El Segundo, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-05",
+  "updated": "2026-10-05",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for high-stakes industries like aerospace.",
+  "notes": "Extensive experience in software engineering and architecture, strong background in cloud infrastructure (AWS, GCP), proven expertise in microservices and API development, experience in regulated environments, including healthcare.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4473152798/?trackingId=UulzWyMXBKDBOEHJmXMlVQ%3D%3D&refId=OGr8plIC8uf1ZHGUCPRDyw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4473152798",
+  "source_email": {
+    "message_id": "1a103708123deb65",
+    "thread_id": "1a103708123deb65",
+    "subject": "Software Systems Engineer (Experienced/Senior) at Boeing",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

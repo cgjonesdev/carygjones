@@ -1,0 +1,24 @@
+{
+  "company": "AgreeYa Solutions",
+  "client": null,
+  "role": "Python Full Stack Developer",
+  "location": "Fremont, CA",
+  "match_score": 82,
+  "status": "ready",
+  "created": "2026-08-31",
+  "updated": "2026-08-31",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing readability and organization, which aligns well with tech industry standards.",
+  "notes": "Experience with React.js is not explicitly mentioned in the resume. Onsite requirement in Fremont, CA may not align with current remote work preference.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0493adaa2ba46a",
+    "thread_id": "1a0493adaa2ba46a",
+    "subject": "Python Full Stack Developer/Fremont, CA/Face To Face Interview",
+    "sender": "Riju Jha <riju.jha@agreeya.com>"
+  },
+  "recruiter_email": "riju.jha@agreeya.com",
+  "recruiter_name": "Riju"
+}

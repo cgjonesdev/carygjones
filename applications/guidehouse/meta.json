@@ -1,0 +1,22 @@
+{
+  "company": "Guidehouse",
+  "client": null,
+  "role": "Full Stack AWS Developer",
+  "location": "Remote",
+  "match_score": 90,
+  "status": "ready",
+  "created": "2026-08-21",
+  "updated": "2026-08-21",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for a technical role.",
+  "notes": "The role is backend leaning and focuses on Python, Django, Django REST Framework, PostgreSQL, relational data modeling, REST APIs, AWS, background processing, Docker, and frontend collaboration within an established Vue environment.",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "2-MjlkMjA5MGMtNDZlOS00YWQ1LWJmYTgtM2E3NTRjMGUyNTIyXzEwMA==",
+  "source_email": {
+    "message_id": "1a01ffcedbe771fa",
+    "thread_id": "1a01ffcedbe771fa",
+    "subject": "Remote Full Stack AWS Developer Opportunity",
+    "sender": "CJ Shonnard <inmail-hit-reply@linkedin.com>"
+  }
+}

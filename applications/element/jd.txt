@@ -1,0 +1,109 @@
+Source: Intone Networks
+
+Python Developer Contractor
+
+Hybrid onsite 3x a week in either Hopkins, MN (Minneapolis) or Owings Mills, MD (Baltimore)
+
+Contract through the end of 2026 and can extend
+
+Role Summary
+
+Element is seeking a Python Developer Contractor to support the Pricing II program. This role will help build and enhance Python-based pricing model capabilities that support complex deal pricing, cashflow calculations, payback analysis, payment calculations, tax logic, and advanced pricing scenarios.
+
+The developer will work with Pricing, Salesforce, Snowflake, Data Integration, QA, and project delivery teams to extend the current Salesforce/Snowflake pricing platform. The Pricing II roadmap identifies Python development as a key dependency for bespoke pricing model enhancements, including cashflows, payback periods and payment calculations.
+
+Business Context
+
+Pricing II is focused on enhancing Element’s pricing platform to improve pricing accuracy, margin visibility, quote cycle efficiency, and governance for complex commercial leasing scenarios. The business case positions the program as an enhancement to the existing Salesforce pricing tool to support bespoke pricing, ramp-up modeling, cashflow visibility, scenario analysis, and more consistent financial outputs across Pricing, Sales, Finance and legal.
+
+Key Responsibilities
+
+· Design, develop, test, and maintain Python-based pricing calculation modules.
+
+· Build logic for bespoke pricing models, cashflows, payback periods, payment calculations, taxes, revenue calculations, and margin-related outputs.
+
+· Work with Snowflake and data engineering teams to consume, validate, and transform pricing inputs.
+
+· Partner with Salesforce developers to ensure Python outputs can support Salesforce pricing workflows.
+
+· Support integration with downstream reporting, economic summaries, contract summaries, and pricing outputs.
+
+· Write unit tests, regression tests, and validation scripts for pricing calculations.
+
+· Troubleshoot pricing model defects and support QA, UAT, and production readiness.
+
+· Document calculation logic, assumptions, dependencies, and technical design.
+
+· Participate in backlog refinement, sprint planning, demos, defect triage, and release planning.
+
+Required Skills
+
+· 7+ years professional Python development experience.
+
+· Strong hands-on Python development experience in enterprise environments.
+
+· Experience building financial, pricing, rules-based, or analytics calculation engines.
+
+· Expertise with Python frameworks: Django, Flask, FastAPI (at least one at expert level).
+
+· Strong experience designing and consuming REST APIs and microservices architectures.
+
+· Advanced proficiency with SQL and NoSQL databases (PostgreSQL, MySQL, MongoDB).
+
+· Hands-on experience with Linux environments, debugging tools, and performance profiling.
+
+· Experience with Snowflake or similar cloud data platforms.
+
+· Strong testing discipline, including unit testing and regression validation.
+
+· Experience using Gearset/ Git or similar version control tools.
+
+· Strong troubleshooting skills across code, data, and integration layers.
+
+· Ability to translate business rules into clean, reusable, and well-documented code.
+
+· Strong communication skills and ability to work with business and technical stakeholders.
+
+Preferred Skills
+
+· Experience with Salesforce-integrated applications or Salesforce-connected workflows.
+
+· Experience using Snowflake in conjunction with Python, APIs, and enterprise platforms to support analytical and operational workflows.
+
+· Experience in pricing, leasing, fleet, finance, banking, insurance, or commercial deal modeling.
+
+· Familiarity with cashflow modeling, margin analysis, cost of funds, taxes, payment calculations, and revenue modeling.
+
+· Experience with DocuSign document generation or contract summary data feeds.
+
+· Experience with CI/CD pipelines and cloud deployment practices.
+
+Key Deliverables
+
+· Python pricing calculation modules for bespoke pricing enhancements.
+
+· Cashflow, payback, payment, tax, and revenue calculation logic.
+
+· Integration-ready outputs for Salesforce, Snowflake, reporting, and summary documents.
+
+· Unit test and regression test evidence.
+
+· Technical documentation and handover materials.
+
+· Defect fixes and production readiness support.
+
+Candidate Profile
+
+The ideal candidate is a hands-on Python developer with strong financial modeling or rules-based calculation experience. They should be detail-oriented, delivery-focused, and comfortable working in a fast-moving project environment where calculation accuracy, governance, and business confidence are critical.
+
+Success Measures
+
+· Python pricing components delivered on schedule.
+
+· Accurate calculation outputs validated by Pricing and QA teams.
+
+· Reduced reliance on manual pricing workarounds.
+
+· Clean, reusable, and well-documented code.
+
+· Effective support for QA, UAT, release readiness, and production stabilization.

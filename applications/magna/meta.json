@@ -1,0 +1,24 @@
+{
+  "company": "Magna",
+  "client": null,
+  "role": "Senior Cloud DevOps Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-26",
+  "updated": "2026-08-26",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and accomplishments effectively.",
+  "notes": "Strong match with AWS, Kubernetes, and Terraform experience. Limited exposure to GitOps tools and secrets management.",
+  "apply_url": null,
+  "apply_method": null,
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a02626084caa484",
+    "thread_id": "1a02626084caa484",
+    "subject": "Immediate Interview || DevOps Engineer || Remote || Only W2",
+    "sender": "Vinay <Vinay.r@erostechnologies.com>"
+  },
+  "recruiter_email": "Vinay.r@erostechnologies.com",
+  "recruiter_name": "Vinay"
+}

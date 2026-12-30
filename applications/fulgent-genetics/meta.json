@@ -1,0 +1,22 @@
+{
+  "company": "Fulgent Genetics",
+  "client": null,
+  "role": "Senior Software Engineer I",
+  "location": "El Monte, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-24",
+  "updated": "2026-11-24",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to enhance readability and highlight key skills and experiences relevant to the role.",
+  "notes": "Extensive experience in software engineering with over 15 years in the field. Strong background in Python and cloud technologies (AWS, GCP). Experience with microservices architecture and API development. Proven track record in healthcare-related software development.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4490511275/?trackingId=olp%2Br9Ey%2FG73A1u2l36nXA%3D%3D&refId=5hZtj7gQcE%2FDpGYV7dK9Gg%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4490511275",
+  "source_email": {
+    "message_id": "1a1d5b97f54db146",
+    "thread_id": "1a1d5b97f54db146",
+    "subject": "Fulgent Genetics Senior Software Engineer I",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

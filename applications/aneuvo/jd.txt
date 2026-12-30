@@ -1,0 +1,20 @@
+Source: https://www.linkedin.com/comm/jobs/view/4453940180/?trackingId=FnwOD9KkcyNnIABidD0Aug%3D%3D&refId=s6YkgzS3o008s%2BVEgQ3k3g%3D%3D
+
+Sr. Software Engineer
+ANEUVO
+Los Angeles, CA
+
+This company is actively hiring
+
+Role Description:
+- Develop and maintain software for medical devices, ensuring compliance with regulatory standards.
+- Collaborate with cross-functional teams to design, implement, and test software solutions.
+- Engage in full software development lifecycle, from requirements gathering to deployment.
+- Utilize cloud technologies and modern software engineering practices to enhance product functionality.
+
+Requirements:
+- Proven experience in software engineering with a focus on medical devices.
+- Strong proficiency in Python and cloud platforms (AWS, GCP).
+- Familiarity with regulatory standards such as HIPAA.
+- Experience with microservices and API development.
+- Excellent problem-solving skills and ability to work in a team environment.

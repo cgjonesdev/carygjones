@@ -1,0 +1,24 @@
+{
+  "company": "FiSec Global Inc",
+  "client": null,
+  "role": "Django Backend Lead Developer",
+  "location": "Jersey City, NJ/Charlotte, NC/Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-26",
+  "updated": "2026-08-26",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean, professional palette to highlight technical skills and experience, ensuring clarity and readability.",
+  "notes": "Cary has extensive backend development experience and proficiency in Django, Python, and cloud platforms. However, lacks direct experience with Azure Cloud and Databricks.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a03455fb685a0de",
+    "thread_id": "1a03455fb685a0de",
+    "subject": "Django Backend Lead Developer || Jersey City, NJ/Charlotte, NC/Remote",
+    "sender": "V Vinay Kumar <vinayv@fisecglobal.net>"
+  },
+  "recruiter_email": "vinayv@fisecglobal.net",
+  "recruiter_name": "V"
+}

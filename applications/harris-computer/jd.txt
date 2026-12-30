@@ -1,0 +1,23 @@
+Source: https://www.linkedin.com/comm/jobs/view/4494195723/?trackingId=BHeBRlaXt46JJke4b1oeMw%3D%3D&refId=r6uJr1xKeH6bLKzSXWXJfw%3D%3D
+
+Senior Software Engineer, Applied AI
+Harris Computer
+Ontario, CA
+
+Job Description:
+- Develop and maintain AI-driven software solutions.
+- Collaborate with cross-functional teams to design, implement, and optimize AI algorithms.
+- Ensure software meets performance, quality, and security standards.
+- Utilize cloud technologies to deploy and manage AI applications.
+- Engage in continuous learning and application of AI advancements.
+
+Qualifications:
+- Proven experience in AI and machine learning.
+- Proficiency in Python and related frameworks (e.g., FastAPI, Django).
+- Strong understanding of cloud architecture and microservices.
+- Experience with API development and integration.
+- Familiarity with healthcare domain and compliance standards (e.g., HIPAA) is a plus.
+
+Preferred:
+- Experience with specific tools and technologies used at Harris Computer.
+- Ability to work in a remote or Ontario-based environment.

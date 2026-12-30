@@ -1,0 +1,22 @@
+{
+  "company": "Eliassen Group",
+  "client": null,
+  "role": "Quality Engineer",
+  "location": "Burbank, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-29",
+  "updated": "2026-10-29",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean aesthetic, emphasizing key skills and experiences relevant to the role.",
+  "notes": "Cary has strong experience in Python and API testing, familiarity with AWS and CI/CD practices, and experience in test automation frameworks. However, there is no direct experience mentioned with JavaScript and limited exposure to IAM technologies such as OAuth, SAML, OIDC, or SCIM.",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "2-N2JjNTYzMWMtZGVjMS00OGNkLWE3OTktYmE0ODVkOTNmYWQ0XzEwMA==",
+  "source_email": {
+    "message_id": "1a1850b359bcac4b",
+    "thread_id": "1a1850b359bcac4b",
+    "subject": "Can you help? (Onsite 4 days - Burbank)",
+    "sender": "Derek Simmons <inmail-hit-reply@linkedin.com>"
+  }
+}

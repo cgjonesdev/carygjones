@@ -1,0 +1,24 @@
+Source: https://www.linkedin.com/comm/jobs/view/4318540747/?trackingId=K9ixZcrmft1zV4%2BGKfzoFQ%3D%3D&refId=7pXI6ycc894wHjEE3tlVJg%3D%3D
+
+Senior Software Engineer – Backend (USA Only, 100% Remote)
+
+Close is looking for a Senior Software Engineer to join our backend team. As a Senior Software Engineer, you will be responsible for designing, developing, and maintaining scalable backend systems. You will work closely with cross-functional teams to deliver high-quality software solutions.
+
+Responsibilities:
+- Design and implement scalable backend systems
+- Collaborate with cross-functional teams to define, design, and ship new features
+- Maintain and improve the performance of existing software
+- Ensure the quality and performance of applications through testing and maintenance
+- Participate in code reviews and provide constructive feedback
+
+Requirements:
+- Extensive experience in backend development with Python frameworks (FastAPI, Django)
+- Strong background in cloud infrastructure (AWS, GCP)
+- Proven track record in microservices architecture and API design
+- Experience with AI integration and modern development tools
+- Excellent problem-solving skills and attention to detail
+- Strong communication and collaboration skills
+
+Preferred:
+- Experience with AI agents or related technologies
+- Familiarity with the company's proprietary tools or technologies

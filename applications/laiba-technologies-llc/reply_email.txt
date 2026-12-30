@@ -1,0 +1,18 @@
+Subject: Re: Senior Python & MongoDB Engineer Position
+
+Dear Sapna Kumari,
+
+I hope this message finds you well. I am writing to express my interest in the Senior Python & MongoDB Engineer position at Laiba Technologies LLC. With over 15 years of experience in software engineering, specializing in Python development and MongoDB optimization, I am confident in my ability to contribute effectively to your team.
+
+My background includes extensive experience in designing and optimizing high-volume, distributed systems. I have a proven track record of enhancing platform scalability and resiliency, troubleshooting complex production issues, and driving modernization efforts. My expertise in MongoDB includes data modeling, indexing, query tuning, and managing enterprise-scale deployments.
+
+I am particularly drawn to this opportunity at Laiba Technologies LLC because of the emphasis on building and supporting large-scale distributed systems. I am eager to bring my skills in performance optimization and operational excellence to your team.
+
+Thank you for considering my application. I look forward to discussing how my experience and skills align with the needs of your team. Please feel free to contact me at your earliest convenience to schedule a discussion.
+
+Warm regards,
+
+Cary Jones
+Temple City, CA 91780
+(626) 272-2567
+cgjonesdev@gmail.com

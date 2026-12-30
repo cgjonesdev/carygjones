@@ -1,0 +1,24 @@
+{
+  "company": "Keasis",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Remote (Candidates based in Boston, MA preferred)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-18",
+  "updated": "2026-11-18",
+  "salary": "$50-$55/hr. on W2 Only",
+  "styling_notes": "The resume design should maintain a professional and clean layout, emphasizing technical skills and relevant experience.",
+  "notes": "No direct experience mentioned in the insurance domain, which is preferred for this role.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1eb5242b6599db",
+    "thread_id": "1a1eb5242b6599db",
+    "subject": "Python Developer",
+    "sender": "Amita Negi <amita.negi@keasis.com>"
+  },
+  "recruiter_email": "amita.negi@keasis.com",
+  "recruiter_name": "Amita"
+}

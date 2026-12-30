@@ -1,0 +1,24 @@
+{
+  "company": "Fusion Plus Solutions Inc",
+  "client": null,
+  "role": "Senior Full Stack Engineer",
+  "location": "Glendale/Santa Monica, CA (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-04",
+  "updated": "2026-11-04",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean layout, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "The candidate has strong Python and web framework experience, proficiency in React, AWS services, and CI/CD practices. Some gaps include limited Streamlit experience and TypeScript exposure.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a18d2cee04bb060",
+    "thread_id": "1a18d2cee04bb060",
+    "subject": "***Senior Full Stack Engineer (React + Python + Streamlit) - Hybrid in Glendale/Santa Monica, CA*** - Direct W2 Employment",
+    "sender": "Divya Pichapati <divya.p@fusionplusinc.com>"
+  },
+  "recruiter_email": "divya.p@fusionplusinc.com",
+  "recruiter_name": "Divya"
+}

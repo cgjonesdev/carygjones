@@ -1,0 +1,24 @@
+{
+  "company": "Adobe",
+  "client": null,
+  "role": "Software Engineer (Node.JS/ Python)",
+  "location": "100% Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-31",
+  "updated": "2026-08-31",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for a senior engineering role.",
+  "notes": "Cary has over 15 years of experience in software development, strong expertise in Python and Node.js, and is proficient in modern development patterns including Agile, CI/CD, and microservices.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a058519b1b9afef",
+    "thread_id": "1a058519b1b9afef",
+    "subject": "100% Remote :: Software Engineer (Node.JS/ Python) | Contract",
+    "sender": "Gaurav Saxena <gaurav.saxena@diverselynx.com>"
+  },
+  "recruiter_email": "gaurav.saxena@diverselynx.com",
+  "recruiter_name": "Gaurav"
+}

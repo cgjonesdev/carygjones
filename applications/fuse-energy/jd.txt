@@ -1,0 +1,26 @@
+Source: https://www.linkedin.com/comm/jobs/view/4458500797/?trackingId=yJ%2FIHuBPJhaEz9Ef3grMmQ%3D%3D&refId=BRCHtt0NZR7wZVSo3WwJ3A%3D%3D
+
+Senior/Lead Backend Engineer (Remote)
+
+Fuse Energy is seeking a Senior/Lead Backend Engineer to join our dynamic team. This remote role offers the opportunity to work on cutting-edge projects in the energy sector, focusing on backend development and cloud infrastructure. We are looking for someone with extensive experience in backend development using Python frameworks such as FastAPI and Django, strong knowledge of cloud platforms like AWS and GCP, and a proven track record in microservices architecture and API development. The ideal candidate will have experience working remotely and collaborating with cross-functional teams.
+
+Responsibilities:
+- Design, develop, and maintain backend services and APIs using Python frameworks.
+- Architect and implement microservices solutions for scalable and reliable systems.
+- Collaborate with cross-functional teams to define, design, and ship new features.
+- Ensure the performance, quality, and responsiveness of applications.
+- Maintain code quality, organization, and automation.
+
+Qualifications:
+- Proven experience as a Backend Engineer or similar role.
+- Extensive experience with Python frameworks (FastAPI, Django).
+- Strong understanding of cloud infrastructure (AWS, GCP).
+- Experience with microservices architecture and API development.
+- Excellent problem-solving skills and attention to detail.
+- Ability to work independently and as part of a remote team.
+
+Preferred:
+- Experience in the energy sector is a plus.
+- Familiarity with other programming languages and frameworks is a bonus.
+
+Join Fuse Energy and be part of a team that's driving innovation in the energy industry. Apply now and help shape the future of energy solutions.

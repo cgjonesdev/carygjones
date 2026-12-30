@@ -1,0 +1,67 @@
+Source: Excellon Solutions Pvt. Ltd.
+
+We are seeking an experienced Senior AI/ML Engineer with 10 years of overall IT experience and strong hands-on expertise in Generative AI, Large Language Models (LLMs), AI Agents, and enterprise application integration.
+
+The candidate will be responsible for designing, developing, and deploying intelligent AI-powered applications that leverage LLMs, Retrieval-Augmented Generation (RAG), agentic workflows, and enterprise data sources to solve complex business problems.
+
+The ideal candidate should have strong programming skills, practical experience building production-ready GenAI solutions, and the ability to integrate AI applications with enterprise systems, APIs, databases, and cloud platforms.
+
+Key Responsibilities
+
+Design, develop, and implement Generative AI applications using Large Language Models (LLMs) such as OpenAI GPT, Anthropic Claude, Google Gemini, or open-source models.
+Develop and deploy AI-powered applications leveraging LLMs, Retrieval-Augmented Generation (RAG), embeddings, vector databases, and semantic search.
+Build intelligent AI Agents capable of reasoning, tool calling, task execution, and interaction with enterprise applications and backend systems.
+Implement agentic AI workflows using frameworks such as LangChain, LangGraph, LlamaIndex, or similar technologies.
+Integrate LLM-based applications with enterprise APIs, CRM platforms, ERP systems, databases, document repositories, and internal business applications.
+Develop backend services and REST APIs using Python to support AI application integration and enterprise workflows.
+Implement document ingestion, data preprocessing, chunking, embedding generation, vector indexing, and retrieval pipelines.
+Optimize LLM applications for response quality, latency, scalability, reliability, and cost efficiency.
+Implement prompt engineering, context management, grounding, hallucination mitigation, and evaluation strategies.
+Deploy and maintain AI applications in cloud environments such as AWS, Azure, or GCP.
+Implement security, access controls, data privacy, observability, logging, and monitoring for enterprise AI applications.
+Collaborate with architects, data engineers, application developers, and business stakeholders to deliver scalable enterprise AI solutions.
+
+Must-Have Skills
+
+10 years of overall IT experience with strong hands-on software engineering and application development background.
+Strong proficiency in Python/Java programming and backend application development.
+Hands-on experience developing Generative AI and LLM-based applications.
+Strong experience with LLMs such as OpenAI GPT, Azure OpenAI, Anthropic Claude, Google Gemini, or Hugging Face models.
+Practical experience implementing Retrieval-Augmented Generation (RAG) applications.
+Hands-on experience with AI Agent development, tool calling, function calling, and agentic workflows.
+Experience with frameworks such as LangChain, LangGraph, or LlamaIndex.
+Strong knowledge of prompt engineering, embeddings, semantic search, and vector databases such as Pinecone, Weaviate, Chroma, FAISS, or Azure AI Search.
+Experience developing REST APIs and integrating AI applications with enterprise systems and backend services.
+Experience with databases such as SQL, PostgreSQL, MongoDB, or similar.
+Knowledge of cloud platforms such as AWS, Azure, or GCP for AI application deployment.
+Strong understanding of production application development, debugging, testing, performance optimization, and troubleshooting.
+
+Preferred / Nice-to-Have Skills
+
+Experience with Microsoft Azure OpenAI, Azure AI Foundry, AWS Bedrock, or Google Vertex AI.
+Experience building Multi-Agent AI systems and complex agent orchestration workflows.
+Knowledge of MCP (Model Context Protocol) and MCP server/client integrations.
+Experience with Docker, Kubernetes, CI/CD, and microservices architectures.
+Experience with LLM evaluation, observability, tracing, and monitoring tools.
+Knowledge of AI safety, guardrails, responsible AI, and enterprise data security.
+Experience with enterprise platforms such as Salesforce, ServiceNow, SAP, Workday, or other CRM/ERP applications.
+Experience with fine-tuning, model adaptation, or open-source LLM deployment.
+Familiarity with GraphRAG, knowledge graphs, and advanced retrieval techniques.
+
+Technical Skills Summary
+
+Python | Generative AI | LLMs | AI Agents | Agentic AI | RAG | LangChain | LangGraph | LlamaIndex | Prompt Engineering | OpenAI GPT | Azure OpenAI | Claude | Gemini | Hugging Face | Vector Databases | Embeddings | Semantic Search | REST APIs | MCP | Enterprise Integration | AWS | Azure | GCP | Docker | Kubernetes | Microservices
+
+Candidate Profile
+
+We are looking for a senior engineering professional who can independently design, develop, integrate, and deploy enterprise-grade Generative AI applications and AI Agents. Candidates should demonstrate hands-on implementation experience rather than only AI research, conceptual knowledge, or prompt-writing experience.
+
+Regards,
+
+Abhishek Kumar Jha
+
+Excellon Solutions Pvt. Ltd. || 9729612542
+
+abhishek.jha@excelonsolutions.com
+
+Helping Every day To Bring Out Your Best

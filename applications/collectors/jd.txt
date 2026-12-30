@@ -1,0 +1,21 @@
+Source: https://www.linkedin.com/comm/jobs/view/4460624215/?trackingId=3qj523t1ORBEkE8EFr0taQ%3D%3D&refId=Ct%2BoFeE%2FZt5v7hsnXEzYWw%3D%3D
+
+Principal Software Engineer, PSA CX at Collectors
+Location: Santa Ana, CA
+
+Collectors is seeking a Principal Software Engineer to join our PSA CX team. This role will involve leading the development of innovative solutions for our customer experience platforms. The ideal candidate will have extensive experience in software engineering, architecture, and leadership, with a strong background in cloud technologies and microservices.
+
+Key Responsibilities:
+- Lead the design and development of scalable software solutions.
+- Collaborate with cross-functional teams to deliver high-quality products.
+- Drive the adoption of best practices in software engineering and architecture.
+- Mentor and guide junior engineers.
+
+Qualifications:
+- Extensive experience in software engineering and architecture.
+- Proficient in Python and cloud technologies (AWS, GCP).
+- Strong background in microservices and API development.
+- Experience in leading cross-functional teams and Agile methodologies.
+- Experience with PSA CX or similar customer experience platforms is a plus.
+
+Collectors is the leading creator of innovative solutions for the collectibles industry. Join us to make a significant impact in a dynamic and growing company.

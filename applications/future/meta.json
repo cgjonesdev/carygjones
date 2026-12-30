@@ -1,0 +1,22 @@
+{
+  "company": "Future",
+  "client": null,
+  "role": "Staff Backend Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-28",
+  "updated": "2026-08-28",
+  "salary": "$200,000 - $230,000 a year",
+  "styling_notes": "The resume design utilizes a clean and modern palette, emphasizing readability and professionalism, suitable for tech roles.",
+  "notes": "Strong match due to extensive Python API and web development experience, cloud infrastructure expertise, and healthcare-related project experience.",
+  "apply_url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_42RS2-bQBRG_wtSWZUYZngMllBVP-Ji44SAcetu0DAMeHgXDw83yn_vpIssuurqSufT1dX9zqs0SEvpynl3Wy4W0zQ9sCalNH0gbb3oyYJU5ZeidCykUi3LMNENy7RUKGd9WztFmzCAYzFqzMlV6SkmnI2Ys7ZRaKNEYUxrzCqZl45WarAZjHEsMIdI1eUkcfIVSeuGnOcswFngnpJ1_BJM9vakpevQ--a_GJsJ3Z-P4Ku2AyFEh_3FusTMeFRSEDSlSqOnrirOCIQd30Z3eAlNi9nWfi7yat_PG795RJbxc0h2OvoeH8Fum569tvcrZQ1vrs7r4OZNwA1NiFe599y13vxUsIt3ruLxQH_EEXLjsbORqUWf4EaeS5I4YbsaTesIsqKBBz-oV4HqJr_LdJ36vtwX3cerejeAX2mvqrr0Waql5auECWmHhrupaByoJtSAbqgixHm-b5O_WFM1YCJg25YmAlIxUp6ufTvkVxHyfqAf9N5RgUZGJ1G_oO9CBPhfJWKDl-8H_9Eivb39AaUmGnITAgAA/7WGdAerDp0tGZs-LM1_x2fjzUwCDTibsgmDwfNIP-fk",
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0477f20ac70fc0",
+    "thread_id": "1a0477f20ac70fc0",
+    "subject": "Staff Backend Engineer @ Future",
+    "sender": "Indeed <donotreply@match.indeed.com>"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "company": "Harris Computer",
+  "client": null,
+  "role": "Senior Software Engineer, Applied AI",
+  "location": "Ontario, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-26",
+  "updated": "2026-11-26",
+  "salary": null,
+  "styling_notes": "The resume design maintains a professional and clean layout, emphasizing technical skills and accomplishments relevant to the role.",
+  "notes": "Extensive experience in AI and cloud architecture, proficient in Python and frameworks like FastAPI and Django, strong background in microservices and API development, experience in healthcare domain and HIPAA compliance.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4494195723/?trackingId=BHeBRlaXt46JJke4b1oeMw%3D%3D&refId=r6uJr1xKeH6bLKzSXWXJfw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4494195723",
+  "source_email": {
+    "message_id": "1a21385d0064da66",
+    "thread_id": "1a21385d0064da66",
+    "subject": "Senior Software Engineer, Applied AI job at Harris Computer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

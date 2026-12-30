@@ -1,0 +1,13 @@
+{
+  "company": "Anduril Industries",
+  "client": null,
+  "role": "Software Engineer (Radar)",
+  "location": "Fort Collins, CO / Broomfield, CO (On-site)",
+  "match_score": 68,
+  "status": "ready",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "salary": "$123,000–$162,000/yr + equity",
+  "styling_notes": "Defense-hardware engineering layout: charcoal (#1a1d21) text, restrained Anduril-like black/steel accent (#111827 / #334155), dense sans-serif structure, and high-contrast section rules. Avoids consumer-tech teal or AI-startup palettes.",
+  "notes": "Greenhouse job 5327905007. Generated at Cary's request despite 68% score. Separate from applications/anduril-industries/ (Senior Software Engineer, Data Engineering, Santa Ana). Gaps stated honestly: production C++ is required and not on the base resume; Hospira historical .NET Telnet client was written in C++/CLI, which is not claimed as modern production C++. No radar, CUDA, protobuf, or embedded Linux NVIDIA experience. A.S. vs bachelor's; posting allows equivalent practical experience. Marine Corps veteran; clearance eligibility not claimed as an active clearance. Anduril requests transcripts in the early application process. Apply URL: https://job-boards.greenhouse.io/andurilindustries/jobs/5327905007"
+}

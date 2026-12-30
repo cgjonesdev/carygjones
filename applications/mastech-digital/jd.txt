@@ -1,0 +1,4 @@
+Source: https://www.linkedin.com/comm/feed/update/urn:li:activity:7488602604902510592?origin=NETWORK_CONVERSATIONS
+
+Subject: Aman Goyal - Team Lead - Driving Delivery & Team Excellence posted: Hiring: Full Stack Engineer
+I'm sharing an exciting opportunity for a Full Stack Engineer with Mastech Digital. Open to candidates willing to work remotely. The role involves working on both frontend and backend technologies, with a focus on delivering high-quality software solutions. Ideal candidates should have strong experience in software engineering, particularly with Python, Django, and Flask for backend development, as well as proficiency in frontend technologies like React or Angular. Experience with cloud technologies (AWS, GCP) and containerization (Docker) is also essential. The role requires collaboration with cross-functional teams to design and implement microservices architecture and RESTful APIs.

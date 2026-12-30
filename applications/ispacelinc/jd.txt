@@ -1,0 +1,29 @@
+Source: Dice
+
+AI Engineer
+
+Company: iSpace, Inc
+Location: Burbank, California, USA
+Posted: 11-25-2026
+
+Job Description:
+
+Join our dynamic team as an AI Engineer at iSpace, Inc, where you will be at the forefront of developing cutting-edge AI solutions. We are looking for a talented individual with extensive experience in AI and machine learning integration, a strong background in Python, and cloud architecture expertise. Your role will involve developing scalable microservices and APIs, with a focus on healthcare and regulated environments.
+
+Key Responsibilities:
+- Design and implement AI-driven solutions using Python and cloud technologies.
+- Develop and maintain scalable microservices and APIs.
+- Collaborate with cross-functional teams to integrate AI capabilities into existing systems.
+- Ensure compliance with healthcare regulations and standards.
+
+Qualifications:
+- Proven experience in AI and machine learning integration.
+- Strong proficiency in Python and cloud architecture (AWS, GCP).
+- Experience in developing microservices and APIs.
+- Familiarity with healthcare compliance and standards.
+- Excellent problem-solving skills and attention to detail.
+
+Preferred:
+- Experience with TypeScript is a plus.
+
+Join us in Burbank, CA, and contribute to groundbreaking AI solutions that make a difference in healthcare.

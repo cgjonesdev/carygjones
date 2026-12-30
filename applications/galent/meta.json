@@ -1,0 +1,23 @@
+{
+  "company": "Galent",
+  "client": null,
+  "role": "Python Developer",
+  "location": "Chandler, AZ 85248",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-19",
+  "updated": "2026-11-19",
+  "salary": null,
+  "styling_notes": "The resume design should maintain a professional and clean layout, emphasizing technical skills and relevant experience.",
+  "notes": "Strong experience in Python and FastAPI development. Proficient in building RESTful APIs and working with JSON-based service integrations. Experience with Docker, Kubernetes, and cloud-native application deployment. Hands-on full stack software development experience. No experience mentioned with React or TypeScript. No experience with Oracle or PLSQL.",
+  "apply_url": "mailto:Koricherla.sairahm@galent.com",
+  "apply_method": "email",
+  "source_email": {
+    "message_id": "1a1f0157205e7b02",
+    "thread_id": "1a1f0157205e7b02",
+    "subject": "Exciting Opportunity for Python Developer : Job Location: Chandler, AZ 85248- Onsite Mode",
+    "sender": "Koricherla Sai Rahm <Koricherla.sairahm@galent.com>"
+  },
+  "recruiter_email": "Koricherla.sairahm@galent.com",
+  "recruiter_name": "Koricherla"
+}

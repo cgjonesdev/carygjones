@@ -1,0 +1,24 @@
+{
+  "company": "Alignerr",
+  "client": null,
+  "role": "Software Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-06",
+  "updated": "2026-11-06",
+  "salary": "$60\u2013$100 USD/hour",
+  "styling_notes": "The resume design should emphasize remote work capabilities and AI integration skills.",
+  "notes": "Cary has extensive experience in software engineering and AI integration, making him a strong fit for Alignerr's remote opportunities. However, there is no specific mention of experience with AI coding assistants.",
+  "apply_url": "https://app.alignerr.com/home?job-id=6a488523-bb35-43ef-974a-a731c91d087f",
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1adeb90895c901",
+    "thread_id": "1a1adeb90895c901",
+    "subject": "Start November with a paid AI coding opportunity",
+    "sender": "Alignerr <onboarding@alignerr.com>"
+  },
+  "recruiter_email": "onboarding@alignerr.com",
+  "recruiter_name": "Alignerr"
+}

@@ -1,0 +1,41 @@
+Source: Excelon Solutions
+
+Role: Python Software Engineer/Developer - Hands-On Cloud Platform (Infra Experience)
+
+Location: Sunnyvale, CA (FULL TIME)
+
+Skills to focus:
+
+Strong Python development experience
+Good experience with all kinds of databases (structured, non-structured)
+Cloud experience (AWS or GCP or AliCloud)
+Good Kubernetes experience
+Nice to have Open search experience
+
+Overview (Focus more on Software Engineer)
+
+We are looking for a hands-on Software Engineer to join our Cloud Platform team. This role blends software engineering with SRE practices, building and operating scalable, resilient services on AWS. You'll write production code, own service reliability, and work across databases, search infrastructure, and automation tooling to keep platform services performant and highly available. Will require some experience with AI.
+
+Required skills: Very strong Software Engineer with experience in Infra. Need to have strong experience in Python, Open Search, MongoD, AWS.
+
+Key Responsibilities
+
+We're looking for a Software Developer with 5+ years of experience to develop and scale platform services across a diverse database ecosystem and cloud infrastructure.
+
+Responsibilities
+
+Develop scalable software solutions across database technologies ( PostgreSQL, MongoDB, etc.)
+Develop automation and services primarily in Python
+Develop and architect solutions in cloud environments (AWS, AliCloud, etc.) for scalability, reliability, and security
+Contribute to application architecture decisions from design through development
+Develop and optimize search/indexing capabilities using OpenSearch
+Collaborate with Admins, Security, and Platform teams to deliver production-grade software
+
+Required Qualifications
+
+5+ years of software development experience in a highly scalable and complex production environment
+Strong knowledge of relational/non-relational databases — PostgreSQL, MongoDB, etc.
+Proficiency in Python (required)
+Hands-on development experience with cloud platforms — AWS, AliCloud (or similar required)
+Demonstrated experience contributing to application architecture
+Experience developing with OpenSearch and deploying on Kube and virtual instances

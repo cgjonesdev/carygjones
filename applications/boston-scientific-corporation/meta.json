@@ -1,0 +1,24 @@
+{
+  "company": "Boston Scientific Corporation",
+  "client": null,
+  "role": "System Engineer",
+  "location": "Valencia, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-05",
+  "updated": "2026-11-05",
+  "salary": "$78.75/Hour",
+  "styling_notes": "The resume design should maintain a professional and clean layout, emphasizing technical skills and relevant experience in the medical device domain.",
+  "notes": "Cary has strong expertise in Python, software development, and testing. His experience with FDA/compliance documentation and medical devices aligns well with the job requirements. However, specific BLE and Wi-Fi testing experience, as well as explicit leadership in running projects, are not detailed in his experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1a86a17b6d2d78",
+    "thread_id": "1a1a86a17b6d2d78",
+    "subject": "Now Hiring   - Let's Connect or forward to a friend!",
+    "sender": "Jessica Mendez <jmendez@spstaffing.com>"
+  },
+  "recruiter_email": "jmendez@spstaffing.com",
+  "recruiter_name": "Jessica"
+}

@@ -1,0 +1,35 @@
+Source: https://www.linkedin.com/comm/jobs/view/4468808388/?trackingId=%2B7GA1WjxSiSlxvwS7d%2F2fQ%3D%3D&refId=36N6zLSyQAK0n%2Fs%2F1OUy1w%3D%3D
+
+Staff Engineer
+Cloud Campaign
+United States
+
+About the Company
+Cloud Campaign is a Series A startup that provides a social media management platform designed to help agencies scale. Our platform automates the tedious parts of social media management, allowing agencies to focus on what they do best - creating engaging content and building relationships with their clients.
+
+Role Overview
+As a Staff Engineer at Cloud Campaign, you will lead the design and development of our backend systems, ensuring they are scalable, reliable, and secure. You will work closely with cross-functional teams to deliver high-quality software that meets the needs of our customers.
+
+Responsibilities:
+- Lead the architecture and implementation of backend services
+- Collaborate with product and design teams to deliver new features
+- Ensure the reliability and scalability of our systems
+- Mentor junior engineers and promote best practices
+
+Qualifications:
+- Extensive experience with cloud architecture and microservices
+- Strong proficiency in Python and related frameworks
+- Experience with distributed systems and RESTful APIs
+- Proven leadership skills and experience as a technical lead
+- Excellent problem-solving skills and attention to detail
+
+Preferred Qualifications:
+- Experience with marketing technology platforms
+- Familiarity with social media management tools
+
+Benefits:
+- Competitive salary and equity options
+- Remote work flexibility
+- Health, dental, and vision insurance
+- Professional development opportunities
+- Collaborative and inclusive company culture

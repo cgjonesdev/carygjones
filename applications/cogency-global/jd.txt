@@ -1,0 +1,9 @@
+Source: https://cts.indeed.com/v3/H4sIAAAAAAAA_42RXY-iMBRA_wvJ-rSMBaSoidn4sY6iDq4fC8wLKW2BUqBOLYJO5r8vsw_zsE_7dJNzcnOTe961WhtrmVKX67jfb5rmiVWEUvKERdmXuI8L_iPnEzCwiDMkwBw6iECH9BIpykkuYmaiqBslUjjTJUVYsRtSTFQ6rfTzMaIlYkVP8YnBnYHMqxE0pXQAMHpxPMmk51-zclrRPAha5Ayj1i53HqUZe01MQu3kkW6bVbRQ7vNUTZdsP_NAnhQp-dXOHW9thiAV8HFSHCxGJXyZB2_byLXNzY7DlUp817f9aRj5yVY3gma2udfMbQ6hZd3oYY3CR5Do4RWEYnOjVns4AgnpxfaPhXf3MnjKG8zjajlD81C8hpdZmrKzPVydXZSq38u9R0saNi-H3BYLlX6zFr2W43hyFHMdOjsT82g6-hm0zzOwiR-czMl-35P55esVJS2LQQ2HINa-a6U2ftcQxqKu1Jp0RUwALcMc2KCTKE1dEf_FBjBHBhg50LQ7gQuG-SmTok6zTipZ0y96v9AO3Rhtujwd_QzWgf9N1m0o_nnwn2zax8cfduWChjMCAAA/q0SZQkZjiaTl0sBaTSiQGj_V-vzSN6YqIpqOetpQP4M
+
+Development Lead
+Cogency Global
+Remote
+Schedule: Monday to Friday
+Work setting: Remote
+
+Cogency Global is continuously modernizing its technology behind its corporate, legal, and compliance services. We are looking for a development lead who has done this kind of work before: an engineer who has taken a mature, business-critical platform, where years of business rules live deep in its code base, and moved it piece by piece to a modern cloud architecture without ever stopping the platform.

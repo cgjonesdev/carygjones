@@ -1,0 +1,22 @@
+{
+  "company": "Lab37",
+  "client": null,
+  "role": "Staff Software Engineer",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-31",
+  "updated": "2026-08-31",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette to enhance readability and highlight key achievements.",
+  "notes": "Focus on AI, cloud architecture, and microservices. Highlight leadership and mentoring experience.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4442182789/?trackingId=qZcgQVTtg3zkRViRnS2zRQ%3D%3D&refId=YacIboY8fJ5%2BZfuMZxRlcw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4442182789",
+  "source_email": {
+    "message_id": "1a0597ea1128a242",
+    "thread_id": "1a0597ea1128a242",
+    "subject": "Staff Software Engineer at Lab37",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

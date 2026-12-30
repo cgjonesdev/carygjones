@@ -1,0 +1,24 @@
+{
+  "company": "Intuit Quickbooks",
+  "client": null,
+  "role": "Developer",
+  "location": "Remote",
+  "match_score": 96,
+  "status": "ready",
+  "created": "2026-10-30",
+  "updated": "2026-10-30",
+  "salary": null,
+  "styling_notes": "The resume design should reflect a professional and modern aesthetic, emphasizing technical skills and achievements relevant to API development.",
+  "notes": "Strong experience with API development and integration, particularly with QuickBooks Online APIs. Proven track record in cloud-based solutions and developer onboarding. Familiarity with GraphQL APIs and financial software environments.",
+  "apply_url": null,
+  "apply_method": "Online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a188310f9b0185e",
+    "thread_id": "1a188310f9b0185e",
+    "subject": "Intuit Developer News: October 2026",
+    "sender": "Intuit Developer Group <IntuitPartners@dp.intuit.com>"
+  },
+  "recruiter_email": "IntuitPartners@dp.intuit.com",
+  "recruiter_name": "Intuit"
+}

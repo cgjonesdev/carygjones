@@ -1,0 +1,22 @@
+{
+  "company": "George Recruitment Intelligence OS",
+  "client": null,
+  "role": "Principal Engineer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-02",
+  "updated": "2026-09-02",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for a senior technical role.",
+  "notes": "Extensive experience in leading technical strategy and AI integration. Strong background in cloud architecture and microservices. Proven ability to work in remote environments.",
+  "apply_url": null,
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a061a610a63bee1",
+    "thread_id": "1a061a610a63bee1",
+    "subject": "Cary, I\u2019m still waiting for your response",
+    "sender": "\"Craig (via LinkedIn)\" <messages-noreply@linkedin.com>"
+  }
+}

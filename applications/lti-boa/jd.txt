@@ -1,0 +1,53 @@
+Source: Job Hiring PYTHON DEVELOPER on Dallas, TX
+
+Hello,
+
+PYTHON DEVELOPER
+
+Location: Dallas, TX
+Job Type: Full-Time
+Experience: 8–12 Years
+Client: LTI – BOA
+Interview - Onsite
+
+Job Summary
+
+We are seeking an experienced Senior Python Developer with 8–12 years of software development experience and strong expertise in Python programming, backend development, API development, and database technologies. The ideal candidate should have hands-on experience designing, developing, and maintaining scalable applications, building RESTful APIs, and working with enterprise-level systems.
+
+Key Responsibilities
+
+Design, develop, and maintain scalable backend applications using Python.
+Write clean, efficient, reusable, and well-documented Python code.
+Develop and integrate RESTful APIs and microservices.
+Work with Python frameworks such as Django, Flask, or FastAPI.
+Design and optimize SQL queries and database operations.
+Work with relational and NoSQL databases.
+Implement application security, authentication, and authorization.
+Perform debugging, troubleshooting, and performance optimization.
+Develop unit tests and ensure code quality.
+Collaborate with frontend developers, architects, QA teams, and business stakeholders.
+Participate in code reviews and follow software development best practices.
+Work with CI/CD pipelines and cloud-based deployment environments.
+
+Required Skills
+
+Must-Have Skills:
+
+8–12 years of experience in software development.
+Strong hands-on experience in Python programming.
+Expertise in Django, Flask, or FastAPI.
+Strong experience in REST API development and integration.
+Good knowledge of SQL and database management.
+Experience with Object-Oriented Programming (OOP).
+Knowledge of data structures and algorithms.
+Experience with Git and version control.
+Strong debugging, troubleshooting, and problem-solving skills.
+Experience writing unit tests using PyTest or Unittest.
+
+Required Qualifications
+
+Bachelor's or Master's degree in Computer Science, IT, or a related field.
+8–12 years of professional software development experience.
+Strong analytical and communication skills.
+Ability to work independently and lead technical discussions.
+Experience working in enterprise application development environments.

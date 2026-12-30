@@ -1,0 +1,22 @@
+{
+  "company": "ForFutures Financial, Planning",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "Santa Ana, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-17",
+  "updated": "2026-09-17",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize technical skills and project impact, using a clean layout to highlight relevant experience.",
+  "notes": "The position requires strong cloud architecture skills, particularly with AWS, and experience with microservices. Experience in financial services is a plus.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4467750888/?trackingId=uYWbcI7hyrve6nmfEs%2BZUQ%3D%3D&refId=q2m%2FvBHREONuGVG3WC5tKw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4467750888",
+  "source_email": {
+    "message_id": "1a0ab76834b14e86",
+    "thread_id": "1a0ab76834b14e86",
+    "subject": "ForFutures Financial, Planning, a financial advisory practice of Ameriprise Financial Services LLC is hiring a Senior Software Engineer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

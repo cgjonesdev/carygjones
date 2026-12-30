@@ -1,0 +1,24 @@
+{
+  "company": "Match Group, LLC",
+  "client": null,
+  "role": "Senior Backend Engineer",
+  "location": "New York, United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-19",
+  "updated": "2026-08-19",
+  "salary": "USD 10,000/yr",
+  "styling_notes": "The resume design uses a clean, modern palette to enhance readability and professional appeal.",
+  "notes": "Extensive experience in backend development with Python frameworks (FastAPI, Django). Strong understanding of microservices architecture. Proven track record in cloud infrastructure (AWS, GCP). Experience with RESTful API design and implementation.",
+  "apply_url": "https://haystack.cv/go?j=f3e5867e-445d-4b3a-85f5-01e9aaeca610&s=searches-email&sub=7260a8f9-0dc6-4c60-b170-a9e7f965c844&u=https%3A%2F%2Fclick.appcast.io%2Ft%2F7xiCphWND0y9tRlwQcRO5yxnbDcv7WIDnmpilvkkMfTLwiGXCYSME97GxEndY-ie&t=Senior%20Backend%20Engineer&c=Match%20Group%2C%20LLC",
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a019402c14193c4",
+    "thread_id": "1a019402c14193c4",
+    "subject": "Match Group, LLC is hiring - USD 10,000/yr",
+    "sender": "Haystack Jobs <alerts@alerts.haystack.cv>"
+  },
+  "recruiter_email": "alerts@alerts.haystack.cv",
+  "recruiter_name": "Haystack"
+}

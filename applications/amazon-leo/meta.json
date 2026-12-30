@@ -1,0 +1,24 @@
+{
+  "company": "Amazon Leo",
+  "client": null,
+  "role": "SDE - Satellite Storage Health",
+  "location": "Redmond, Washington",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-01",
+  "updated": "2026-10-01",
+  "salary": null,
+  "styling_notes": "The resume design should emphasize technical skills and relevant experience, using a clean layout to highlight key competencies.",
+  "notes": "Strong proficiency in Python and Java. Extensive experience with Linux-based development environments. Solid experience with shell scripting (Bash). 7+ years of professional software development experience. Experience working in Agile/Scrum development environments.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0f3e3f583e4208",
+    "thread_id": "1a0f3e3f583e4208",
+    "subject": "Full Time Position: SDE - Satellite Storage Health in Redmond, Washington ( Day 1 Onsite)",
+    "sender": "\"Ravi Yadav (Exl Neo)\" <ravi.yadav@exlneo.com>"
+  },
+  "recruiter_email": "ravi.yadav@exlneo.com",
+  "recruiter_name": "Ravi"
+}

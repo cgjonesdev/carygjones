@@ -1,0 +1,24 @@
+{
+  "company": "Huntington Bank",
+  "client": null,
+  "role": "Java Api Developer",
+  "location": "Hybrid - Detroit, MI, Columbus, OH, Minneapolis, MN, Dallas, TX",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-26",
+  "updated": "2026-11-26",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to highlight technical skills and achievements, ensuring clarity and readability.",
+  "notes": "Strong alignment with API development, cloud technologies, and DevOps practices. Lacks specific Java experience.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a2146ce4eac9ef1",
+    "thread_id": "1a2146ce4eac9ef1",
+    "subject": "Job Opening_  Java Api Developer _ Huntington Bank _ Hybrid _ Detroit, MI, Columbus, OH, Minneapolis, MN, Dallas, TX _ Contract to Hire",
+    "sender": "Manigandan N <manign@devcare.com>"
+  },
+  "recruiter_email": "manign@devcare.com",
+  "recruiter_name": "Manigandan"
+}

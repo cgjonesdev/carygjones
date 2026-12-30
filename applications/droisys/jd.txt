@@ -1,0 +1,64 @@
+Source: Oorwin Email
+
+About Company,
+
+Droisys is an innovation technology company focused on helping companies accelerate their digital initiatives from strategy and planning through execution. We leverage deep technical expertise, Agile methodologies, and data-driven intelligence to modernize systems of engagement and simplify human/tech interaction.
+
+Amazing things happen when we work in environments where everyone feels a true sense of belonging and when candidates have the requisite skills and opportunities to succeed. At Droisys, we invest in our talent and support career growth, and we are always on the lookout for amazing talent who can contribute to our growth by delivering top results for our clients. Join us to challenge yourself and accomplish work that matters.
+
+Here's the job details
+
+Senior Python Backend Developer
+
+Location: San Francisco/Milpitas, CA-Hybrid
+Reports to: Engineering Manager / Tech Lead
+
+About the Role
+
+We're growing our backend engineering team and looking for a Senior Python Developer to help design and build core services for a data-intensive SaaS platform. You'll work on business logic services, third-party integrations, and data pipelines that power our product.
+
+Responsibilities
+
+Design and build backend services and APIs using Python and FastAPI (or similar frameworks)
+Build and maintain integrations with third-party platforms via REST APIs, webhooks, and OAuth
+Design and maintain PostgreSQL schemas, with attention to data integrity, precision, and auditability
+Build and maintain scheduled/batch processing pipelines (e.g., Celery) for recurring data processing jobs
+Collaborate with data science/ML engineers on services that consume or serve model outputs via API
+Write thorough unit and integration tests for core business logic
+Participate in architecture decisions, code reviews, and on-call rotation
+Work closely with frontend engineers to design clean, well-documented APIs
+
+Required Qualifications
+
+5+ years professional experience with Python, including strong proficiency with FastAPI
+Strong experience with PostgreSQL, including schema design, indexing, and query optimization
+Comfort with precise numeric handling in contexts where accuracy and correctness are critical
+Experience with task queues/schedulers (Celery, APScheduler, or similar) for batch/async processing
+Experience integrating with third-party REST/SOAP APIs (webhooks, OAuth, retries, idempotency patterns)
+Solid understanding of software testing practices, especially for business-rule-heavy systems
+Strong written communication skills
+
+Preferred Qualifications
+
+Experience with systems requiring high data integrity or auditability (e.g., regulated industries, financial or compliance-adjacent systems)
+Experience with enterprise system integrations (ERP, CRM, or similar platforms)
+Familiarity with pandas, scikit-learn, or forecasting/ML libraries
+Experience with event-driven architectures (Kafka, RabbitMQ, SQS)
+Experience with gRPC/Protobuf or other strongly-typed service contracts
+Prior experience in fintech or other audit-adjacent domains
+
+Droisys is an equal opportunity employer. We do not discriminate based on race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Droisys believes in diversity, inclusion, and belonging, and we are committed to fostering a diverse work environment.
+
+Thank you so much ,
+
+Sunil Singh (He/Him)
+Delivery Manager , Droisys
+
+M- +1 408-459-0117, | O- +1 408-8748-333 x 225 | sunil.k@droisys.com | Linkedin
+
+Follow us for opportunities
+
+xxx@oorwin.com or 000-000-0000 .
+Never miss a beat! Follow us on Linkedin , Twitter , and Facebook . -->
+
+Don’t want any more emails? Unsubscribe .

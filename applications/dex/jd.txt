@@ -1,0 +1,19 @@
+Source: https://www.linkedin.com/comm/jobs/view/4480957887/?trackingId=fGG9drng8jTAmpFsJzn6cw%3D%3D&refId=0qHfXnfQH7%2BLfAc8EzNAGA%3D%3D
+
+Founding Software Engineer (up to $200k) at Dex
+
+Dex is seeking a Founding Software Engineer to join our team in Los Angeles, CA. As a founding engineer, you will play a critical role in shaping the technology and architecture of our platform. We are looking for a highly experienced engineer with a strong background in API microservices, cloud infrastructure, and modern software development practices. The ideal candidate will have proven leadership skills, experience in startup environments, and a passion for building innovative solutions.
+
+Responsibilities:
+- Design and implement scalable API microservices and cloud infrastructure
+- Collaborate with cross-functional teams to deliver high-impact features
+- Lead technical architecture decisions and mentor junior engineers
+- Ensure code quality and security standards are met
+- Drive the adoption of modern development practices and tools
+
+Qualifications:
+- Extensive experience in software engineering and architecture
+- Strong background in Python and frameworks like FastAPI and Django
+- Proven leadership as a Scrum Master or technical lead
+- Experience in healthcare or regulated environments is a plus
+- Startup experience is highly desirable

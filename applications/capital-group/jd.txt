@@ -1,0 +1,19 @@
+Source: https://www.linkedin.com/comm/jobs/view/4490190202
+
+AI Engineer Lead
+Capital Group
+Los Angeles, CA
+
+Responsibilities:
+- Lead and manage a team of AI engineers to develop and deploy AI solutions.
+- Collaborate with cross-functional teams to integrate AI capabilities into existing systems.
+- Drive the design and implementation of AI models and algorithms.
+- Ensure AI solutions are scalable, robust, and secure.
+- Stay updated with the latest advancements in AI and machine learning.
+
+Qualifications:
+- Extensive experience in AI and machine learning.
+- Strong background in Python and cloud architecture (AWS, GCP).
+- Proven leadership skills with experience managing engineering teams.
+- Experience in developing microservices and RESTful APIs.
+- Knowledge of financial services or investment management is a plus.

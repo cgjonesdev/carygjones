@@ -1,0 +1,24 @@
+{
+  "company": "Liberty Mutual Investments",
+  "client": null,
+  "role": "AWS Data Engineer - Private Credit",
+  "location": "Boston, MA - Hybrid",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-10-30",
+  "updated": "2026-10-30",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette, emphasizing readability and clarity, suitable for technical roles.",
+  "notes": "The candidate has strong AWS and data engineering skills but lacks specific experience in Private Credit and Snowflake.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a18967a32d0d607",
+    "thread_id": "1a18967a32d0d607",
+    "subject": "AWS Data Engineer - Private Credit  || Contract || Boston, MA- Hybrid",
+    "sender": "Sivaperumal Pauldurai <siva.p@vdartinc.com>"
+  },
+  "recruiter_email": "siva.p@vdartinc.com",
+  "recruiter_name": "Sivaperumal"
+}

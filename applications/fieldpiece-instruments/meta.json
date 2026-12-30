@@ -1,0 +1,22 @@
+{
+  "company": "Fieldpiece Instruments",
+  "client": null,
+  "role": "Sr. AI Engineer",
+  "location": "Orange, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-28",
+  "updated": "2026-09-28",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for technical roles.",
+  "notes": "Extensive experience in AI and machine learning integration, strong background in Python and cloud architecture (AWS, GCP), proven track record in developing scalable microservices and APIs, experience in healthcare and regulated environments. Specific experience with embedded systems not highlighted in resume, no direct mention of working with hardware or firmware integration.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4472418176/?trackingId=wW2c%2BrgUxIUidrzs4TNN0Q%3D%3D&refId=e%2BZ13GdBRqIydWcd%2BPxr6w%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4472418176",
+  "source_email": {
+    "message_id": "1a0e3ae97ecd76f9",
+    "thread_id": "1a0e3ae97ecd76f9",
+    "subject": "Fieldpiece Instruments is hiring a Sr. AI Engineer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

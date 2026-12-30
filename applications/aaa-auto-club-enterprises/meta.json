@@ -1,0 +1,22 @@
+{
+  "company": "AAA Auto Club Enterprises",
+  "client": null,
+  "role": "Sr. Software Engineer - CloudOps",
+  "location": "Los Angeles, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-25",
+  "updated": "2026-09-25",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, aligning with the technical nature of the role.",
+  "notes": "Extensive experience in cloud infrastructure and DevOps practices. Strong background in Python and microservices architecture. Proven ability to lead cross-functional teams and manage projects.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4469365430/?trackingId=VmVrY00trye6uNSDAXdCjA%3D%3D&refId=Xv1rUnzy05iozJh8pTux7w%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4469365430",
+  "source_email": {
+    "message_id": "1a0d4a95c98a2811",
+    "thread_id": "1a0d4a95c98a2811",
+    "subject": "AAA Auto Club Enterprises is hiring a Sr. Software Engineer - CloudOps",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

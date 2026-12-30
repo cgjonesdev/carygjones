@@ -1,0 +1,22 @@
+Source: https://www.linkedin.com/comm/jobs/view/4485101626/?trackingId=7sx1Q8HO7lDTFPp0GVd0bw%3D%3D&refId=iLf5anAvcmQQLKf9mSKw4w%3D%3D
+
+Sr. AI Engineer
+CalPrivate Bank
+Orange County, CA
+
+Job Description:
+CalPrivate Bank is seeking a Sr. AI Engineer to join our team in Orange County, CA. The ideal candidate will have extensive experience in AI and machine learning integration, with a strong background in Python and cloud architecture (AWS, GCP). You will be responsible for developing and deploying AI models, enhancing our data processing capabilities, and integrating AI solutions into our banking systems.
+
+Responsibilities:
+- Develop and deploy AI models to enhance banking operations.
+- Integrate AI solutions into existing systems and workflows.
+- Collaborate with cross-functional teams to identify AI opportunities.
+- Ensure compliance with regulatory standards in AI deployments.
+
+Qualifications:
+- Proven experience in AI and machine learning.
+- Proficiency in Python and cloud platforms (AWS, GCP).
+- Experience with microservices and API development.
+- Strong problem-solving skills and attention to detail.
+- Experience in financial services or banking is a plus.
+- Ability to work on-site in Orange County, CA.

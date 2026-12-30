@@ -1,0 +1,24 @@
+{
+  "company": "Edge Global LLC",
+  "client": null,
+  "role": "Full-stack developer \u0013 Python",
+  "location": "Sunnyvale, CA",
+  "match_score": 90,
+  "status": "ready",
+  "created": "2026-09-08",
+  "updated": "2026-09-08",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional layout, emphasizing key skills and experiences relevant to the role.",
+  "notes": "Strong match with Cary's experience in Python, FastAPI, Django, Flask, and system design. Experience in distributed systems and API development aligns well.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a08137698e63914",
+    "thread_id": "1a08137698e63914",
+    "subject": "Full Time || Full-stack developer \u2013 Python || Sunnyvale, CA",
+    "sender": "Naresh Singh <naresh@edgeglobal.net>"
+  },
+  "recruiter_email": "naresh@edgeglobal.net",
+  "recruiter_name": "Naresh"
+}

@@ -1,0 +1,24 @@
+{
+  "company": "Boeing Employees Credit Union",
+  "client": null,
+  "role": "Software Developer",
+  "location": "Remote or Washington, USA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-31",
+  "updated": "2026-08-31",
+  "salary": null,
+  "styling_notes": "The resume design maintains a clean and professional look, emphasizing technical skills and achievements relevant to the software development role.",
+  "notes": "The role matches Cary's expertise in software development, cloud architecture, and API development. However, there is no specific experience with Boeing or financial services.",
+  "apply_url": null,
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a04e0548b4ce1d8",
+    "thread_id": "1a04e0548b4ce1d8",
+    "subject": "Your IntelliSearch Alert: Software Developer at Boeing Employees Credit Union.",
+    "sender": "Dice <dice@connect.dice.com>"
+  },
+  "recruiter_email": "dice@connect.dice.com",
+  "recruiter_name": "Dice"
+}

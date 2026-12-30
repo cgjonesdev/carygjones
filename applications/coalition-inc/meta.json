@@ -1,0 +1,22 @@
+{
+  "company": "Coalition, Inc.",
+  "client": null,
+  "role": "Senior Software Engineer",
+  "location": "United States",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-14",
+  "updated": "2026-09-14",
+  "salary": null,
+  "styling_notes": "The resume design emphasizes clarity and professionalism, suitable for senior-level positions.",
+  "notes": "Extensive experience in software engineering and architecture, strong background in Python and cloud technologies (AWS, GCP), proven track record in developing scalable microservices and APIs, experience in healthcare and compliance-related projects",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4434906115/?trackingId=YvS6%2BQfRums4xymfl6mRLA%3D%3D&refId=2l4cd8rgkA9fM3g8GCZkgg%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4434906115",
+  "source_email": {
+    "message_id": "1a092408c76fffdb",
+    "thread_id": "1a092408c76fffdb",
+    "subject": "Explore new jobs for \u201cSenior Software Engineer\u201d",
+    "sender": "LinkedIn <jobs-noreply@linkedin.com>"
+  }
+}

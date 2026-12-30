@@ -1,0 +1,47 @@
+Source: Clovity
+
+Subject: Excellent Opportunity || Senior Python Fullstack Developer (Enterprise AI Platform) at Hartford, CT/ Jersey, NJ/ Plano, TX/ Austin, TX || W2
+
+Hi,
+
+I hope you are safe and doing well!
+
+My name is Anil from Clovity, and I just came across your profile and would like to check if you are available for new assignment. In case you are interested and available please let me know the best time to reach you and please forward me your updated copy of resume as the acknowledgement.
+
+Job Title: Senior Python Fullstack Developer (Enterprise AI Platform)
+
+Location: Remote but In-Person Client Meeting Required – Hartford, CT | Jersey City, NJ | Plano, TX | Austin, TX
+
+Experience: 12+ years
+
+Client Interview: In-Person is Mandatory
+
+Job Description: Senior Python Fullstack Developer (Enterprise AI Platform) role and are looking for strong, hands-on Python Fullstack professionals with experience in Python, React, AI/LLM integration, Neo4j, PostgreSQL, AWS, Docker, and Kubernetes.
+
+Role Overview: We are seeking a hands-on Senior Python Fullstack Developer with 10+ years of experience to design, build, and scale our AI-powered enterprise platform, CollateralIQ. In this role, you will lead end-to-end feature development across modern React frontends and asynchronous Python backends while driving the integration of cutting-edge AI features, specialized graph databases, and high-throughput data pipelines.
+
+Key Responsibilities & Tech Stack:
+
+Fullstack Engineering: Architect and write clean, scalable code using Python (FastAPI/Django) and React (TypeScript/Hooks), implementing state management via Redux or Context API.
+Backend & API Systems: Design high-performance RESTful APIs, utilizing async/await patterns and SQLAlchemy ORM within a distributed microservices architecture.
+AI & Graph Integration: Implement semantic search and OpenAI API integrations, working with specialized database paradigms like Neo4j (Cypher) alongside PostgreSQL.
+Data & Infrastructure: Collaborate with data teams on ETL/ELT pipelines (AWS Glue/Spark) and deploy containerized microservices using Docker and Kubernetes (AWS EKS).
+
+Qualifications:
+
+Bachelor's or Master's degree in Computer Science, Engineering, or a related field.
+10+ years of production experience in full-stack software development, database query optimization, and cloud-native systems.
+
+An E-Verify Employer
+
+Anil Kumar
+
+Lead Technical Recruiter
+
+anilk@clovity.com
+
+www.clovity.com
+
+Linkedin: https://www.linkedin.com/in/anil-kumar-b3458b57/
+
+This email and any attachments are intended solely for the use of the designated recipient(s) and may contain confidential or privileged information. If you are not the intended recipient, please notify the sender immediately and delete this email. Any unauthorized review, use, disclosure, or distribution is strictly prohibited.

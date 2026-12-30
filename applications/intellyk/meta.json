@@ -1,0 +1,24 @@
+{
+  "company": "Intellyk",
+  "client": null,
+  "role": "Python Full Stack Developer \u2013 AWS",
+  "location": "Dallas, TX (Hybrid)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-18",
+  "updated": "2026-11-18",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette that emphasizes readability and highlights key skills and experiences.",
+  "notes": "No explicit experience mentioned with React.js or Angular for frontend development. No mention of Terraform or AWS CloudFormation in the resume.",
+  "apply_url": "mailto:kalyan.babu@intellyk.com",
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1eb3a02a312d4e",
+    "thread_id": "1a1eb3a02a312d4e",
+    "subject": "Urgent Python Full Stack Developer \u2013 AWS Hybrid Position in TX",
+    "sender": "mandapati kalyan <kalyanmandapati4@gmail.com>"
+  },
+  "recruiter_email": "kalyanmandapati4@gmail.com",
+  "recruiter_name": "mandapati"
+}

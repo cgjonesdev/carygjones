@@ -1,0 +1,22 @@
+{
+  "company": "Disbo",
+  "client": null,
+  "role": "Senior Lead Developer",
+  "location": "Los Angeles Metropolitan Area",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-18",
+  "updated": "2026-09-18",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and professional palette to enhance readability and highlight key skills and experiences.",
+  "notes": "The role aligns well with Cary's experience in software engineering, cloud infrastructure, leadership, and API microservices. However, the resume does not explicitly detail 'Lead Developer' experience or Disbo's specific tech stack.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4467119619/?trackingId=DM9xUj39vQyw5Rq4vJojPw%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4467119619",
+  "source_email": {
+    "message_id": "1a0b02ef8b12fdca",
+    "thread_id": "1a0b02ef8b12fdca",
+    "subject": "Disbo is hiring a Senior Lead Developer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

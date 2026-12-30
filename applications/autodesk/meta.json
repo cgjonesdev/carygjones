@@ -1,0 +1,22 @@
+{
+  "company": "Autodesk",
+  "client": null,
+  "role": "Senior Software Developer",
+  "location": "Ontario, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-09",
+  "updated": "2026-11-09",
+  "salary": null,
+  "styling_notes": "The resume design uses a clean and modern palette, emphasizing readability and professionalism, suitable for tech roles.",
+  "notes": "Extensive experience in software development with a focus on Python and cloud architecture. Proven track record in building scalable microservices and APIs. Strong background in AI and machine learning integration. Specific experience with Autodesk products or technologies is not mentioned. No direct experience listed in CAD or design software development.",
+  "apply_url": "https://www.linkedin.com/comm/jobs/view/4471014470/?trackingId=AA9HseyXlh3Bv9OeU6jTSQ%3D%3D&refId=0ANXyZh7Tqy6DllKP2vhHg%3D%3D",
+  "apply_method": "LinkedIn",
+  "linkedin_job_id": "4471014470",
+  "source_email": {
+    "message_id": "1a1bbf9b4370c760",
+    "thread_id": "1a1bbf9b4370c760",
+    "subject": "Autodesk Senior Software Developer",
+    "sender": "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "company": "Loyal Source",
+  "client": null,
+  "role": "Various Positions",
+  "location": "Various Locations",
+  "match_score": 96,
+  "status": "ready",
+  "created": "2026-10-02",
+  "updated": "2026-10-02",
+  "salary": null,
+  "styling_notes": "The resume design is clean and professional, emphasizing key skills and accomplishments to attract attention.",
+  "notes": "Loyal Source is looking for various positions across multiple industries and locations. Cary's extensive experience in software engineering, API microservices, and AI integration fits well with their needs.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0f84e0302e312b",
+    "thread_id": "1a0f84e0302e312b",
+    "subject": "Stay Connected With Loyal Source & Explore New Opportunities",
+    "sender": "Talent Support <TalentSupport@loyalsource.com>"
+  },
+  "recruiter_email": "TalentSupport@loyalsource.com"
+}

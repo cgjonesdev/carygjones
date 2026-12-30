@@ -1,0 +1,45 @@
+Subject: Hiring - Senior Python Engineer - Irvine, CA (Onsite) - CGEMJP00361378
+
+Hi Cary,
+
+I hope you’re well
+My name is P.Adithya sharma and I represent Ampcus is a global staff augmentation firm providing a wide range of talent on demand and total workforce solutions To know more about Ampcus, please visit our website www.ampcus.com
+
+Role name: Senior Python Engineer
+Work Location: Irvine, CA (Onsite)
+Expected Duration: 6+ Months
+Background check: Mandatory
+Meet and greet: Mandatory
+
+Position Summary:
+We are seeking a Senior Python engineer to support integration test execution on Client-provided rack configurations, including execution of acceptance test procedures, regression campaigns, and sanity passes across multiple fleet configurations. The engineers are also expected to support enhancement and maintenance of existing automated regression suites, harnesses, fixtures, and reporting, with automation treated as a maintained software product rather than a one-time script effort. Also help in test configuration database support: preparation, delta comparison, consistency checking across configurations, and controlled application of changes under Client’s configuration state model.
+
+Required Qualifications:
+Must-haves:
+Strong Python 3.x fundamentals: type hints/typing, interfaces, mypy-style discipline
+Solid OOP using classes (design patterns, clean abstractions, SOLID)
+Build/maintain backend services + REST APIs, validation, error handling
+Unit testing (PyTest), mocking, readable code reviews
+
+Nice-to-haves:
+Basic cloud/service deployment exposure (containers, CI/CD)
+Async Python experience (asyncio)
+
+Best Regards,
+Aditya sharma
+US Recruiter
+Ampcus Inc.
+14900 Conference Center Dr. Suite 500
+Chantilly VA 20151
+Email ID: aditya.sharma@ampcus.com
+D: (703) 719-4366
+O: (703) 637-7299 Ext. 457
+F: (703) 956-6996
+www.ampcus.com
+ISO 9001:2015; ISO 27001:2022; ISO 20000:2018
+CMMi ML-3 (SVC & DEV)
+SOC2 Type II Certified
+
+P Think before you print
+This message and any attached documents contain information from the professional services firm of Ampcus Inc. that may be confidential and/ or privileged. If you are not the intended recipient, you may not read, disclose, copy, distribute, or use this information. If you have received this transmission in error, please notify the sender immediately by reply e-mail and delete this message. Where allowed by local law, electronic communications with Ampcus including e-mail and instant messaging (including content), may be scanned by our systems for the purposes of information security and assessment of internal compliance with Ampcus policy.
+You have received this message because either you have contacted our Company to express interest in employment, or you have posted your Resume in an area accessible to recruiters or HR professionals, which implies an interest in being contacted regarding employment opportunities. If you no longer wish to receive any emails from our Company, you can withdraw your consent at any time by clicking unsubscribe . Lookup Candidate

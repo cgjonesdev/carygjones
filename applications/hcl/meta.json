@@ -1,0 +1,24 @@
+{
+  "company": "HCL",
+  "client": null,
+  "role": "Django Backend Lead Developer",
+  "location": "Remote",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-08-20",
+  "updated": "2026-08-20",
+  "salary": "$55/hr on W2",
+  "styling_notes": "The resume design maintains a professional and clean layout, emphasizing key skills and experiences relevant to the role.",
+  "notes": "Extensive experience in backend development with over 15 years in the field. Strong proficiency in Python and Django, with over 5 years of experience specifically in Django. Experience with cloud platforms including AWS and GCP, aligning with the requirement for Azure Cloud services. Proven track record of leading technical projects and mentoring junior developers. No direct experience mentioned with Azure Databricks, which is a preferred skill. Limited explicit mention of experience with containerization and orchestration tools like Docker and Kubernetes.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a01b78ea36ccf03",
+    "thread_id": "1a01b78ea36ccf03",
+    "subject": "RC/RTR-Django Backend Lead Developer-Jersey City, NJ/Charlotte, NC***Remote***Immediate Interview-HCL",
+    "sender": "amrit Inherent <amrit@inherenttech.com>"
+  },
+  "recruiter_email": "amrit@inherenttech.com",
+  "recruiter_name": "amrit"
+}

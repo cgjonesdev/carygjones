@@ -1,0 +1,21 @@
+Source: iHireTechnology
+
+Web Developer
+
+San Francisco, CA
+
+Role and Responsibilities
+The Back-End Developer at Liviniti plays a pivotal role in developing and maintaining scalable backend systems. The ideal candidate will have experience with Python, cloud infrastructure, and DevOps practices. Familiarity with microservices architecture and API development is essential. The role requires collaboration with cross-functional teams to deliver high-quality solutions.
+
+Qualifications:
+- Extensive experience in backend development using Python and related frameworks.
+- Proven track record in building scalable and efficient microservices.
+- Strong understanding of cloud infrastructure and DevOps practices.
+- Experience with API development and integration.
+- Ability to work collaboratively in a team environment.
+
+Preferred Qualifications:
+- Experience with identity security solutions or SailPoint.
+- Familiarity with additional programming languages or technologies.
+
+Location: Remote

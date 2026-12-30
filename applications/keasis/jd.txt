@@ -1,0 +1,30 @@
+Source: Email
+
+Python Developer
+
+Remote (Candidates based in Boston, MA preferred but not mandatory)
+
+$50-$55/hr. on W2 Only
+
+Summary
+
+We have an opportunity for a Python Developer insurance domain and wanted to check if you are currently open to exploring new opportunities and would be interested in applying.
+
+Responsibilities:
+
+Develop and maintain Python applications supporting insurance business processes.
+Build REST APIs and backend services for Policy, Claims, Underwriting, and Billing systems.
+Develop data processing and automation solutions using Python and SQL.
+Integrate applications with internal and external systems using APIs and web services.
+Work with relational databases and optimize SQL queries.
+Collaborate with business and technical teams to gather requirements and deliver solutions.
+Develop and maintain applications using Django, Flask, or FastAPI.
+Support cloud-based deployments and CI/CD processes.
+Perform unit testing, debugging, production support, and performance optimization.
+Work in an Agile/Scrum environment and follow secure coding and development best practices.
+
+Qualifications:
+
+Prior software development experience building high-performance, scalable applications using Python.
+Hands-on experience with the technologies and responsibilities mentioned above.
+Insurance industry experience is preferred.

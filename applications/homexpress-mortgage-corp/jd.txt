@@ -1,0 +1,25 @@
+Source: LinkedIn
+
+Principal Software Developer
+HomeXpress Mortgage Corp
+Santa Ana, CA
+
+This company is actively hiring
+Apply with resume & profile
+
+Job Description:
+- Lead the development of scalable software solutions within the mortgage industry.
+- Architect and implement robust APIs and microservices.
+- Collaborate with cross-functional teams to deliver high-quality products.
+- Utilize cloud technologies (AWS, GCP) to enhance system performance and reliability.
+- Ensure compliance with financial regulations and industry standards.
+
+Qualifications:
+- Extensive experience in software development and architecture.
+- Strong background in Python and cloud technologies (AWS, GCP).
+- Proven track record in developing scalable microservices and APIs.
+- Experience in the mortgage or financial services domain is a plus.
+
+Salary: $170K-$180K / year
+
+Apply here: https://www.linkedin.com/comm/jobs/view/4456755824/?trackingId=TmmTcT5%2FVbyC8mk%2F3JuhXQ%3D%3D&refId=mbHZIiDm8G8hCWX4rz68Lg%3D%3D

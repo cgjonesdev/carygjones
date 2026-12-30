@@ -1,0 +1,44 @@
+Subject: Urgent Python Full Stack Developer – AWS Hybrid Position in TX
+
+Hi all,
+
+We have the following requirement open. Please check the Job Description
+and let me know if you are interested.
+
+*Job Title: Python Full Stack Developer – AWS Location: Dallas, TX (Hybrid)
+Experience: 12+ Years*
+
+*Visa: Only independent candidates*
+
+*Need only W2*
+
+*Job Summary:*
+
+We are looking for an experienced *Python Full Stack Developer with strong
+AWS Cloud experience* to design, develop, and maintain scalable,
+cloud-native applications. The ideal candidate should have strong hands-on
+experience in Python backend development, modern frontend technologies,
+REST APIs, microservices, and AWS services.
+
+The candidate will work closely with architects, product owners, and
+cross-functional engineering teams to build secure, scalable, and
+high-performing enterprise applications.
+
+*Required Skills:*
+
+- Strong Python development with Django, Flask, or Fast API.
+- Frontend experience with React.js or Angular.
+- AWS: Lambda, EC2, S3, API Gateway, RDS, DynamoDB, and CloudWatch.
+- REST APIs, microservices, and serverless architecture.
+- SQL/NoSQL databases, Git, Docker, Kubernetes, and CI/CD.
+- Terraform or AWS CloudFormation, application security, and performance
+optimization.
+
+*If you are interested, please share your updated resume at
+kalyan.babu@intellyk.com *
+
+--
+You received this message because you are subscribed to the Google Groups "Chris-Python-USAJobs" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to python-usajobs+unsubscribe@googlegroups.com.
+To view this discussion, visit https://groups.google.com/d/msgid/python-usajobs/CAEA2yZoh%2Bw%3Dj2Ktw%3Dy6phZv%2BWCvXx9p8ZRLKv3oeipWc3ZrN-g%40mail.gmail.com.
+For more options, visit https://groups.google.com/d/optout.

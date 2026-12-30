@@ -1,0 +1,22 @@
+{
+  "company": "Kaiser Permanente",
+  "client": null,
+  "role": "IT Applications Engineer VI, Web",
+  "location": "Pasadena, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-20",
+  "updated": "2026-11-20",
+  "salary": "$176,000 - $227,700 a year",
+  "styling_notes": "The resume design uses a clean, professional palette to highlight technical skills and accomplishments, ensuring clarity and readability.",
+  "notes": "The role requires extensive experience in Python API and web development, cloud architecture, microservices, and healthcare domain knowledge. Cary's experience aligns well with these requirements.",
+  "apply_url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_42RS4-iQBRG_wvJuBpaiqJ4mJgJYvuC7lHAbnVDiqpSkDcU0Nrp_z44i17MahY3Nzlfvtzknk-hFSZCxHnZTMbjvu-f4pwyRp9IkY1rMiZp8uuaTM9nGCJMEJJVCjHCo3NdZNNrEcYyDoaVYU4isWaY8LjDPC5ykeXi3gtYhuN0xJMpSLQGqKg8p5ApugRGYTjFXqYHAK_MCsIg7Mt0aWu16fP-WUuLBiuVAaImohjibLZa7E_y_TZbb0RgGzJ2rZNtvCCV68bSZP6K9u_uAe2P2mqjSpdDd5iV5ruzcDiqgdvw6t6dnWCuGSpW2Bsx6bK40taVfByvTjKkz8Q_2vls0bVKg44VF-edcl_2FaxE_mp8hJXCtk7V0cpzjLfS3ZminFpH_bdW1VZXe9IPOB99JCSceoW1U7UXmej2Yb27BeVG2oX3hFp0ux3V1_L7FQoJMxAbuiQJP4VMmHwKmJCizfmaDkZkSYVAVtAjxJfLpgj_YiBBCJCsDzMEJI1J4kd10V6iIeR1y77prWQD6mLWD3oG-hA2gP9VNjR48jj4jzbh6-sPO_C9ATMCAAA/jp5741BZQ1tWlrXvxqQCg2siUdHX2TUU6pCuIdGq1W8",
+  "apply_method": "online",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1f81325f14d4df",
+    "thread_id": "1a1f81325f14d4df",
+    "subject": "IT Applications Engineer VI, Web @ Kaiser Permanente",
+    "sender": "Indeed <donotreply@match.indeed.com>"
+  }
+}

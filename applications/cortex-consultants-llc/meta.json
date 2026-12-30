@@ -1,0 +1,24 @@
+{
+  "company": "Cortex Consultants, LLC",
+  "client": null,
+  "role": "Full Stack Developer",
+  "location": "Cupertino, CA",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-11-17",
+  "updated": "2026-11-17",
+  "salary": null,
+  "styling_notes": "The resume design should maintain a professional and clean look, emphasizing technical skills and relevant experience.",
+  "notes": "Focus on Python frameworks, REST APIs, PostgreSQL, JavaScript, React, and CI/CD tools.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a1e5f43c41f4c7b",
+    "thread_id": "1a1e5f43c41f4c7b",
+    "subject": "Full Stack Developer - CA",
+    "sender": "Rasitha <rasitha.j@cortexconsultants.com>"
+  },
+  "recruiter_email": "rasitha.j@cortexconsultants.com",
+  "recruiter_name": "Rasitha"
+}

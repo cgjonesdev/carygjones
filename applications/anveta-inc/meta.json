@@ -1,0 +1,24 @@
+{
+  "company": "Anveta Inc.",
+  "client": null,
+  "role": "Senior Cloud Engineer",
+  "location": "SFO, CA (near Alameda, CA)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-09-29",
+  "updated": "2026-09-29",
+  "salary": "$55 per hour on W2 or $65 per hour on C2C",
+  "styling_notes": "The resume design should emphasize cloud engineering skills and project management experience, using a clean and professional layout.",
+  "notes": "The candidate has strong AWS and DevOps experience but lacks specific Pharma or Life Science industry experience and familiarity with Argo CD and analytics platforms.",
+  "apply_url": null,
+  "apply_method": "email",
+  "linkedin_job_id": null,
+  "source_email": {
+    "message_id": "1a0ea27b0aa728fe",
+    "thread_id": "1a0ea27b0aa728fe",
+    "subject": "Senior Cloud Engineer\u00a0 --- (Onsite) in SFO, CA (near Alameda, CA) --12+months",
+    "sender": "Dice Recruiter <zon-rc6-8ts@user.dice.com>"
+  },
+  "recruiter_email": "zon-rc6-8ts@user.dice.com",
+  "recruiter_name": "Dice"
+}
