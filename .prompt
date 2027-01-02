@@ -59,7 +59,7 @@ When I post a job description (abbreviated as "JD"):
      - LinkedIn: https://www.linkedin.com/in/cary-g-jones/
      - GitHub: https://github.com/cgjonesdev
      - Portfolio: https://cgjonesdev.github.io/carygjones/
-   - Location: use `display_location` (**Fort Collins, CO**) on resumes, cover letters, and any “based in” line. Use `location` (**1506 W Horsetooth Rd, Fort Collins, CO 80526**) only when a full mailing address is required (forms, background checks, anything that asks for street or ZIP).
+   - Location: use the full mailing address from `location` (**118 Jamith Pl, Unit 14, Fort Collins, CO 80521**) on resumes. Use `display_location` (**Fort Collins, CO**) on cover letters and any “based in” line. Use `location` when a full mailing address is required (forms, background checks, anything that asks for street or ZIP).
    - Cover letter sender block: one contact item per line (`<br>` between lines — name, location, phone, email, LinkedIn, GitHub, portfolio). Do not pipe-separate contact on one line. Left-align sender, meta, subject, and closing; justify body paragraphs only.
    - Use existing applications in `applications/` and content in `archive/` as references
 

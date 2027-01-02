@@ -1,0 +1,40 @@
+Source: https://www.linkedin.com/jobs/view/4457059725/
+Official posting: https://jobs.ashbyhq.com/Headway/e78703a3-4089-40fa-8a17-4afb811d3855
+Careers: https://headway.co/careers
+
+Company: Headway
+Role: Senior Backend Software Engineer
+Location: New York, NY; San Francisco, CA; Seattle, WA; Remote (United States)
+LinkedIn job ID: 4457059725
+Compensation: $182,750 – $265,000 base + equity
+LinkedIn listed $182,750.00/yr - $265,000.00/yr. Some boards list up to $278,500.
+
+Headway’s mission is to fix mental healthcare access by building a new mental healthcare system everyone can access. Over 90,000 providers across all 50 states run their practice on the software, serving over 2.6 million patients.
+
+The Work
+Backend at Headway involves high-stakes logic. You’re building a reliable abstraction layer over a fragmented healthcare system.
+
+What you could work on:
+- The Modern AI-enabled Clinical System: Help design and build the systems that store and manage clinical data. This isn't just a database; it's a high-integrity system for treatment plans, progress notes, and patient history.
+- The Insurance Billing Engine: Apply AI pragmatically to reduce administrative burdens for providers and handle traditional billing workflows. Scale the systems that handle the unique rules of every major insurance payer to accurately estimate and file claims hundreds of thousands of times per month.
+- Patient-First Infrastructure: Build the backend services that power personalized care recommendations, health tracking, and longitudinal data views.
+- Financial Integrity: Work on the ledger systems that ensure 70,000+ providers get paid accurately. This requires building for idempotency and strict consistency in a multi-party marketplace.
+
+Our Stack
+- Languages: Python, TypeScript
+- Storage: Postgres, Redis, Snowflake
+- Infrastructure: AWS, Temporal
+- Ops: Datadog, Sentry, PagerDuty
+- AI Tools: Cursor, Claude, Gemini, Eddy (in-house cloud agent harness)
+
+Who You Are
+- Owns Outcomes, Not Tasks
+- Sets the Technical Standard
+- Mentor by Default
+- Ships Fast, Iterates Faster
+- Quick Study in Complex Domains (prior healthcare experience not required)
+- Motivated by Impact
+- Communicates with Precision
+- AI Frontier Tinkerer: experimented with applying LLMs to real workflows, including code generation, operational automation, or developer tooling.
+
+Headway only accepts applications through its official careers page.
