@@ -1,0 +1,22 @@
+Subject: Re: Test Engineer II — Advanced Energy
+
+Hi Advanced Energy team,
+
+Thank you for reaching out about the Test Engineer II opportunity with Advanced Energy. I'm very interested and would welcome the chance to move forward.
+
+A quick summary of my fit:
+
+• Python automated testing: At Rackspace I built an object-oriented Python client that ran 1,000+ API test cases per hour. At Dell I refactored a Python hardware-test framework and reduced crash rates during long-running executions by 80%. At Headway I converted manual regression into automated Python suites.
+• Embedded and lab-style verification: At Hospira I verified infusion-pump software, worked with firmware and hardware engineers, supported devices over wired and wireless LANs, used CAN bus, and built recovery tools after firmware upgrade failures.
+• DevOps and independent troubleshooting: I use Git, Docker, CI/CD pipelines, databases, and Linux in day-to-day delivery, and I have carried test and integration issues through to a verified fix.
+
+I'm based in Fort Collins, CO, available for Fort Collins, CO (On-site, lab and manufacturing), and the $75,000–$105,000/yr range aligns with my expectations. I'd love to learn more about the team and next steps when you have a moment.
+
+Resume and cover letter are attached. Happy to jump on a call this week — just let me know what works.
+
+Best regards,
+Cary Jones
+(626) 272-2567
+cgjonesdev@gmail.com
+https://www.linkedin.com/in/cary-g-jones/
+https://cgjonesdev.github.io/carygjones/

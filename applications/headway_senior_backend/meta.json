@@ -1,0 +1,16 @@
+{
+  "company": "Headway",
+  "client": null,
+  "role": "Senior Backend Software Engineer",
+  "location": "United States (Remote)",
+  "match_score": 85,
+  "status": "ready",
+  "created": "2026-12-30",
+  "updated": "2026-12-30",
+  "salary": "$182,750–$265,000/yr + equity",
+  "styling_notes": "Calm clinical-product layout: deep sage (#1f6f5b) accents, warm charcoal text (#1e293b), and a clean sans-serif structure focused on healthcare backends, financial integrity, and reliable APIs.",
+  "notes": "LinkedIn job 4457059725. Separate from applications/headway/ (older Senior Backend packet, LinkedIn 4450773917). Gaps: TypeScript, Temporal, Snowflake, Datadog/Sentry/PagerDuty not on the base resume. Strengths: Python, Postgres, Redis, AWS, HIPAA healthcare APIs, financial reconciliation, LLM integration, Cursor/Claude. Headway says apply via https://headway.co/careers or the Ashby posting, not LinkedIn. Apply URL: https://jobs.ashbyhq.com/Headway/e78703a3-4089-40fa-8a17-4afb811d3855",
+  "apply_url": "https://jobs.ashbyhq.com/Headway/e78703a3-4089-40fa-8a17-4afb811d3855",
+  "apply_method": "Ashby",
+  "linkedin_job_id": "4457059725"
+}
